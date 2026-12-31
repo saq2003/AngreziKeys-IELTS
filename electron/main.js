@@ -2,6 +2,7 @@
 const { app, BrowserWindow, protocol, net, shell } = require('electron');
 const path = require('path');
 const { pathToFileURL } = require('url');
+const { setupSilentAutoUpdate } = require('./updater');
 
 // Serve the bundled static app over app:// so fetch() of the JSON
 // dictionary/course files works (file:// fetch is blocked by CORS).
@@ -51,6 +52,7 @@ function createWindow() {
 app.whenReady().then(() => {
   registerAppProtocol();
   createWindow();
+  setupSilentAutoUpdate(app);
   app.on('activate', () => {
     if (BrowserWindow.getAllWindows().length === 0) createWindow();
   });

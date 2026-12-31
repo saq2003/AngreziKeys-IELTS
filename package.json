@@ -16,11 +16,10 @@
       "package.json"
     ],
     "nsis": {
-      "allowToChangeInstallationDirectory": true,
       "artifactName": "AngreziKeys-Setup-${version}.exe",
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
-      "oneClick": false,
+      "oneClick": true,
       "perMachine": false,
       "shortcutName": "AngreziKeys"
     },
@@ -52,9 +51,9 @@
         }
       ]
     },
-    "copyright": "Copyright \u00a9 2026 Tuppers"
+    "copyright": "Copyright © 2026 Tuppers"
   },
-  "description": "AngreziKeys \u2014 English First (A0 to C2), Then IELTS. By Tuppers.",
+  "description": "AngreziKeys — English First (A0 to C2), Then IELTS. By Tuppers.",
   "devDependencies": {
     "electron": "^31.7.0",
     "electron-builder": "^24.13.3",
@@ -70,7 +69,7 @@
     "start": "electron .",
     "test": "node tests/smoke.test.mjs"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "homepage": "https://saq2003.github.io/AngreziKeys-IELTS/",
   "repository": {
     "type": "git",
@@ -85,5 +84,8 @@
     "flashcards",
     "electron",
     "windows-app"
-  ]
+  ],
+  "dependencies": {
+    "electron-updater": "^6.3.9"
+  }
 }
