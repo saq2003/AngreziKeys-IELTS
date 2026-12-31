@@ -29,12 +29,16 @@ jobs:
       - name: Install dependencies
         run: npm install
 
-      - name: Ensure logo.png exists
+      - name: Ensure web assets exist
         run: |
-          if [ ! -f logo.png ] && [ -f logo.svg ]; then
+          if [ ! -f favicon.svg ] && [ -f logo.svg ]; then cp logo.svg favicon.svg; fi
+          if [ ! -f 404.html ] && [ -f index.html ]; then cp index.html 404.html; fi
+          if [ ! -f site.webmanifest ]; then echo '{"name":"AngreziKeys","short_name":"AngreziKeys","start_url":".","display":"standalone"}' > site.webmanifest; fi
+          if { [ ! -f logo.png ] || [ ! -f favicon.png ]; } && [ -f logo.svg ]; then
             sudo apt-get update
             sudo apt-get install -y librsvg2-bin
-            rsvg-convert -w 512 -h 512 logo.svg -o logo.png
+            if [ ! -f logo.png ]; then rsvg-convert -w 512 -h 512 logo.svg -o logo.png; fi
+            if [ ! -f favicon.png ]; then rsvg-convert -w 192 -h 192 logo.svg -o favicon.png; fi
           fi
 
       - name: Prepare web assets for Android
