@@ -19,22 +19,23 @@ export type NormalisedManifest = {
 }
 
 function toDataPath(entry: unknown): { file: string; count?: number } | null {
+  let raw: unknown
+  let count: number | undefined
   if (typeof entry === 'string') {
-    const trimmed = entry.trim()
-    if (!trimmed) return null
-    return { file: trimmed.startsWith('data/') ? trimmed : `data/${trimmed}` }
-  }
-  if (entry && typeof entry === 'object') {
+    raw = entry
+  } else if (entry && typeof entry === 'object') {
     const obj = entry as { file?: unknown; path?: unknown; url?: unknown; count?: unknown }
-    const raw = obj.file ?? obj.path ?? obj.url
-    if (typeof raw !== 'string' || !raw.trim()) return null
-    const trimmed = raw.trim()
-    return {
-      file: trimmed.startsWith('data/') ? trimmed : `data/${trimmed}`,
-      count: typeof obj.count === 'number' && Number.isFinite(obj.count) ? obj.count : undefined,
-    }
+    raw = obj.file ?? obj.path ?? obj.url
+    if (typeof obj.count === 'number' && Number.isFinite(obj.count)) count = obj.count
+  } else {
+    return null
   }
-  return null
+  if (typeof raw !== 'string') return null
+  const trimmed = raw.trim()
+  if (!trimmed || trimmed.includes('\0') || trimmed.includes('\\') || trimmed.startsWith('/') || /(?:^|\/)\.\.(?:\/|$)/.test(trimmed)) {
+    return null
+  }
+  return { file: trimmed.startsWith('data/') ? trimmed : `data/${trimmed}`, count }
 }
 
 export function normaliseManifest(raw: unknown): NormalisedManifest | null {

@@ -272,7 +272,7 @@ function Source({ example: { tatoeba, krdict } }: { example: WordExample }) {
       className="inline-block text-xs whitespace-nowrap phone:text-[12px]!"
     >
       {tatoeba ? (
-        <a href={`https://tatoeba.org/zh-cn/sentences/show/${tatoeba.id}`} target="_blank" rel="noreferrer" className={TEXT_LINK}>
+        <a href={`https://tatoeba.org/en/sentences/show/${tatoeba.id}`} target="_blank" rel="noreferrer" className={TEXT_LINK}>
           {`Tatoeba · ${tatoeba.author}`}
         </a>
       ) : krdict ? (

@@ -80,4 +80,45 @@ assert.deepEqual(flattenKeys(hi), flattenKeys(en), 'hi-Latn keys must match en k
 assert.ok(!CHINESE_RE.test(JSON.stringify(en)), 'no Chinese in en locale')
 assert.ok(!CHINESE_RE.test(JSON.stringify(hi)), 'no Chinese in hi-Latn locale')
 
+// 6. Security & branding regression checks (from fresh whole-branch review)
+assert.equal(adapter.normaliseManifest({ parts: ['../secret.json'] }), null, 'reject .. traversal in manifest')
+assert.equal(adapter.normaliseManifest({ parts: ['/abs/file.json'] }), null, 'reject leading / in manifest')
+assert.equal(adapter.normaliseManifest({ parts: ['sub\\file.json'] }), null, 'reject backslash in manifest')
+
+const mainJs = fs.readFileSync(path.join(root, 'electron/main.js'), 'utf8')
+assert.match(mainJs, /will-navigate/, 'electron/main.js must guard will-navigate')
+assert.match(mainJs, /try\s*\{[\s\S]*decodeURIComponent/, 'electron/main.js must wrap decodeURIComponent')
+assert.match(mainJs, /\\0/, 'electron/main.js must reject null bytes')
+
+const pkg = JSON.parse(fs.readFileSync(path.join(root, 'package.json'), 'utf8'))
+assert.ok(pkg.build.files.includes('build/icon.png'), 'build.files must include build/icon.png')
+
+const viteCfg = fs.readFileSync(path.join(root, 'vite.config.ts'), 'utf8')
+assert.match(viteCfg, /try\s*\{[\s\S]*decodeURIComponent/, 'vite.config.ts must wrap decodeURIComponent')
+
+const fetcher = fs.readFileSync(path.join(root, 'src/utils/wordListFetcher.ts'), 'utf8')
+assert.match(fetcher, /EXAMPLES\.version === '0'/, 'getExampleUrl must disable missing version 0 files')
+assert.match(fetcher, /Array\.isArray\(words\)/, 'wordListFetcher must validate JSON array')
+
+const examAnswers = fs.readFileSync(path.join(root, 'src/utils/examAnswers.ts'), 'utf8')
+assert.ok(!/[；：]/.test(examAnswers), 'examAnswers.ts must not use full-width Chinese punctuation')
+
+const checkClean = [
+  'src/components/Header/index.tsx',
+  'src/components/CanonicalAddress.tsx',
+  'src/components/Slogan.tsx',
+  'src/resources/customDictionaryIndex.ts',
+  'src/pages/Analysis/format.ts',
+  'src/utils/changelog.ts',
+]
+for (const rel of checkClean) {
+  const txt = fs.readFileSync(path.join(root, rel), 'utf8')
+  assert.ok(!CHINESE_RE.test(txt), `no Chinese in ${rel}`)
+  assert.ok(!/qwerty\.kaiyi\.cool|Qwerty Learner/i.test(txt), `no upstream branding in ${rel}`)
+}
+assert.ok(!/zh-CN/.test(fs.readFileSync(path.join(root, 'src/pages/Analysis/format.ts'), 'utf8')), 'Analysis/format.ts must not default to zh-CN')
+
+const indexTsx = fs.readFileSync(path.join(root, 'src/index.tsx'), 'utf8')
+assert.match(indexTsx, /Capacitor/, 'src/index.tsx must detect native Capacitor Android platform')
+
 console.log('ielts-adapters ok')

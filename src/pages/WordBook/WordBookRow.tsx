@@ -23,7 +23,7 @@ export default function WordBookRow({ entry, removeText, onOpen, onRemove }: Wor
   const added = dayjs(entry.addedAt)
   const isThisYear = added.year() === dayjs().year()
   // A date of this year needs no year. An older one needs no day.
-  const formats = i18n.language === 'en' ? ['MMM D', 'MMM YYYY'] : ['M 月 D 日', 'YYYY 年 M 月']
+  const formats = ['MMM D', 'MMM YYYY']
 
   return (
     <BookRow

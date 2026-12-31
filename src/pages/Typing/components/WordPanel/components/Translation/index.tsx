@@ -31,14 +31,14 @@ export type TranslationProps = {
 function maskWordInExample(example: string, word: string): string {
   const escaped = word.trim().replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
   if (!escaped) return example
-  return example.replace(new RegExp(`\\b${escaped}\\w*\\b`, 'gi'), '_____')
+  return example.replace(new RegExp(`(?<![A-Za-z0-9])${escaped}[A-Za-z0-9]*(?![A-Za-z0-9])`, 'gi'), '_____')
 }
 
 function Translation({ word, trans, showTrans = true, isWordHidden = false, onHoverChange }: TranslationProps) {
   const { t } = useTranslation()
   const pronunciationConfig = useAtomValue(pronunciationConfigAtom)
   const fontSizeConfig = useAtomValue(fontSizeConfigAtom)
-  const isShowTransRead = window.speechSynthesis && pronunciationConfig.isTransRead
+  const isShowTransRead = Boolean(window.speechSynthesis && pronunciationConfig.isTransRead)
   const speechOptions = useMemo(() => ({ volume: pronunciationConfig.transVolume }), [pronunciationConfig.transVolume])
   const { speak, speaking } = useSpeech(trans.replace(PART_OF_SPEECH, ''), speechOptions)
 
@@ -65,8 +65,8 @@ function Translation({ word, trans, showTrans = true, isWordHidden = false, onHo
         <span
           key={trans}
           className={`max-h-[35vh] max-w-4xl overflow-y-auto text-center font-sans transition-colors duration-300 dark:text-white/80 ${
-            isShowTransRead && 'pl-8'
-          } ${isTextSelectable && 'select-text'}`}
+            isShowTransRead ? 'pl-8' : ''
+          } ${isTextSelectable ? 'select-text' : ''}`}
           style={{ fontSize: fontSizeConfig.translateFont.toString() + 'px' }}
         >
           {showTrans ? (

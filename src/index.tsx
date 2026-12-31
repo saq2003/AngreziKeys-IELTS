@@ -43,7 +43,10 @@ import React, { Suspense, useEffect, useLayoutEffect } from 'react'
 import { createRoot } from 'react-dom/client'
 import { BrowserRouter, HashRouter, Navigate, Route, Routes } from 'react-router-dom'
 
-const isAppProtocol = ['app:', 'file:', 'capacitor:'].includes(window.location.protocol)
+const isCapacitorNative = Boolean(
+  (window as { Capacitor?: { isNativePlatform?: () => boolean } }).Capacitor?.isNativePlatform?.(),
+)
+const isAppProtocol = isCapacitorNative || ['app:', 'file:', 'capacitor:'].includes(window.location.protocol)
 
 function AppRouter({ children }: { children: React.ReactNode }) {
   return isAppProtocol ? <HashRouter>{children}</HashRouter> : <BrowserRouter>{children}</BrowserRouter>

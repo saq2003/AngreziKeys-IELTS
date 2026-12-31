@@ -83,8 +83,8 @@ export default function PhoneWelcome() {
             <p className="pt-8 font-mono text-[min(12.6vw,52px)] leading-[1.15] tracking-[0.02em] text-foreground/75">
               <span className="text-success">can</span>cel
             </p>
-            <p className="mt-1.5 text-[15px] text-muted-foreground">{"美 ['kænsl]"}</p>
-            <p className="mt-2 text-[17px] text-foreground">vt. 取消，撤销；删去</p>
+            <p className="mt-1.5 text-[15px] text-muted-foreground">{"US ['kænsl]"}</p>
+            <p className="mt-2 text-[17px] text-foreground">v. radd karna · to stop something planned</p>
             <div className="mt-7 space-y-2 border-t border-border bg-muted px-2 pt-3 pb-4">
               {KEY_ROWS.map((row) => (
                 <div key={row} className="flex justify-center gap-[5px]">

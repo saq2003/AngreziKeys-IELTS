@@ -1,11 +1,11 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 
-function containsChinese(text: string): boolean {
-  return /[\u4e00-\u9fff]/.test(text)
+function containsDevanagari(text: string): boolean {
+  return /[\u0900-\u097f]/.test(text)
 }
 
-function chineseVoice(synth: SpeechSynthesis): SpeechSynthesisVoice | undefined {
-  return synth.getVoices().find((voice) => voice.lang.toLowerCase().replace('_', '-').startsWith('zh'))
+function preferredVoice(synth: SpeechSynthesis, langPrefix: string): SpeechSynthesisVoice | undefined {
+  return synth.getVoices().find((voice) => voice.lang.toLowerCase().replace('_', '-').startsWith(langPrefix))
 }
 
 export type UseSpeechResult = {
@@ -71,11 +71,10 @@ export default function useSpeech(text: string, option?: Partial<SpeechSynthesis
 
           const utterance = new SpeechSynthesisUtterance(text)
           if (option) Object.assign(utterance, option)
-          if (containsChinese(text)) {
-            utterance.lang = 'zh-CN'
-            const voice = chineseVoice(synth)
-            if (voice) utterance.voice = voice
-          }
+          const isHindi = containsDevanagari(text)
+          utterance.lang = isHindi ? 'hi-IN' : 'en-IN'
+          const voice = preferredVoice(synth, isHindi ? 'hi' : 'en')
+          if (voice) utterance.voice = voice
 
           // end/error from a cancelled utterance belong to an older session.
           const stop = () => {
@@ -91,7 +90,7 @@ export default function useSpeech(text: string, option?: Partial<SpeechSynthesis
 
         // Chrome fills getVoices() only after voiceschanged. Speaking before
         // that uses the default voice and often drops Chinese text.
-        if (containsChinese(text) && synth.getVoices().length === 0) {
+        if (synth.getVoices().length === 0) {
           let started = false
           const once = () => {
             if (started) return

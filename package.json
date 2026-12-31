@@ -110,6 +110,7 @@
     "files": [
       "electron/**",
       "dist-web/**",
+      "build/icon.png",
       "data/*.json",
       "package.json"
     ],

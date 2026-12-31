@@ -45,7 +45,7 @@ export function toDictionary(entry: CustomDictEntry): Dictionary {
     id: entry.id,
     name: entry.name,
     description: entry.description,
-    category: '我的词库',
+    category: 'My Dictionaries',
     tags: [],
     url: CUSTOM_URL + entry.id,
     length: start,

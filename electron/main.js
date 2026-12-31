@@ -8,7 +8,7 @@ const { setupSilentAutoUpdate } = require('./updater')
 // Serve bundled Vite output (dist-web/) and data/ over app:// so fetch() and
 // IndexedDB work cleanly without CORS issues.
 protocol.registerSchemesAsPrivileged([
-  { scheme: 'app', privileges: { standard: true, secure: true, supportFetchAPI: true } },
+  { scheme: 'app', privileges: { standard: true, secure: true, supportFetchAPI: true, stream: true } },
 ])
 
 const APP_ROOT = path.join(__dirname, '..')
@@ -21,16 +21,32 @@ function resolveSafe(rootDir, relPath) {
   return target
 }
 
+function isReadableFile(filePath) {
+  try {
+    return fs.existsSync(filePath) && !fs.statSync(filePath).isDirectory()
+  } catch {
+    return false
+  }
+}
+
 function registerAppProtocol() {
   protocol.handle('app', (request) => {
     const url = new URL(request.url)
-    let rel = decodeURIComponent(url.pathname)
+    let rel
+    try {
+      rel = decodeURIComponent(url.pathname)
+    } catch {
+      return new Response('Bad Request', { status: 400 })
+    }
+    if (rel.includes('\0')) {
+      return new Response('Bad Request', { status: 400 })
+    }
     if (rel === '/' || rel === '') rel = '/index.html'
 
     // Lazy dictionary & course JSON files stay in APP_ROOT/data (no duplication into dist-web/).
     if (rel.startsWith('/data/')) {
       const dataTarget = resolveSafe(DATA_ROOT, rel.slice('/data/'.length))
-      if (!dataTarget || !fs.existsSync(dataTarget) || fs.statSync(dataTarget).isDirectory()) {
+      if (!dataTarget || !isReadableFile(dataTarget)) {
         return new Response('Not found', { status: 404 })
       }
       return net.fetch(pathToFileURL(dataTarget).toString())
@@ -40,13 +56,13 @@ function registerAppProtocol() {
     if (!webTarget) {
       return new Response('Forbidden', { status: 403 })
     }
-    if (fs.existsSync(webTarget) && !fs.statSync(webTarget).isDirectory()) {
+    if (isReadableFile(webTarget)) {
       return net.fetch(pathToFileURL(webTarget).toString())
     }
 
     // SPA fallback for client routes.
     const indexTarget = path.join(WEB_ROOT, 'index.html')
-    if (!path.extname(rel) && fs.existsSync(indexTarget)) {
+    if (!path.extname(rel) && isReadableFile(indexTarget)) {
       return net.fetch(pathToFileURL(indexTarget).toString())
     }
     return new Response('Not found', { status: 404 })
@@ -77,6 +93,11 @@ function createWindow() {
   win.webContents.setWindowOpenHandler(({ url }) => {
     if (url.startsWith('https://')) shell.openExternal(url)
     return { action: 'deny' }
+  })
+  win.webContents.on('will-navigate', (event, url) => {
+    if (url.startsWith('app://angrezikeys/')) return
+    event.preventDefault()
+    if (url.startsWith('https://')) shell.openExternal(url)
   })
 }
 

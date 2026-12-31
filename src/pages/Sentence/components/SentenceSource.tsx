@@ -8,7 +8,7 @@ export default function SentenceSource({ tatoeba }: Pick<WordExample, 'tatoeba'>
   const { id, author, zhAuthor, edited } = tatoeba
   return (
     <a
-      href={`https://tatoeba.org/zh-cn/sentences/show/${id}`}
+      href={`https://tatoeba.org/en/sentences/show/${id}`}
       target="_blank"
       rel="noreferrer"
       title={t(edited ? 'example.tatoebaEdited' : 'example.tatoeba', { author, zhAuthor })}

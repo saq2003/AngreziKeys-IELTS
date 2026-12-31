@@ -45,6 +45,7 @@ function arrangeTabs(): ArrangedTab[] {
           return
         }
         const dictionary = idDictionaryMap[item]
+        if (!dictionary) return
         const last = blocks[blocks.length - 1]
         if (last && 'dictionaries' in last) last.dictionaries.push(dictionary)
         else blocks.push({ dictionaries: [dictionary] })

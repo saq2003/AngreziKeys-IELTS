@@ -18,9 +18,7 @@ export function toTransList(trans: unknown): string[] {
 }
 
 export async function fetchJson<T>(url: string): Promise<T> {
-  const URL_PREFIX: string = REACT_APP_DEPLOY_ENV === 'pages' ? '/qwerty-learner' : ''
-
-  const response = await fetch(URL_PREFIX + url)
+  const response = await fetch(url)
   if (!response.ok) throw new Error(`Failed to load ${url}: ${response.status}`)
   return response.json()
 }
@@ -35,21 +33,21 @@ export function getWordLookupKey(wordName: string, notation?: string): string {
   return notation ? `${wordName.trim()}\t${notation.trim()}` : wordName
 }
 
-/** The example sentences of a dictionary. The build makes these files, see examples/README.md. */
+/** The example sentences of a dictionary. Disabled when version === '0' (AngreziKeys embeds examples per word). */
 export function getExampleUrl(dictId: string): string | undefined {
-  if (!supportsExampleResources(dictId) || EXAMPLES.without.includes(dictId)) return undefined
+  if (EXAMPLES.version === '0' || !supportsExampleResources(dictId) || EXAMPLES.without.includes(dictId)) return undefined
   return `/examples/${encodeURIComponent(dictId)}.${EXAMPLES.version}.json`
 }
 
-/** Lazy-loaded collocations & memory tips of a dictionary, fetched only when opened. */
+/** Lazy-loaded collocations & memory tips of a dictionary, disabled when version === '0'. */
 export function getNotesUrl(dictId: string): string | undefined {
-  if (!supportsExampleResources(dictId) || WORD_NOTES.without.includes(dictId)) return undefined
+  if (WORD_NOTES.version === '0' || !supportsExampleResources(dictId) || WORD_NOTES.without.includes(dictId)) return undefined
   return `/notes/${encodeURIComponent(dictId)}.${WORD_NOTES.version}.json`
 }
 
-/** The common meanings of the words of a dictionary, with a sentence each. */
+/** The common meanings of the words of a dictionary, disabled when version === '0'. */
 export function getSensesUrl(dictId: string): string | undefined {
-  if (!supportsExampleResources(dictId) || WORD_SENSES.without.includes(dictId)) return undefined
+  if (WORD_SENSES.version === '0' || !supportsExampleResources(dictId) || WORD_SENSES.without.includes(dictId)) return undefined
   return `/senses/${encodeURIComponent(dictId)}.${WORD_SENSES.version}.json`
 }
 
@@ -63,6 +61,9 @@ export async function wordListFetcher(url: string): Promise<Word[]> {
     const { dictId, isAll } = parseCustomUrl(url)
     return (await import('./db/custom-dicts')).readCustomWords(dictId, isAll)
   }
-  const words = await fetchJson<Word[]>(url)
-  return words.map((word) => ({ ...word, trans: toTransList(word.trans) }))
+  const words = await fetchJson<unknown>(url)
+  if (!Array.isArray(words)) {
+    throw new Error(`Invalid dictionary data at ${url}`)
+  }
+  return (words as Word[]).map((word) => ({ ...word, trans: toTransList(word.trans) }))
 }

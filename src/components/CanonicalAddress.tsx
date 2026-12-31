@@ -1,7 +1,7 @@
 import { useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
 
-const SITE = 'https://qwerty.kaiyi.cool/'
+const SITE = 'https://angrezikeys.vercel.app/'
 /** The pages that a search engine keeps under an address of their own, see `APP_PAGES` in scripts/searchPages.js. */
 const OWN_ADDRESS = /^\/(gallery|articles)\/?$/
 

@@ -14,14 +14,32 @@ const serveRootDataPlugin = (): PluginOption => ({
     server.middlewares.use((req, res, next) => {
       const urlPath = (req.url ?? '').split('?')[0]
       if (!urlPath.startsWith('/data/')) return next()
-      const rel = decodeURIComponent(urlPath.slice('/data/'.length))
+      let rel: string
+      try {
+        rel = decodeURIComponent(urlPath.slice('/data/'.length))
+      } catch {
+        res.statusCode = 400
+        res.end('Bad Request')
+        return
+      }
+      if (rel.includes('\0')) {
+        res.statusCode = 400
+        res.end('Bad Request')
+        return
+      }
       const target = path.normalize(path.join(DATA_ROOT, rel))
-      if (!target.startsWith(DATA_ROOT + path.sep) || !existsSync(target) || statSync(target).isDirectory()) {
+      let isFile = false
+      try {
+        isFile = target.startsWith(DATA_ROOT + path.sep) && existsSync(target) && !statSync(target).isDirectory()
+      } catch {
+        isFile = false
+      }
+      if (!isFile) {
         res.statusCode = 404
         res.end('Not found')
         return
       }
-      res.setHeader('Content-Type', 'application/json; charset=utf-8')
+      res.setHeader('Content-Type', target.endsWith('.json') ? 'application/json; charset=utf-8' : 'application/octet-stream')
       createReadStream(target).pipe(res)
     })
   },

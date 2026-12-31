@@ -14,7 +14,7 @@ const Header: React.FC<HeaderProps> = ({ renderBrand, children }) => {
   const brand = (
     <>
       <img src={logo} className="h-7 w-7" alt="" />
-      <span className="text-[15px] font-semibold whitespace-nowrap text-foreground">Qwerty Learner</span>
+      <span className="text-[15px] font-semibold whitespace-nowrap text-foreground">AngreziKeys</span>
     </>
   )
 
@@ -24,7 +24,7 @@ const Header: React.FC<HeaderProps> = ({ renderBrand, children }) => {
         {renderBrand ? (
           renderBrand(BRAND, brand)
         ) : (
-          <NavLink className={`no-underline ${BRAND}`} to="https://qwerty.kaiyi.cool/" aria-label="Qwerty Learner">
+          <NavLink className={`no-underline ${BRAND}`} to="/" aria-label="AngreziKeys">
             {brand}
           </NavLink>
         )}
