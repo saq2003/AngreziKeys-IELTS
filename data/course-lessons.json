@@ -1,0 +1,2942 @@
+[
+  {
+    "id": "a0-01",
+    "level": "A0",
+    "order": 1,
+    "title": "Say Who You Are: I am, You are",
+    "formula": "I am + name/job; You are + name/job",
+    "explanation_hinglish": "'I am' ka matlab hai 'main hoon' aur 'you are' ka matlab 'tum/aap ho'. Naam, kaam ya jagah batane se pehle ye lagta hai. 'Myself Shadab' galat hai, hamesha 'I am Shadab' bolo.",
+    "examples": [
+      {
+        "en": "I am Shadab.",
+        "hinglish": "Main Shadab hoon."
+      },
+      {
+        "en": "I am a student.",
+        "hinglish": "Main ek student hoon."
+      },
+      {
+        "en": "You are my friend.",
+        "hinglish": "Tum mere dost ho."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "hello",
+        "meaning_hinglish": "namaste / salaam"
+      },
+      {
+        "word": "name",
+        "meaning_hinglish": "naam"
+      },
+      {
+        "word": "student",
+        "meaning_hinglish": "vidyarthi"
+      },
+      {
+        "word": "friend",
+        "meaning_hinglish": "dost"
+      }
+    ],
+    "exercise": "Fill in the blank: I ___ a teacher.",
+    "answer": "am"
+  },
+  {
+    "id": "a0-02",
+    "level": "A0",
+    "order": 2,
+    "title": "He, She and It with is",
+    "formula": "He/She/It + is + noun/adjective",
+    "explanation_hinglish": "Ek ladke/aadmi ke liye 'he', ladki/aurat ke liye 'she', aur cheez/janwar ke liye 'it' use hota hai. Teeno ke saath 'is' aata hai, 'are' nahi.",
+    "examples": [
+      {
+        "en": "He is my brother.",
+        "hinglish": "Woh mera bhai hai."
+      },
+      {
+        "en": "She is a doctor.",
+        "hinglish": "Woh ek doctor hai."
+      },
+      {
+        "en": "It is a big house.",
+        "hinglish": "Yeh ek bada ghar hai."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "brother",
+        "meaning_hinglish": "bhai"
+      },
+      {
+        "word": "sister",
+        "meaning_hinglish": "behen"
+      },
+      {
+        "word": "doctor",
+        "meaning_hinglish": "doctor / chikitsak"
+      },
+      {
+        "word": "happy",
+        "meaning_hinglish": "khush"
+      }
+    ],
+    "exercise": "Choose: She (is/are) happy.",
+    "answer": "is"
+  },
+  {
+    "id": "a0-03",
+    "level": "A0",
+    "order": 3,
+    "title": "This, That, These and Those",
+    "formula": "this/that + singular; these/those + plural",
+    "explanation_hinglish": "Paas wali ek cheez ke liye 'this', door wali ek cheez ke liye 'that'. Paas wali zyada cheezon ke liye 'these' aur door wali zyada cheezon ke liye 'those' bolo.",
+    "examples": [
+      {
+        "en": "This is my book.",
+        "hinglish": "Yeh meri kitaab hai."
+      },
+      {
+        "en": "That is your school.",
+        "hinglish": "Woh tumhara school hai."
+      },
+      {
+        "en": "These are my keys.",
+        "hinglish": "Yeh meri chaabiyan hain."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "book",
+        "meaning_hinglish": "kitaab"
+      },
+      {
+        "word": "school",
+        "meaning_hinglish": "vidyalaya"
+      },
+      {
+        "word": "key",
+        "meaning_hinglish": "chaabi"
+      },
+      {
+        "word": "shoe",
+        "meaning_hinglish": "joota"
+      }
+    ],
+    "exercise": "Fill in the blank: ___ are my shoes. (paas mein hain)",
+    "answer": "These"
+  },
+  {
+    "id": "a0-04",
+    "level": "A0",
+    "order": 4,
+    "title": "My, Your, His and Her",
+    "formula": "my/your/his/her + noun",
+    "explanation_hinglish": "'My' matlab mera/meri, 'your' matlab tumhara, 'his' matlab uska (ladka) aur 'her' matlab uski (ladki). Inke baad hamesha ek noun aata hai, jaise my bag.",
+    "examples": [
+      {
+        "en": "My name is Ali.",
+        "hinglish": "Mera naam Ali hai."
+      },
+      {
+        "en": "Your bag is new.",
+        "hinglish": "Tumhara bag naya hai."
+      },
+      {
+        "en": "Her mother is a teacher.",
+        "hinglish": "Uski maa ek teacher hain."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "mother",
+        "meaning_hinglish": "maa"
+      },
+      {
+        "word": "father",
+        "meaning_hinglish": "pita"
+      },
+      {
+        "word": "bag",
+        "meaning_hinglish": "thaila / bag"
+      },
+      {
+        "word": "new",
+        "meaning_hinglish": "naya"
+      }
+    ],
+    "exercise": "Fill in the blank: He is Rahul. ___ father is a farmer.",
+    "answer": "His"
+  },
+  {
+    "id": "a0-05",
+    "level": "A0",
+    "order": 5,
+    "title": "A and An: One Thing",
+    "formula": "a + consonant sound; an + vowel sound",
+    "explanation_hinglish": "Ek cheez ya ek kaam batane ke liye 'a' ya 'an' lagta hai. Awaaz a/e/i/o/u se shuru ho to 'an', warna 'a'. Yaad rakho: an hour (h silent hai), a university (yu awaaz hai).",
+    "examples": [
+      {
+        "en": "I have a pen.",
+        "hinglish": "Mere paas ek pen hai."
+      },
+      {
+        "en": "She is an engineer.",
+        "hinglish": "Woh ek engineer hai."
+      },
+      {
+        "en": "It is an old car.",
+        "hinglish": "Yeh ek purani car hai."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "pen",
+        "meaning_hinglish": "kalam"
+      },
+      {
+        "word": "engineer",
+        "meaning_hinglish": "abhiyanta"
+      },
+      {
+        "word": "old",
+        "meaning_hinglish": "purana"
+      },
+      {
+        "word": "car",
+        "meaning_hinglish": "gaadi"
+      }
+    ],
+    "exercise": "Fill in the blank: I saw ___ elephant.",
+    "answer": "an"
+  },
+  {
+    "id": "a0-06",
+    "level": "A0",
+    "order": 6,
+    "title": "Plural Nouns: One and Many",
+    "formula": "noun + -s/-es; man-men, child-children",
+    "explanation_hinglish": "Ek se zyada cheez ho to noun ke aakhir mein aksar '-s' lagta hai. -s, -x, -ch, -sh wale shabdon mein '-es' lagta hai. Kuch shabd alag hain: man-men, child-children, foot-feet.",
+    "examples": [
+      {
+        "en": "I have two books.",
+        "hinglish": "Mere paas do kitaabein hain."
+      },
+      {
+        "en": "The boxes are heavy.",
+        "hinglish": "Dabbe bhaari hain."
+      },
+      {
+        "en": "The children are playing.",
+        "hinglish": "Bacche khel rahe hain."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "box",
+        "meaning_hinglish": "dabba"
+      },
+      {
+        "word": "heavy",
+        "meaning_hinglish": "bhaari"
+      },
+      {
+        "word": "child",
+        "meaning_hinglish": "baccha"
+      },
+      {
+        "word": "watch",
+        "meaning_hinglish": "ghadi"
+      }
+    ],
+    "exercise": "Write the plural of 'watch'.",
+    "answer": "watches"
+  },
+  {
+    "id": "a0-07",
+    "level": "A0",
+    "order": 7,
+    "title": "Numbers, Days and Time",
+    "formula": "It is + time; on + day; at + time",
+    "explanation_hinglish": "Numbers, din aur samay roz ki English ki neev hain. Din se pehle 'on' (on Monday) aur samay se pehle 'at' (at 6 o'clock) lagta hai. 'It is' se samay batate hain.",
+    "examples": [
+      {
+        "en": "It is seven o'clock.",
+        "hinglish": "Saat baje hain."
+      },
+      {
+        "en": "My class is on Monday.",
+        "hinglish": "Meri class Somvaar ko hai."
+      },
+      {
+        "en": "I wake up at six.",
+        "hinglish": "Main chhah baje uthta hoon."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "morning",
+        "meaning_hinglish": "subah"
+      },
+      {
+        "word": "evening",
+        "meaning_hinglish": "shaam"
+      },
+      {
+        "word": "today",
+        "meaning_hinglish": "aaj"
+      },
+      {
+        "word": "tomorrow",
+        "meaning_hinglish": "kal (aane wala)"
+      }
+    ],
+    "exercise": "Fill in the blank: The exam is ___ Friday.",
+    "answer": "on"
+  },
+  {
+    "id": "a0-08",
+    "level": "A0",
+    "order": 8,
+    "title": "Have and Has: Things You Own",
+    "formula": "I/You/We/They have; He/She has",
+    "explanation_hinglish": "'Have/has' ka matlab hai 'ke paas hai'. I, you, we, they ke saath 'have' aur he, she, it ke saath 'has' aata hai. Nahi hai bolna ho to 'do not have / does not have'.",
+    "examples": [
+      {
+        "en": "I have a bicycle.",
+        "hinglish": "Mere paas ek cycle hai."
+      },
+      {
+        "en": "She has long hair.",
+        "hinglish": "Uske lambe baal hain."
+      },
+      {
+        "en": "We have two rooms.",
+        "hinglish": "Hamare paas do kamre hain."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "bicycle",
+        "meaning_hinglish": "cycle"
+      },
+      {
+        "word": "hair",
+        "meaning_hinglish": "baal"
+      },
+      {
+        "word": "room",
+        "meaning_hinglish": "kamra"
+      },
+      {
+        "word": "phone",
+        "meaning_hinglish": "phone / mobile"
+      }
+    ],
+    "exercise": "Fill in the blank: He ___ a mobile phone.",
+    "answer": "has"
+  },
+  {
+    "id": "a0-09",
+    "level": "A0",
+    "order": 9,
+    "title": "Can and Cannot: Ability",
+    "formula": "Subject + can/cannot + verb (base form)",
+    "explanation_hinglish": "'Can' ka matlab hai 'sakta/sakti hai' — koi kaam karne ki taakat ya skill. Can ke baad verb apne pehle roop mein aata hai, 'to' nahi lagta: I can swim, I can to swim galat hai.",
+    "examples": [
+      {
+        "en": "I can speak Hindi.",
+        "hinglish": "Main Hindi bol sakta hoon."
+      },
+      {
+        "en": "She can drive a car.",
+        "hinglish": "Woh car chala sakti hai."
+      },
+      {
+        "en": "I cannot swim.",
+        "hinglish": "Main tair nahi sakta."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "speak",
+        "meaning_hinglish": "bolna"
+      },
+      {
+        "word": "drive",
+        "meaning_hinglish": "chalana"
+      },
+      {
+        "word": "swim",
+        "meaning_hinglish": "tairna"
+      },
+      {
+        "word": "play",
+        "meaning_hinglish": "khelna"
+      }
+    ],
+    "exercise": "Make a sentence: He / can / play cricket.",
+    "answer": "He can play cricket."
+  },
+  {
+    "id": "a0-10",
+    "level": "A0",
+    "order": 10,
+    "title": "My Daily Routine: Present Simple (I, You, We, They)",
+    "formula": "I/You/We/They + verb; every day, usually",
+    "explanation_hinglish": "Roz ka kaam batane ke liye present simple use hota hai. I, you, we, they ke saath verb seedha aata hai: I wake up, they play. 'Every day' aur 'usually' iske dost shabd hain.",
+    "examples": [
+      {
+        "en": "I wake up at six every day.",
+        "hinglish": "Main roz chhah baje uthta hoon."
+      },
+      {
+        "en": "We study English at night.",
+        "hinglish": "Hum raat ko English padhte hain."
+      },
+      {
+        "en": "They play football on Sunday.",
+        "hinglish": "Woh Ravivaar ko football khelte hain."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "wake up",
+        "meaning_hinglish": "uthna / jaagna"
+      },
+      {
+        "word": "study",
+        "meaning_hinglish": "padhna"
+      },
+      {
+        "word": "night",
+        "meaning_hinglish": "raat"
+      },
+      {
+        "word": "tea",
+        "meaning_hinglish": "chai"
+      }
+    ],
+    "exercise": "Fill in the blank: I ___ (drink) tea every morning.",
+    "answer": "drink"
+  },
+  {
+    "id": "a1-01",
+    "level": "A1",
+    "order": 1,
+    "title": "Present Simple: He and She Add -s",
+    "formula": "He/She/It + verb-s; always, often, never",
+    "explanation_hinglish": "He, she, it ke saath present simple mein verb par '-s' lagta hai: he plays, she reads. Yeh chhota sa -s IELTS mein bhi bahut marks bachata hai. Frequency wale shabd (always, often) verb se pehle aate hain.",
+    "examples": [
+      {
+        "en": "He goes to college by bus.",
+        "hinglish": "Woh bus se college jaata hai."
+      },
+      {
+        "en": "She often reads stories.",
+        "hinglish": "Woh aksar kahaniyan padhti hai."
+      },
+      {
+        "en": "It rains a lot in July.",
+        "hinglish": "July mein bahut baarish hoti hai."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "always",
+        "meaning_hinglish": "hamesha"
+      },
+      {
+        "word": "often",
+        "meaning_hinglish": "aksar"
+      },
+      {
+        "word": "never",
+        "meaning_hinglish": "kabhi nahi"
+      },
+      {
+        "word": "usually",
+        "meaning_hinglish": "aam taur par"
+      }
+    ],
+    "exercise": "Fill in the blank: My father ___ (work) in a bank.",
+    "answer": "works"
+  },
+  {
+    "id": "a1-02",
+    "level": "A1",
+    "order": 2,
+    "title": "Present Continuous: Happening Now",
+    "formula": "Subject + am/is/are + verb-ing",
+    "explanation_hinglish": "Jo kaam abhi, isi waqt ho raha hai, uske liye 'am/is/are + verb-ing' use karo. 'Now, right now, look, listen' iske signal shabd hain. 'I am go' galat hai, 'I am going' sahi hai.",
+    "examples": [
+      {
+        "en": "I am studying now.",
+        "hinglish": "Main abhi padh raha hoon."
+      },
+      {
+        "en": "Look! The baby is crying.",
+        "hinglish": "Dekho! Baccha ro raha hai."
+      },
+      {
+        "en": "They are playing outside.",
+        "hinglish": "Woh bahar khel rahe hain."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "now",
+        "meaning_hinglish": "abhi"
+      },
+      {
+        "word": "outside",
+        "meaning_hinglish": "bahar"
+      },
+      {
+        "word": "cry",
+        "meaning_hinglish": "rona"
+      },
+      {
+        "word": "cook",
+        "meaning_hinglish": "khana banana"
+      }
+    ],
+    "exercise": "Fill in the blank: She ___ (cook) dinner right now.",
+    "answer": "is cooking"
+  },
+  {
+    "id": "a1-03",
+    "level": "A1",
+    "order": 3,
+    "title": "Present Simple or Continuous?",
+    "formula": "routine = simple; now/temporary = continuous",
+    "explanation_hinglish": "Roz ki aadat ke liye present simple, abhi ho rahe kaam ke liye present continuous. Kuch verbs (know, love, want, need) ke saath continuous aam taur par nahi lagta: I know, I am knowing galat hai.",
+    "examples": [
+      {
+        "en": "I drink tea every day, but today I am drinking coffee.",
+        "hinglish": "Main roz chai peeta hoon, lekin aaj coffee pee raha hoon."
+      },
+      {
+        "en": "She works in Nashik.",
+        "hinglish": "Woh Nashik mein kaam karti hai."
+      },
+      {
+        "en": "She is working from home this week.",
+        "hinglish": "Woh is hafte ghar se kaam kar rahi hai."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "answer",
+        "meaning_hinglish": "jawab"
+      },
+      {
+        "word": "want",
+        "meaning_hinglish": "chahna"
+      },
+      {
+        "word": "need",
+        "meaning_hinglish": "zaroorat hona"
+      },
+      {
+        "word": "love",
+        "meaning_hinglish": "pyaar karna"
+      }
+    ],
+    "exercise": "Choose: I (know/am knowing) the answer.",
+    "answer": "know"
+  },
+  {
+    "id": "a1-04",
+    "level": "A1",
+    "order": 4,
+    "title": "Past Simple: Regular Verbs with -ed",
+    "formula": "Subject + verb-ed; yesterday, last night",
+    "explanation_hinglish": "Beeta hua kaam batane ke liye past simple use hota hai. Zyadaatar verbs mein '-ed' lagta hai: play-played, watch-watched. 'Yesterday, last week, ago' iske signal hain.",
+    "examples": [
+      {
+        "en": "We watched a film yesterday.",
+        "hinglish": "Humne kal ek film dekhi."
+      },
+      {
+        "en": "She cleaned her room.",
+        "hinglish": "Usne apna kamra saaf kiya."
+      },
+      {
+        "en": "The train arrived late.",
+        "hinglish": "Train der se aayi."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "yesterday",
+        "meaning_hinglish": "kal (beeta hua)"
+      },
+      {
+        "word": "clean",
+        "meaning_hinglish": "saaf karna"
+      },
+      {
+        "word": "arrive",
+        "meaning_hinglish": "pahunchna"
+      },
+      {
+        "word": "late",
+        "meaning_hinglish": "der se"
+      }
+    ],
+    "exercise": "Fill in the blank: I ___ (visit) my village last month.",
+    "answer": "visited"
+  },
+  {
+    "id": "a1-05",
+    "level": "A1",
+    "order": 5,
+    "title": "Past Simple: Irregular Verbs",
+    "formula": "go-went, eat-ate, see-saw, buy-bought",
+    "explanation_hinglish": "Kuch common verbs past mein poori tarah badal jaate hain, inmein -ed nahi lagta. Inhe roz ke istemal se yaad karo: go-went, come-came, eat-ate, drink-drank, see-saw, buy-bought, take-took.",
+    "examples": [
+      {
+        "en": "I went to the market.",
+        "hinglish": "Main bazaar gaya."
+      },
+      {
+        "en": "She ate an apple.",
+        "hinglish": "Usne ek seb khaya."
+      },
+      {
+        "en": "We bought a new phone.",
+        "hinglish": "Humne ek naya phone kharida."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "market",
+        "meaning_hinglish": "bazaar"
+      },
+      {
+        "word": "buy",
+        "meaning_hinglish": "kharidna"
+      },
+      {
+        "word": "garden",
+        "meaning_hinglish": "bagicha"
+      },
+      {
+        "word": "snake",
+        "meaning_hinglish": "saanp"
+      }
+    ],
+    "exercise": "Fill in the blank: He ___ (see) a snake in the garden.",
+    "answer": "saw"
+  },
+  {
+    "id": "a1-06",
+    "level": "A1",
+    "order": 6,
+    "title": "Questions with Do, Does and Did",
+    "formula": "Do/Does/Did + subject + base verb?",
+    "explanation_hinglish": "Sawaal banane ke liye do/does/did aage lagao aur verb ko pehle roop mein rakho: Does he play? (Does he plays galat hai). Past ke sawaal mein 'did' aata hai aur verb phir bhi pehla roop rehta hai.",
+    "examples": [
+      {
+        "en": "Do you like mangoes?",
+        "hinglish": "Kya tumhe aam pasand hain?"
+      },
+      {
+        "en": "Does she speak English?",
+        "hinglish": "Kya woh English bolti hai?"
+      },
+      {
+        "en": "Did you go to college yesterday?",
+        "hinglish": "Kya tum kal college gaye the?"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "like",
+        "meaning_hinglish": "pasand karna"
+      },
+      {
+        "word": "where",
+        "meaning_hinglish": "kahan"
+      },
+      {
+        "word": "when",
+        "meaning_hinglish": "kab"
+      },
+      {
+        "word": "why",
+        "meaning_hinglish": "kyun"
+      }
+    ],
+    "exercise": "Make a question: you / like / coffee?",
+    "answer": "Do you like coffee?"
+  },
+  {
+    "id": "a1-07",
+    "level": "A1",
+    "order": 7,
+    "title": "There is, There are and Places",
+    "formula": "There is + singular; There are + plural; in/on/at/under/next to",
+    "explanation_hinglish": "'There is/are' se batate hain ki koi cheez kahin hai. Jagah batane wale shabd: in (andar), on (upar satah par), at (point par), under (neeche), next to (bagal mein), behind (peeche).",
+    "examples": [
+      {
+        "en": "There is a bank near my house.",
+        "hinglish": "Mere ghar ke paas ek bank hai."
+      },
+      {
+        "en": "There are three chairs in the room.",
+        "hinglish": "Kamre mein teen kursiyan hain."
+      },
+      {
+        "en": "The cat is under the table.",
+        "hinglish": "Billi mez ke neeche hai."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "near",
+        "meaning_hinglish": "paas"
+      },
+      {
+        "word": "behind",
+        "meaning_hinglish": "peeche"
+      },
+      {
+        "word": "between",
+        "meaning_hinglish": "beech mein"
+      },
+      {
+        "word": "chair",
+        "meaning_hinglish": "kursi"
+      }
+    ],
+    "exercise": "Fill in the blank: There ___ two windows in my room.",
+    "answer": "are"
+  },
+  {
+    "id": "a1-08",
+    "level": "A1",
+    "order": 8,
+    "title": "Some, Any, Much and Many",
+    "formula": "some (positive/offer), any (negative/question), much + uncountable, many + countable",
+    "explanation_hinglish": "Positive sentence mein 'some', negative aur sawaal mein 'any' aam hai. Gin sakne wali cheezon ke saath 'many' (many books) aur na gin sakne wali ke saath 'much' (much water) lagta hai.",
+    "examples": [
+      {
+        "en": "I have some money.",
+        "hinglish": "Mere paas kuch paise hain."
+      },
+      {
+        "en": "Do you have any questions?",
+        "hinglish": "Kya tumhare koi sawaal hain?"
+      },
+      {
+        "en": "There are many students here.",
+        "hinglish": "Yahan bahut se students hain."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "money",
+        "meaning_hinglish": "paisa"
+      },
+      {
+        "word": "question",
+        "meaning_hinglish": "sawaal"
+      },
+      {
+        "word": "some",
+        "meaning_hinglish": "kuch"
+      },
+      {
+        "word": "many",
+        "meaning_hinglish": "bahut se"
+      }
+    ],
+    "exercise": "Fill in the blank: How ___ water do you drink?",
+    "answer": "much"
+  },
+  {
+    "id": "a1-09",
+    "level": "A1",
+    "order": 9,
+    "title": "Comparatives: Bigger and Better",
+    "formula": "adjective-er than; more + long adjective + than",
+    "explanation_hinglish": "Do cheezon ki tulna ke liye chhote adjective mein '-er' (bigger) aur lambe adjective se pehle 'more' (more expensive) lagta hai, phir 'than' aata hai. 'More bigger' kabhi mat bolo — ek hi kaafi hai.",
+    "examples": [
+      {
+        "en": "This bag is bigger than that bag.",
+        "hinglish": "Yeh bag us bag se bada hai."
+      },
+      {
+        "en": "English is easier than I thought.",
+        "hinglish": "English meri soch se aasan hai."
+      },
+      {
+        "en": "A car is more expensive than a bicycle.",
+        "hinglish": "Car cycle se zyada mehngi hoti hai."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "big",
+        "meaning_hinglish": "bada"
+      },
+      {
+        "word": "easy",
+        "meaning_hinglish": "aasan"
+      },
+      {
+        "word": "expensive",
+        "meaning_hinglish": "mehenga"
+      },
+      {
+        "word": "cheap",
+        "meaning_hinglish": "sasta"
+      }
+    ],
+    "exercise": "Fill in the blank: Today is ___ (hot) than yesterday.",
+    "answer": "hotter"
+  },
+  {
+    "id": "a1-10",
+    "level": "A1",
+    "order": 10,
+    "title": "Future Plans with Going to",
+    "formula": "Subject + am/is/are + going to + base verb",
+    "explanation_hinglish": "Pehle se bana hua plan batane ke liye 'going to' use karo: I am going to study tonight. Yeh roz ki boli aur IELTS Speaking dono mein bahut kaam aata hai.",
+    "examples": [
+      {
+        "en": "I am going to visit my friend tomorrow.",
+        "hinglish": "Main kal apne dost se milne ja raha hoon."
+      },
+      {
+        "en": "She is going to learn driving.",
+        "hinglish": "Woh driving seekhne wali hai."
+      },
+      {
+        "en": "We are going to watch a match.",
+        "hinglish": "Hum match dekhne wale hain."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "visit",
+        "meaning_hinglish": "milne jaana"
+      },
+      {
+        "word": "learn",
+        "meaning_hinglish": "seekhna"
+      },
+      {
+        "word": "travel",
+        "meaning_hinglish": "safar karna"
+      },
+      {
+        "word": "tomorrow",
+        "meaning_hinglish": "kal"
+      }
+    ],
+    "exercise": "Fill in the blank: They ___ going to travel next week.",
+    "answer": "are"
+  },
+  {
+    "id": "a2-01",
+    "level": "A2",
+    "order": 1,
+    "title": "Past Continuous: A Scene in the Past",
+    "formula": "was/were + verb-ing; when + past simple",
+    "explanation_hinglish": "Past mein chal rahe lambe kaam ke liye past continuous (was/were + verb-ing) aur beech mein hue chhote kaam ke liye past simple. 'I was sleeping when the phone rang' — neend chal rahi thi, phone beech mein baja.",
+    "examples": [
+      {
+        "en": "I was cooking when he came home.",
+        "hinglish": "Jab woh ghar aaya, main khana bana rahi thi."
+      },
+      {
+        "en": "They were playing while it was raining.",
+        "hinglish": "Jab baarish ho rahi thi, woh khel rahe the."
+      },
+      {
+        "en": "At 9 pm, we were watching the news.",
+        "hinglish": "Raat 9 baje hum khabrein dekh rahe the."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "while",
+        "meaning_hinglish": "jabki / usi samay"
+      },
+      {
+        "word": "news",
+        "meaning_hinglish": "khabrein"
+      },
+      {
+        "word": "call",
+        "meaning_hinglish": "phone karna"
+      },
+      {
+        "word": "suddenly",
+        "meaning_hinglish": "achaanak"
+      }
+    ],
+    "exercise": "Fill in the blank: She ___ (read) when I called her.",
+    "answer": "was reading"
+  },
+  {
+    "id": "a2-02",
+    "level": "A2",
+    "order": 2,
+    "title": "Present Perfect: Life Experience",
+    "formula": "have/has + past participle; ever, never",
+    "explanation_hinglish": "Zindagi ka tajurba batane ke liye present perfect use hota hai, bina exact samay bataye. 'Ever' sawaal mein (kabhi?) aur 'never' matlab kabhi nahi. Yahan 'yesterday' nahi lag sakta.",
+    "examples": [
+      {
+        "en": "I have visited Delhi twice.",
+        "hinglish": "Main do baar Delhi ja chuka hoon."
+      },
+      {
+        "en": "Have you ever eaten sushi?",
+        "hinglish": "Kya tumne kabhi sushi khayi hai?"
+      },
+      {
+        "en": "She has never travelled by plane.",
+        "hinglish": "Usne kabhi hawai jahaz se safar nahi kiya."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "experience",
+        "meaning_hinglish": "tajurba"
+      },
+      {
+        "word": "twice",
+        "meaning_hinglish": "do baar"
+      },
+      {
+        "word": "before",
+        "meaning_hinglish": "pehle"
+      },
+      {
+        "word": "plane",
+        "meaning_hinglish": "hawai jahaz"
+      }
+    ],
+    "exercise": "Fill in the blank: We ___ (see) this film before.",
+    "answer": "have seen"
+  },
+  {
+    "id": "a2-03",
+    "level": "A2",
+    "order": 3,
+    "title": "Just, Already, Yet, For and Since",
+    "formula": "just/already + perfect; yet (question/negative); for + period, since + point",
+    "explanation_hinglish": "'Just' matlab abhi-abhi, 'already' matlab pehle hi ho gaya, 'yet' matlab abhi tak nahi (sawaal/negative mein). Samay ki lambai ke liye 'for' (for two years) aur shuruaat ke point ke liye 'since' (since 2020).",
+    "examples": [
+      {
+        "en": "I have just finished my homework.",
+        "hinglish": "Maine abhi-abhi homework khatm kiya hai."
+      },
+      {
+        "en": "Have you eaten yet?",
+        "hinglish": "Kya tumne abhi tak khaya?"
+      },
+      {
+        "en": "He has lived here since 2019.",
+        "hinglish": "Woh 2019 se yahan reh raha hai."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "finish",
+        "meaning_hinglish": "khatm karna"
+      },
+      {
+        "word": "already",
+        "meaning_hinglish": "pehle hi"
+      },
+      {
+        "word": "yet",
+        "meaning_hinglish": "abhi tak"
+      },
+      {
+        "word": "since",
+        "meaning_hinglish": "se (point of time)"
+      }
+    ],
+    "exercise": "Fill in the blank: I have known her ___ five years.",
+    "answer": "for"
+  },
+  {
+    "id": "a2-04",
+    "level": "A2",
+    "order": 4,
+    "title": "Will or Going to?",
+    "formula": "going to = plan/evidence; will = instant decision/promise/offer",
+    "explanation_hinglish": "Plan pehle se hai ya saboot dikh raha hai to 'going to' (Look at the clouds! It is going to rain). Usi waqt liya gaya faisla, vaada ya madad ki peshkash ho to 'will' (I will help you).",
+    "examples": [
+      {
+        "en": "Watch out! You are going to fall.",
+        "hinglish": "Sambhalo! Tum girne wale ho."
+      },
+      {
+        "en": "I will carry your bag.",
+        "hinglish": "Main tumhara bag utha deta hoon."
+      },
+      {
+        "en": "We are going to start a course in June.",
+        "hinglish": "Hum June mein course shuru karne wale hain."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "promise",
+        "meaning_hinglish": "vaada"
+      },
+      {
+        "word": "offer",
+        "meaning_hinglish": "peshkash"
+      },
+      {
+        "word": "decision",
+        "meaning_hinglish": "faisla"
+      },
+      {
+        "word": "cloud",
+        "meaning_hinglish": "baadal"
+      }
+    ],
+    "exercise": "Choose: The phone is ringing. I (will/am going to) answer it.",
+    "answer": "will"
+  },
+  {
+    "id": "a2-05",
+    "level": "A2",
+    "order": 5,
+    "title": "Should, Must, Have to and Might",
+    "formula": "modal + base verb (no to, no -s)",
+    "explanation_hinglish": "'Should' salah hai (chahiye), 'must/have to' majboori ya niyam hai (padega), 'might' matlab shayad. Modal ke baad verb seedha aata hai: you should go, you should to go galat hai.",
+    "examples": [
+      {
+        "en": "You should sleep early.",
+        "hinglish": "Tumhe jaldi sona chahiye."
+      },
+      {
+        "en": "Students must wear a uniform.",
+        "hinglish": "Students ko uniform pehenna padta hai."
+      },
+      {
+        "en": "It might rain today.",
+        "hinglish": "Aaj shayad baarish ho."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "advice",
+        "meaning_hinglish": "salah"
+      },
+      {
+        "word": "rule",
+        "meaning_hinglish": "niyam"
+      },
+      {
+        "word": "tired",
+        "meaning_hinglish": "thaka hua"
+      },
+      {
+        "word": "uniform",
+        "meaning_hinglish": "vardi"
+      }
+    ],
+    "exercise": "Fill in the blank: You look tired. You ___ rest.",
+    "answer": "should"
+  },
+  {
+    "id": "a2-06",
+    "level": "A2",
+    "order": 6,
+    "title": "Superlatives and As...As",
+    "formula": "the + adjective-est / the most + adjective; as + adjective + as",
+    "explanation_hinglish": "Sabse zyada batane ke liye 'the biggest, the most famous' bolo — 'the' bhoolna mat. Barabari batane ke liye 'as tall as' aur kam batane ke liye 'not as tall as' use hota hai.",
+    "examples": [
+      {
+        "en": "Mount Everest is the highest mountain in the world.",
+        "hinglish": "Mount Everest duniya ka sabse uncha pahad hai."
+      },
+      {
+        "en": "This is the most interesting book.",
+        "hinglish": "Yeh sabse dilchasp kitaab hai."
+      },
+      {
+        "en": "He is as tall as his father.",
+        "hinglish": "Woh apne pita jitna lamba hai."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "famous",
+        "meaning_hinglish": "mashhoor"
+      },
+      {
+        "word": "interesting",
+        "meaning_hinglish": "dilchasp"
+      },
+      {
+        "word": "tall",
+        "meaning_hinglish": "lamba"
+      },
+      {
+        "word": "world",
+        "meaning_hinglish": "duniya"
+      }
+    ],
+    "exercise": "Fill in the blank: She is the ___ (good) singer in our class.",
+    "answer": "best"
+  },
+  {
+    "id": "a2-07",
+    "level": "A2",
+    "order": 7,
+    "title": "Adverbs: How and How Often",
+    "formula": "verb + adverb of manner; frequency adverb before main verb",
+    "explanation_hinglish": "Kaam kaise hua, yeh adverb batata hai: slowly, carefully, well. Aksar adjective mein '-ly' lagta hai, lekin 'fast' aur 'hard' aise hi rehte hain. Frequency wale shabd (always, usually) main verb se pehle aate hain.",
+    "examples": [
+      {
+        "en": "She speaks English fluently.",
+        "hinglish": "Woh English aaram se bolti hai."
+      },
+      {
+        "en": "Drive carefully on this road.",
+        "hinglish": "Is sadak par dhyaan se chalao."
+      },
+      {
+        "en": "He usually arrives on time.",
+        "hinglish": "Woh aam taur par samay par pahunchta hai."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "carefully",
+        "meaning_hinglish": "dhyaan se"
+      },
+      {
+        "word": "slowly",
+        "meaning_hinglish": "dheere se"
+      },
+      {
+        "word": "quickly",
+        "meaning_hinglish": "jaldi se"
+      },
+      {
+        "word": "well",
+        "meaning_hinglish": "achhe se"
+      }
+    ],
+    "exercise": "Fill in the blank: The baby slept ___ (quiet).",
+    "answer": "quietly"
+  },
+  {
+    "id": "a2-08",
+    "level": "A2",
+    "order": 8,
+    "title": "First Conditional: Real Future Possibilities",
+    "formula": "If + present simple, will + base verb",
+    "explanation_hinglish": "Asli mumkin future ke liye: If ke baad present simple, doosri taraf 'will'. Dhyaan do, If wale hisse mein 'will' nahi aata: If it rains, I will stay home (If it will rain galat hai).",
+    "examples": [
+      {
+        "en": "If it rains, we will stay at home.",
+        "hinglish": "Agar baarish hui to hum ghar par rahenge."
+      },
+      {
+        "en": "If you study daily, your English will improve.",
+        "hinglish": "Agar tum roz padho to tumhari English sudhregi."
+      },
+      {
+        "en": "I will call you if I reach early.",
+        "hinglish": "Agar main jaldi pahuncha to tumhe phone karunga."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "improve",
+        "meaning_hinglish": "sudharna / behtar hona"
+      },
+      {
+        "word": "reach",
+        "meaning_hinglish": "pahunchna"
+      },
+      {
+        "word": "early",
+        "meaning_hinglish": "jaldi"
+      },
+      {
+        "word": "stay",
+        "meaning_hinglish": "rukna / rehna"
+      }
+    ],
+    "exercise": "Fill in the blank: If she ___ (come), we will start.",
+    "answer": "comes"
+  },
+  {
+    "id": "a2-09",
+    "level": "A2",
+    "order": 9,
+    "title": "Relative Clauses: Who, Which, That, Where",
+    "formula": "noun + who (person) / which (thing) / where (place) + clause",
+    "explanation_hinglish": "Do chhote sentences ko jodkar ek bada, saaf sentence banane ke liye relative clause use karo. Insaan ke liye 'who', cheez ke liye 'which/that', jagah ke liye 'where'. Yeh IELTS Writing mein sentence variety deta hai.",
+    "examples": [
+      {
+        "en": "The man who lives next door is a teacher.",
+        "hinglish": "Bagal mein rehne wala aadmi teacher hai."
+      },
+      {
+        "en": "This is the book which I bought yesterday.",
+        "hinglish": "Yeh woh kitaab hai jo maine kal kharidi."
+      },
+      {
+        "en": "Nashik is the city where I study.",
+        "hinglish": "Nashik woh sheher hai jahan main padhta hoon."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "neighbour",
+        "meaning_hinglish": "padosi"
+      },
+      {
+        "word": "city",
+        "meaning_hinglish": "sheher"
+      },
+      {
+        "word": "language",
+        "meaning_hinglish": "bhasha"
+      },
+      {
+        "word": "door",
+        "meaning_hinglish": "darwaza"
+      }
+    ],
+    "exercise": "Join with 'who': I know a girl. She speaks three languages.",
+    "answer": "I know a girl who speaks three languages."
+  },
+  {
+    "id": "a2-10",
+    "level": "A2",
+    "order": 10,
+    "title": "Passive Voice: Introduction",
+    "formula": "be + past participle (is made, was built)",
+    "explanation_hinglish": "Jab kaam karne wale se zyada kaam important ho, passive use karo: Rice is grown here. Formula hai 'be ka roop + verb ka teesra roop'. Yeh charts aur process writing mein bahut kaam aata hai.",
+    "examples": [
+      {
+        "en": "Rice is grown in this area.",
+        "hinglish": "Is ilaake mein chawal ugaya jaata hai."
+      },
+      {
+        "en": "The bridge was built in 1990.",
+        "hinglish": "Pul 1990 mein banaya gaya tha."
+      },
+      {
+        "en": "English is spoken in many countries.",
+        "hinglish": "Bahut se deshon mein English boli jaati hai."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "grow",
+        "meaning_hinglish": "ugana"
+      },
+      {
+        "word": "build",
+        "meaning_hinglish": "banana (imaarat)"
+      },
+      {
+        "word": "bridge",
+        "meaning_hinglish": "pul"
+      },
+      {
+        "word": "country",
+        "meaning_hinglish": "desh"
+      }
+    ],
+    "exercise": "Make passive: People speak Hindi here.",
+    "answer": "Hindi is spoken here."
+  },
+  {
+    "id": "b1-01",
+    "level": "B1",
+    "order": 1,
+    "title": "Present Perfect vs Past Simple: The Big Confusion",
+    "formula": "finished time = past simple; unfinished/result now = present perfect",
+    "explanation_hinglish": "Exact beeta samay (yesterday, in 2020, last week) ho to past simple. Samay na diya ho, ya natija abhi dikh raha ho, to present perfect: I have lost my keys (chaabi abhi bhi nahi mili). Yeh Hindi bolne walon ki sabse aam galti hai.",
+    "examples": [
+      {
+        "en": "I visited Agra in 2022.",
+        "hinglish": "Main 2022 mein Agra gaya tha."
+      },
+      {
+        "en": "I have visited Agra three times.",
+        "hinglish": "Main teen baar Agra ja chuka hoon."
+      },
+      {
+        "en": "She has just left the office.",
+        "hinglish": "Woh abhi-abhi office se nikli hai."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "result",
+        "meaning_hinglish": "natija"
+      },
+      {
+        "word": "lose",
+        "meaning_hinglish": "khona"
+      },
+      {
+        "word": "office",
+        "meaning_hinglish": "daftar"
+      },
+      {
+        "word": "exact",
+        "meaning_hinglish": "bilkul sahi / pakka"
+      }
+    ],
+    "exercise": "Choose: I (saw/have seen) him yesterday.",
+    "answer": "saw"
+  },
+  {
+    "id": "b1-02",
+    "level": "B1",
+    "order": 2,
+    "title": "Past Perfect: The Earlier Past",
+    "formula": "had + past participle, before another past event",
+    "explanation_hinglish": "Past ki do ghatnaon mein jo pehle hui, uske liye past perfect (had + teesra roop) aur baad wali ke liye past simple. 'When I reached the station, the train had left' — train pehle hi nikal chuki thi.",
+    "examples": [
+      {
+        "en": "The film had started before we arrived.",
+        "hinglish": "Hamare pahunchne se pehle film shuru ho chuki thi."
+      },
+      {
+        "en": "She had never seen snow before that trip.",
+        "hinglish": "Us safar se pehle usne kabhi barf nahi dekhi thi."
+      },
+      {
+        "en": "He was hungry because he had not eaten.",
+        "hinglish": "Woh bhooka tha kyunki usne khaya nahi tha."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "snow",
+        "meaning_hinglish": "barf"
+      },
+      {
+        "word": "hungry",
+        "meaning_hinglish": "bhooka"
+      },
+      {
+        "word": "trip",
+        "meaning_hinglish": "safar / yatra"
+      },
+      {
+        "word": "before",
+        "meaning_hinglish": "se pehle"
+      }
+    ],
+    "exercise": "Fill in the blank: After I ___ (finish) my work, I went home.",
+    "answer": "had finished"
+  },
+  {
+    "id": "b1-03",
+    "level": "B1",
+    "order": 3,
+    "title": "Future Forms: A Complete Map",
+    "formula": "will / going to / present continuous / present perfect (by then)",
+    "explanation_hinglish": "Future ek nahi, chaar tareeke se banta hai: plan ke liye going to, diary-fixed arrangement ke liye present continuous (I am meeting him at 5), vaade/faisle ke liye will, aur 'by + samay tak ho chuka hoga' ke liye future perfect (will have finished).",
+    "examples": [
+      {
+        "en": "I am meeting my teacher at five.",
+        "hinglish": "Main paanch baje teacher se mil raha hoon."
+      },
+      {
+        "en": "By June, I will have finished this course.",
+        "hinglish": "June tak main yeh course khatm kar chuka honga."
+      },
+      {
+        "en": "The class starts at nine tomorrow.",
+        "hinglish": "Class kal nau baje shuru hoti hai."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "arrangement",
+        "meaning_hinglish": "tay karyakram"
+      },
+      {
+        "word": "degree",
+        "meaning_hinglish": "degree / upaadhi"
+      },
+      {
+        "word": "complete",
+        "meaning_hinglish": "poora karna"
+      },
+      {
+        "word": "schedule",
+        "meaning_hinglish": "samay-saari"
+      }
+    ],
+    "exercise": "Fill in the blank: By next year, she ___ (complete) her degree.",
+    "answer": "will have completed"
+  },
+  {
+    "id": "b1-04",
+    "level": "B1",
+    "order": 4,
+    "title": "Second Conditional: Imaginary Situations",
+    "formula": "If + past simple, would + base verb",
+    "explanation_hinglish": "Kalpana wali ya abhi ke sach se ulti baat ke liye second conditional: If I had money, I would travel. If wale hisse mein past simple aata hai lekin matlab present ka hota hai. 'If I were you' salah dene ka fixed tareeka hai.",
+    "examples": [
+      {
+        "en": "If I had a car, I would drive to college.",
+        "hinglish": "Agar mere paas car hoti to main college car se jaata."
+      },
+      {
+        "en": "If I were you, I would practise daily.",
+        "hinglish": "Agar main tumhari jagah hota to roz practice karta."
+      },
+      {
+        "en": "She would help us if she had time.",
+        "hinglish": "Agar uske paas samay hota to woh hamari madad karti."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "imagine",
+        "meaning_hinglish": "kalpana karna"
+      },
+      {
+        "word": "practise",
+        "meaning_hinglish": "abhyas karna"
+      },
+      {
+        "word": "situation",
+        "meaning_hinglish": "haal / sthiti"
+      },
+      {
+        "word": "advice",
+        "meaning_hinglish": "salah"
+      }
+    ],
+    "exercise": "Fill in the blank: If it ___ (not rain), we would go out.",
+    "answer": "did not rain"
+  },
+  {
+    "id": "b1-05",
+    "level": "B1",
+    "order": 5,
+    "title": "Passive Voice in All Tenses",
+    "formula": "be (any tense) + past participle; modal + be + participle",
+    "explanation_hinglish": "Passive har tense mein banta hai, sirf 'be' ka roop badalta hai: is made, was made, has been made, will be made, must be done. IELTS Task 1 process aur formal writing mein yeh sona hai.",
+    "examples": [
+      {
+        "en": "The report has been completed.",
+        "hinglish": "Report poori kar li gayi hai."
+      },
+      {
+        "en": "The new hospital will be opened next year.",
+        "hinglish": "Naya hospital agle saal khola jayega."
+      },
+      {
+        "en": "This form must be filled carefully.",
+        "hinglish": "Yeh form dhyaan se bharna hoga."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "report",
+        "meaning_hinglish": "report / vivaran"
+      },
+      {
+        "word": "hospital",
+        "meaning_hinglish": "aspataal"
+      },
+      {
+        "word": "form",
+        "meaning_hinglish": "form / prapatra"
+      },
+      {
+        "word": "steal",
+        "meaning_hinglish": "churana"
+      }
+    ],
+    "exercise": "Make passive: Someone has stolen my bag.",
+    "answer": "My bag has been stolen."
+  },
+  {
+    "id": "b1-06",
+    "level": "B1",
+    "order": 6,
+    "title": "Reported Speech: Statements",
+    "formula": "say/tell + (that) + backshifted tense",
+    "explanation_hinglish": "Kisi ki baat apne shabdon mein batane par tense ek kadam peeche jaata hai: 'I am busy' ban jaata hai He said he was busy. 'Tell' ke baad insaan aata hai (tell me), 'say' ke baad nahi.",
+    "examples": [
+      {
+        "en": "She said that she was tired.",
+        "hinglish": "Usne kaha ki woh thaki hui thi."
+      },
+      {
+        "en": "He told me that he would come.",
+        "hinglish": "Usne mujhe bataya ki woh aayega."
+      },
+      {
+        "en": "They said they had finished the work.",
+        "hinglish": "Unhone kaha ki unhone kaam khatm kar liya tha."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "report",
+        "meaning_hinglish": "batana / report karna"
+      },
+      {
+        "word": "busy",
+        "meaning_hinglish": "vyast"
+      },
+      {
+        "word": "tired",
+        "meaning_hinglish": "thaka hua"
+      },
+      {
+        "word": "direct",
+        "meaning_hinglish": "seedha"
+      }
+    ],
+    "exercise": "Report: 'I like tea.' She said ___",
+    "answer": "She said that she liked tea."
+  },
+  {
+    "id": "b1-07",
+    "level": "B1",
+    "order": 7,
+    "title": "Reported Questions and Commands",
+    "formula": "asked + if/wh-word + statement order; told + object + to-infinitive",
+    "explanation_hinglish": "Reported sawaal mein sawaal wala order khatm ho jaata hai: He asked where I lived (where did I live galat). Haan/na wale sawaal mein 'if' lagta hai. Hukum ke liye 'told me to wait' bolo.",
+    "examples": [
+      {
+        "en": "He asked me where I lived.",
+        "hinglish": "Usne mujhse poochha ki main kahan rehta hoon."
+      },
+      {
+        "en": "She asked if I was ready.",
+        "hinglish": "Usne poochha ki kya main taiyaar hoon."
+      },
+      {
+        "en": "The teacher told us to be quiet.",
+        "hinglish": "Teacher ne humein chup rehne ko kaha."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "command",
+        "meaning_hinglish": "hukum / aadesh"
+      },
+      {
+        "word": "quiet",
+        "meaning_hinglish": "chup / shaant"
+      },
+      {
+        "word": "ready",
+        "meaning_hinglish": "taiyaar"
+      },
+      {
+        "word": "ask",
+        "meaning_hinglish": "poochhna"
+      }
+    ],
+    "exercise": "Report: 'Are you coming?' He asked ___",
+    "answer": "He asked if I was coming."
+  },
+  {
+    "id": "b1-08",
+    "level": "B1",
+    "order": 8,
+    "title": "Gerund or Infinitive: Reading or To Read",
+    "formula": "enjoy/finish/avoid + -ing; want/decide/hope + to + verb",
+    "explanation_hinglish": "Kuch verbs ke baad '-ing' aata hai (enjoy reading, avoid making mistakes) aur kuch ke baad 'to + verb' (want to read, decide to go). Kuch ke saath dono chalte hain lekin matlab badal jaata hai: stop smoking (chhod diya) vs stop to smoke (ruk kar piya).",
+    "examples": [
+      {
+        "en": "I enjoy learning English.",
+        "hinglish": "Mujhe English seekhna achha lagta hai."
+      },
+      {
+        "en": "She decided to join the course.",
+        "hinglish": "Usne course join karne ka faisla kiya."
+      },
+      {
+        "en": "Avoid making the same mistake.",
+        "hinglish": "Wahi galti dobara karne se bacho."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "enjoy",
+        "meaning_hinglish": "mazaa lena"
+      },
+      {
+        "word": "decide",
+        "meaning_hinglish": "faisla karna"
+      },
+      {
+        "word": "avoid",
+        "meaning_hinglish": "bachna"
+      },
+      {
+        "word": "mistake",
+        "meaning_hinglish": "galti"
+      }
+    ],
+    "exercise": "Fill in the blank: He wants ___ (become) a nurse.",
+    "answer": "to become"
+  },
+  {
+    "id": "b1-09",
+    "level": "B1",
+    "order": 9,
+    "title": "Articles Mastery: A, An, The or Nothing",
+    "formula": "a/an = one of many; the = specific/known; zero = general plural/uncountable",
+    "explanation_hinglish": "'A/an' matlab koi ek, 'the' matlab woh khaas jo dono ko pata hai. Aam baat mein plural aur uncountable shabdon ke saath kuch nahi lagta: Dogs are loyal, Water is important. 'The life is hard' galat hai.",
+    "examples": [
+      {
+        "en": "I saw a dog. The dog was black.",
+        "hinglish": "Maine ek kutta dekha. Woh kutta kaala tha."
+      },
+      {
+        "en": "Music makes me happy.",
+        "hinglish": "Sangeet mujhe khush karta hai."
+      },
+      {
+        "en": "The sun rises in the east.",
+        "hinglish": "Sooraj poorab mein nikalta hai."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "specific",
+        "meaning_hinglish": "khaas"
+      },
+      {
+        "word": "general",
+        "meaning_hinglish": "aam"
+      },
+      {
+        "word": "honesty",
+        "meaning_hinglish": "imaandaari"
+      },
+      {
+        "word": "policy",
+        "meaning_hinglish": "neeti"
+      }
+    ],
+    "exercise": "Fill in the blank: ___ honesty is the best policy. (a/an/the/nothing)",
+    "answer": "nothing (no article)"
+  },
+  {
+    "id": "b1-10",
+    "level": "B1",
+    "order": 10,
+    "title": "Linking Words: However, Although, Therefore",
+    "formula": "although + clause; however/therefore + comma; in addition, for example",
+    "explanation_hinglish": "IELTS Writing ki jaan hain linking words. 'Although' ke baad poora clause aata hai, 'however' aur 'therefore' ke baad comma. Ek hi shabd baar-baar mat dohrao — variety se band badhta hai.",
+    "examples": [
+      {
+        "en": "Although it was raining, we went out.",
+        "hinglish": "Halaanki baarish ho rahi thi, hum bahar gaye."
+      },
+      {
+        "en": "The course is hard. However, it is useful.",
+        "hinglish": "Course mushkil hai. Phir bhi, yeh faydemand hai."
+      },
+      {
+        "en": "He studied daily; therefore, he improved.",
+        "hinglish": "Usne roz padha; isliye, woh behtar hua."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "however",
+        "meaning_hinglish": "phir bhi / lekin"
+      },
+      {
+        "word": "therefore",
+        "meaning_hinglish": "isliye"
+      },
+      {
+        "word": "although",
+        "meaning_hinglish": "halaanki"
+      },
+      {
+        "word": "in addition",
+        "meaning_hinglish": "iske alawa"
+      }
+    ],
+    "exercise": "Join with 'although': It was late. We kept studying.",
+    "answer": "Although it was late, we kept studying."
+  },
+  {
+    "id": "b2-01",
+    "level": "B2",
+    "order": 1,
+    "title": "Third Conditional: Regret About the Past",
+    "formula": "If + had + participle, would have + participle",
+    "explanation_hinglish": "Beete hue samay ki ulti kalpana aur pachtaave ke liye third conditional: If I had studied, I would have passed. Dono hisse past ki baat karte hain jo hui nahi. IELTS Speaking Part 3 mein yeh range dikhata hai.",
+    "examples": [
+      {
+        "en": "If I had left early, I would have caught the train.",
+        "hinglish": "Agar main jaldi nikla hota to train pakad leta."
+      },
+      {
+        "en": "She would have helped if she had known.",
+        "hinglish": "Agar use pata hota to woh madad karti."
+      },
+      {
+        "en": "If we had saved money, we would have bought a house.",
+        "hinglish": "Agar humne paise bachaye hote to ghar kharid lete."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "regret",
+        "meaning_hinglish": "pachtaava"
+      },
+      {
+        "word": "catch",
+        "meaning_hinglish": "pakadna"
+      },
+      {
+        "word": "save",
+        "meaning_hinglish": "bachana"
+      },
+      {
+        "word": "miss",
+        "meaning_hinglish": "chookna"
+      }
+    ],
+    "exercise": "Fill in the blank: If you had called me, I ___ (come).",
+    "answer": "would have come"
+  },
+  {
+    "id": "b2-02",
+    "level": "B2",
+    "order": 2,
+    "title": "Mixed Conditionals and Wish",
+    "formula": "If + had done, would do now; wish + past / had done",
+    "explanation_hinglish": "Jab shart past ki ho aur natija aaj ka, mixed conditional banta hai: If I had studied medicine, I would be a doctor now. 'Wish' ke baad bhi ulti baat aati hai: I wish I knew (kaash mujhe pata hota), I wish I had known (kaash tab pata hota).",
+    "examples": [
+      {
+        "en": "If I had saved more, I would be rich now.",
+        "hinglish": "Agar maine zyada bachaya hota to aaj ameer hota."
+      },
+      {
+        "en": "I wish I could speak English fluently.",
+        "hinglish": "Kaash main English aaram se bol sakta."
+      },
+      {
+        "en": "She wishes she had taken that job.",
+        "hinglish": "Use pachtaava hai ki usne woh naukri nahi li."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "wish",
+        "meaning_hinglish": "kaash / ichha"
+      },
+      {
+        "word": "rich",
+        "meaning_hinglish": "ameer"
+      },
+      {
+        "word": "fluently",
+        "meaning_hinglish": "aaram se / bina ruke"
+      },
+      {
+        "word": "opportunity",
+        "meaning_hinglish": "mauka"
+      }
+    ],
+    "exercise": "Fill in the blank: I wish I ___ (have) more time today.",
+    "answer": "had"
+  },
+  {
+    "id": "b2-03",
+    "level": "B2",
+    "order": 3,
+    "title": "Modal Deduction: Must, Might, Cannot Have",
+    "formula": "must be/have done = sure; might = possible; cannot be = impossible",
+    "explanation_hinglish": "Saboot dekh kar andaza lagane ke liye: pakka ho to 'must' (He must be tired), mumkin ho to 'might/could', namumkin ho to 'cannot'. Past ke andaze mein 'must have done' aata hai.",
+    "examples": [
+      {
+        "en": "The lights are on. Someone must be at home.",
+        "hinglish": "Battiyan jal rahi hain. Koi ghar par zaroor hoga."
+      },
+      {
+        "en": "She might have missed the bus.",
+        "hinglish": "Shayad uski bus chhoot gayi hogi."
+      },
+      {
+        "en": "He cannot be the manager; he is too young.",
+        "hinglish": "Woh manager nahi ho sakta; woh bahut chhota hai."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "evidence",
+        "meaning_hinglish": "saboot"
+      },
+      {
+        "word": "possible",
+        "meaning_hinglish": "mumkin"
+      },
+      {
+        "word": "impossible",
+        "meaning_hinglish": "namumkin"
+      },
+      {
+        "word": "certain",
+        "meaning_hinglish": "pakka / nishchit"
+      }
+    ],
+    "exercise": "Choose: You have worked all day. You (must/cannot) be tired.",
+    "answer": "must"
+  },
+  {
+    "id": "b2-04",
+    "level": "B2",
+    "order": 4,
+    "title": "Inversion: Not Only, Never, Rarely",
+    "formula": "Negative adverb + auxiliary + subject + verb",
+    "explanation_hinglish": "Sentence ki shuruaat mein 'never, rarely, not only, seldom' aaye to sawaal wala order banta hai: Never have I seen this. Yeh formal writing aur zor dene ke liye hai — IELTS mein ek-do baar sahi istemal band uthata hai, zyada istemal ajeeb lagta hai.",
+    "examples": [
+      {
+        "en": "Not only is the course useful, but it is also affordable.",
+        "hinglish": "Course sirf faydemand nahi, sasta bhi hai."
+      },
+      {
+        "en": "Rarely do we see such honesty.",
+        "hinglish": "Aisi imaandaari hum kam hi dekhte hain."
+      },
+      {
+        "en": "Never have I visited a colder place.",
+        "hinglish": "Maine isse thandi jagah kabhi nahi dekhi."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "rarely",
+        "meaning_hinglish": "kam hi / kabhi-kabhaar"
+      },
+      {
+        "word": "seldom",
+        "meaning_hinglish": "bahut kam"
+      },
+      {
+        "word": "affordable",
+        "meaning_hinglish": "sasta / jeb ke hisaab ka"
+      },
+      {
+        "word": "crowd",
+        "meaning_hinglish": "bheed"
+      }
+    ],
+    "exercise": "Rewrite with inversion: I have never seen such a crowd.",
+    "answer": "Never have I seen such a crowd."
+  },
+  {
+    "id": "b2-05",
+    "level": "B2",
+    "order": 5,
+    "title": "Cleft Sentences: What I Need Is...",
+    "formula": "What + clause + is/was + focus; It is X that...",
+    "explanation_hinglish": "Kisi ek baat par zor dene ke liye cleft sentence banta hai: What I need is more practice. Ya: It was the teacher who helped me. Yeh bolne aur likhne dono mein natural zor deta hai.",
+    "examples": [
+      {
+        "en": "What I need is daily speaking practice.",
+        "hinglish": "Mujhe jis cheez ki zaroorat hai woh hai roz ki speaking practice."
+      },
+      {
+        "en": "It was my mother who taught me patience.",
+        "hinglish": "Meri maa hi thi jinhone mujhe sabr sikhaya."
+      },
+      {
+        "en": "What surprised me was the low price.",
+        "hinglish": "Jis baat ne mujhe hairaan kiya woh thi kam keemat."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "focus",
+        "meaning_hinglish": "dhyaan ka kendra"
+      },
+      {
+        "word": "patience",
+        "meaning_hinglish": "sabr / dhairya"
+      },
+      {
+        "word": "surprise",
+        "meaning_hinglish": "hairaani"
+      },
+      {
+        "word": "emphasis",
+        "meaning_hinglish": "zor"
+      }
+    ],
+    "exercise": "Rewrite starting 'What': I want a quiet room.",
+    "answer": "What I want is a quiet room."
+  },
+  {
+    "id": "b2-06",
+    "level": "B2",
+    "order": 6,
+    "title": "Advanced Relative Clauses",
+    "formula": "non-defining: , which/who, ; whose; preposition + which",
+    "explanation_hinglish": "Comma wali relative clause extra jaankari deti hai aur 'that' wahan nahi aata: My brother, who lives in Pune, is a nurse. 'Whose' malikiyat batata hai. Formal writing mein 'the house in which he lived' jaisa roop bhi chalta hai.",
+    "examples": [
+      {
+        "en": "My sister, who lives in Delhi, visits us monthly.",
+        "hinglish": "Meri behen, jo Delhi mein rehti hai, har mahine humse milti hai."
+      },
+      {
+        "en": "I met a man whose son is a pilot.",
+        "hinglish": "Main ek aadmi se mila jiska beta pilot hai."
+      },
+      {
+        "en": "The city in which I was born is small.",
+        "hinglish": "Jis sheher mein main paida hua woh chhota hai."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "pilot",
+        "meaning_hinglish": "pilot / vimaan chaalak"
+      },
+      {
+        "word": "prize",
+        "meaning_hinglish": "inaam"
+      },
+      {
+        "word": "monthly",
+        "meaning_hinglish": "har mahine"
+      },
+      {
+        "word": "extra",
+        "meaning_hinglish": "atirikt"
+      }
+    ],
+    "exercise": "Fill in the blank: The student ___ essay won the prize is my friend.",
+    "answer": "whose"
+  },
+  {
+    "id": "b2-07",
+    "level": "B2",
+    "order": 7,
+    "title": "Complex Noun Phrases for IELTS Writing",
+    "formula": "determiner + adjective(s) + noun + prepositional phrase / relative clause",
+    "explanation_hinglish": "Band 7 ki writing mein noun ke aage-peeche jaankari jodkar ghane, saaf phrase bante hain: 'the rapid growth of online education in rural areas'. Isse kam shabdon mein zyada matlab aata hai aur sentence variety badhti hai.",
+    "examples": [
+      {
+        "en": "The rapid growth of cities creates housing problems.",
+        "hinglish": "Sheheron ki tez badhat se ghar ki samasyaein paida hoti hain."
+      },
+      {
+        "en": "A large number of young people use social media daily.",
+        "hinglish": "Bahut badi sankhya mein naujawan roz social media use karte hain."
+      },
+      {
+        "en": "The main cause of air pollution in big cities is traffic.",
+        "hinglish": "Bade sheheron mein vayu pradushan ka mukhya kaaran traffic hai."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "growth",
+        "meaning_hinglish": "badhat / vikas"
+      },
+      {
+        "word": "cause",
+        "meaning_hinglish": "kaaran"
+      },
+      {
+        "word": "pollution",
+        "meaning_hinglish": "pradushan"
+      },
+      {
+        "word": "rural",
+        "meaning_hinglish": "grameen / dehaati"
+      }
+    ],
+    "exercise": "Expand the noun phrase: pollution (add: air, in big cities, serious).",
+    "answer": "serious air pollution in big cities"
+  },
+  {
+    "id": "b2-08",
+    "level": "B2",
+    "order": 8,
+    "title": "Hedging: Sounding Careful and Academic",
+    "formula": "tend to, likely to, may lead to, appears to, generally",
+    "explanation_hinglish": "Academic writing mein har baat 100% pakki nahi boli jaati. 'Tend to, likely, may, generally' jaise shabd daave ko naram aur sach ke qareeb rakhte hain. 'All people always...' jaise bade daave band girate hain.",
+    "examples": [
+      {
+        "en": "Online learning tends to suit working adults.",
+        "hinglish": "Online padhai kaam karne wale badon ke liye aam taur par sahi rehti hai."
+      },
+      {
+        "en": "Higher prices may lead to lower demand.",
+        "hinglish": "Zyada keematein kam maang ki taraf le ja sakti hain."
+      },
+      {
+        "en": "Children are likely to copy their parents.",
+        "hinglish": "Bacche apne maa-baap ki nakal karne ki sambhavna rakhte hain."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "tend to",
+        "meaning_hinglish": "aam taur par hona"
+      },
+      {
+        "word": "likely",
+        "meaning_hinglish": "sambhavna hai"
+      },
+      {
+        "word": "demand",
+        "meaning_hinglish": "maang"
+      },
+      {
+        "word": "generally",
+        "meaning_hinglish": "aam taur par"
+      }
+    ],
+    "exercise": "Soften the claim: 'Social media destroys family life.' (use 'may')",
+    "answer": "Social media may harm family life."
+  },
+  {
+    "id": "b2-09",
+    "level": "B2",
+    "order": 9,
+    "title": "Paraphrasing: Same Idea, New Words",
+    "formula": "synonym + word-form change + structure change",
+    "explanation_hinglish": "IELTS ki sabse keemti skill hai paraphrase — wahi baat naye shabdon mein. Teen tareeke: synonym badlo (important = significant), shabd ka roop badlo (decide = decision), sentence ka dhancha badlo (active = passive). Sawal ke shabd copy karna band girata hai.",
+    "examples": [
+      {
+        "en": "Many people think education is important. = Education is widely considered significant.",
+        "hinglish": "Bahut log maante hain ki shiksha mahatvapurna hai."
+      },
+      {
+        "en": "The government decided to build schools. = The government made a decision to build schools.",
+        "hinglish": "Sarkar ne school banane ka faisla kiya."
+      },
+      {
+        "en": "People speak English worldwide. = English is spoken worldwide.",
+        "hinglish": "Duniya bhar mein English boli jaati hai."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "significant",
+        "meaning_hinglish": "mahatvapurna"
+      },
+      {
+        "word": "consider",
+        "meaning_hinglish": "maanna / samajhna"
+      },
+      {
+        "word": "widely",
+        "meaning_hinglish": "bade paimaane par"
+      },
+      {
+        "word": "challenge",
+        "meaning_hinglish": "chunauti"
+      }
+    ],
+    "exercise": "Paraphrase: 'A lot of students find grammar difficult.' (use 'many' and 'challenge')",
+    "answer": "Many students find grammar a challenge."
+  },
+  {
+    "id": "b2-10",
+    "level": "B2",
+    "order": 10,
+    "title": "Phrasal Verbs and Dependent Prepositions",
+    "formula": "carry out, bring up, point out; depend on, interested in, good at",
+    "explanation_hinglish": "Phrasal verbs (carry out = karna, point out = ishara karna) natural English ki pehchan hain, khaas kar Speaking mein. Kuch shabdon ke saath fixed preposition aata hai: depend on, interested in, good at, afraid of — inhe jodi mein yaad karo.",
+    "examples": [
+      {
+        "en": "The team carried out a survey.",
+        "hinglish": "Team ne ek sarvekshan kiya."
+      },
+      {
+        "en": "She pointed out a mistake in my essay.",
+        "hinglish": "Usne mere essay mein ek galti ki taraf ishara kiya."
+      },
+      {
+        "en": "Success depends on regular practice.",
+        "hinglish": "Safalta roz ki practice par nirbhar karti hai."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "carry out",
+        "meaning_hinglish": "karna / anjaam dena"
+      },
+      {
+        "word": "point out",
+        "meaning_hinglish": "ishara karna"
+      },
+      {
+        "word": "depend on",
+        "meaning_hinglish": "nirbhar hona"
+      },
+      {
+        "word": "survey",
+        "meaning_hinglish": "sarvekshan"
+      }
+    ],
+    "exercise": "Fill in the blank: I am interested ___ learning French.",
+    "answer": "in"
+  },
+  {
+    "id": "c1-01",
+    "level": "C1",
+    "order": 1,
+    "title": "Participle Clauses: Shorter, Smarter Sentences",
+    "formula": "verb-ing clause (active) / past participle clause (passive), same subject",
+    "explanation_hinglish": "Do sentences ko ek ghane sentence mein badalne ke liye participle clause: 'Having finished my work, I went home.' Dhyaan rahe, dono hisso ka subject ek hi hona chahiye, warna matlab ulta pad jaata hai.",
+    "examples": [
+      {
+        "en": "Having finished the exam, she felt relaxed.",
+        "hinglish": "Exam khatm karke woh halka mehsoos kar rahi thi."
+      },
+      {
+        "en": "Built in 1900, the house needs repair.",
+        "hinglish": "1900 mein bana yeh ghar marammat maangta hai."
+      },
+      {
+        "en": "Walking to college, I met an old friend.",
+        "hinglish": "College jaate hue main ek purane dost se mila."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "relaxed",
+        "meaning_hinglish": "halka / aaram mein"
+      },
+      {
+        "word": "repair",
+        "meaning_hinglish": "marammat"
+      },
+      {
+        "word": "clause",
+        "meaning_hinglish": "vaakyaansh"
+      },
+      {
+        "word": "subject",
+        "meaning_hinglish": "karta"
+      }
+    ],
+    "exercise": "Join: Because he was tired, he slept early. (start: Being...)",
+    "answer": "Being tired, he slept early."
+  },
+  {
+    "id": "c1-02",
+    "level": "C1",
+    "order": 2,
+    "title": "Nominalisation: Formal Academic Style",
+    "formula": "decide-decision, develop-development, fail-failure",
+    "explanation_hinglish": "Formal writing mein verb ko noun bana dena (nominalisation) style ko academic banata hai: 'They decided' ki jagah 'Their decision'. Lekin zyada istemal se sentence bhaari ho jaata hai — santulan rakho.",
+    "examples": [
+      {
+        "en": "The development of technology has changed education.",
+        "hinglish": "Takneek ke vikas ne shiksha badal di hai."
+      },
+      {
+        "en": "His failure to plan caused problems.",
+        "hinglish": "Uski yojana na banane se samasyaein hui."
+      },
+      {
+        "en": "There has been a sharp increase in prices.",
+        "hinglish": "Keematon mein tez badhotri hui hai."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "development",
+        "meaning_hinglish": "vikas"
+      },
+      {
+        "word": "failure",
+        "meaning_hinglish": "asafalta"
+      },
+      {
+        "word": "increase",
+        "meaning_hinglish": "badhotri"
+      },
+      {
+        "word": "formal",
+        "meaning_hinglish": "aupchaarik"
+      }
+    ],
+    "exercise": "Nominalise: 'Prices increased sharply.' (start: There was...)",
+    "answer": "There was a sharp increase in prices."
+  },
+  {
+    "id": "c1-03",
+    "level": "C1",
+    "order": 3,
+    "title": "Reporting Structures: It Is Argued That...",
+    "formula": "It is believed/argued/expected that...; X is thought to be...",
+    "explanation_hinglish": "Dusron ke vichaar bina apna naam liye batane ke liye yeh dhancha hai: It is widely believed that exercise improves health. Dusra roop: Exercise is believed to improve health. Yeh academic writing ki pehchan hai.",
+    "examples": [
+      {
+        "en": "It is argued that homework should be limited.",
+        "hinglish": "Yeh tark diya jaata hai ki homework seemit hona chahiye."
+      },
+      {
+        "en": "The new policy is expected to create jobs.",
+        "hinglish": "Nayi neeti se naukriyan paida hone ki ummeed hai."
+      },
+      {
+        "en": "He is thought to be an honest officer.",
+        "hinglish": "Use ek imaandaar adhikaari maana jaata hai."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "argue",
+        "meaning_hinglish": "tark dena"
+      },
+      {
+        "word": "policy",
+        "meaning_hinglish": "neeti"
+      },
+      {
+        "word": "expect",
+        "meaning_hinglish": "ummeed karna"
+      },
+      {
+        "word": "officer",
+        "meaning_hinglish": "adhikaari"
+      }
+    ],
+    "exercise": "Rewrite: People believe that the plan will work. (start: It is...)",
+    "answer": "It is believed that the plan will work."
+  },
+  {
+    "id": "c1-04",
+    "level": "C1",
+    "order": 4,
+    "title": "The Subjunctive: Formal Suggestions",
+    "formula": "suggest/recommend/insist that + subject + base verb; It is essential that...",
+    "explanation_hinglish": "Formal salah mein 'that' ke baad verb pehle roop mein rehta hai, -s nahi lagta: I recommend that he take the course. 'It is essential that she be present' mein 'be' aata hai, 'is' nahi. Yeh chhoti si baat C1 ki pehchan hai.",
+    "examples": [
+      {
+        "en": "I suggest that he practise speaking daily.",
+        "hinglish": "Meri salah hai ki woh roz bolne ki practice kare."
+      },
+      {
+        "en": "It is essential that every student submit the form.",
+        "hinglish": "Zaroori hai ki har student form jama kare."
+      },
+      {
+        "en": "The doctor insisted that she rest.",
+        "hinglish": "Doctor ne zor diya ki woh aaram kare."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "recommend",
+        "meaning_hinglish": "sifarish karna"
+      },
+      {
+        "word": "essential",
+        "meaning_hinglish": "atyant zaroori"
+      },
+      {
+        "word": "insist",
+        "meaning_hinglish": "zor dena"
+      },
+      {
+        "word": "submit",
+        "meaning_hinglish": "jama karna"
+      }
+    ],
+    "exercise": "Fill in the blank: We recommend that the course ___ (be) free.",
+    "answer": "be"
+  },
+  {
+    "id": "c1-05",
+    "level": "C1",
+    "order": 5,
+    "title": "Ellipsis and Substitution: So, Neither, One",
+    "formula": "So do I / Neither can I; one/ones replaces a noun; do so",
+    "explanation_hinglish": "Ek hi baat dohrane se bachne ke liye: 'I like tea.' 'So do I.' Negative mein 'Neither can I.' Noun dohrane ki jagah 'one' bolo: I need a pen; do you have one? Isse boli natural aur saaf lagti hai.",
+    "examples": [
+      {
+        "en": "I am tired. So am I.",
+        "hinglish": "Main thaka hoon. Main bhi."
+      },
+      {
+        "en": "She cannot swim, and neither can I.",
+        "hinglish": "Woh tair nahi sakti, aur main bhi nahi."
+      },
+      {
+        "en": "This bag is old. I will buy a new one.",
+        "hinglish": "Yeh bag purana hai. Main ek naya lunga."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "substitute",
+        "meaning_hinglish": "badle mein rakhna"
+      },
+      {
+        "word": "neither",
+        "meaning_hinglish": "na hi / bhi nahi"
+      },
+      {
+        "word": "replace",
+        "meaning_hinglish": "badalna"
+      },
+      {
+        "word": "natural",
+        "meaning_hinglish": "swabhavik"
+      }
+    ],
+    "exercise": "Reply with 'neither': 'I do not like coffee.'",
+    "answer": "Neither do I."
+  },
+  {
+    "id": "c1-06",
+    "level": "C1",
+    "order": 6,
+    "title": "Advanced Conditionals: Had, Were, Should",
+    "formula": "Had I known... / Were I you... / Should you need...",
+    "explanation_hinglish": "'If' hata kar formal conditional banta hai: Had I known, I would have helped. Were I you, I would wait. Should you need help, call me. Yeh patra aur formal writing mein khoobsurat lagta hai.",
+    "examples": [
+      {
+        "en": "Had I known about the traffic, I would have left early.",
+        "hinglish": "Agar mujhe traffic ka pata hota to main jaldi nikalta."
+      },
+      {
+        "en": "Were she here, she would agree.",
+        "hinglish": "Agar woh yahan hoti to maan jaati."
+      },
+      {
+        "en": "Should you need any help, please contact us.",
+        "hinglish": "Agar aapko kisi madad ki zaroorat ho to sampark karein."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "contact",
+        "meaning_hinglish": "sampark karna"
+      },
+      {
+        "word": "agree",
+        "meaning_hinglish": "sehemat hona"
+      },
+      {
+        "word": "formal",
+        "meaning_hinglish": "aupchaarik"
+      },
+      {
+        "word": "condition",
+        "meaning_hinglish": "shart"
+      }
+    ],
+    "exercise": "Rewrite without 'if': If I had seen him, I would have told him.",
+    "answer": "Had I seen him, I would have told him."
+  },
+  {
+    "id": "c1-07",
+    "level": "C1",
+    "order": 7,
+    "title": "Cohesion: Reference and Discourse Markers",
+    "formula": "this/these/such + noun; firstly, in contrast, as a result, in conclusion",
+    "explanation_hinglish": "Achha paragraph shabdon ki zanjeer se bandha hota hai: 'this problem, such changes, these results' peeche ki baat ko pakadte hain. Linking words har line mein nahi, sahi jagah par lagte hain — zyada markers bhi band girate hain.",
+    "examples": [
+      {
+        "en": "Cities are growing fast. This growth creates pressure on housing.",
+        "hinglish": "Sheher tez badh rahe hain. Yeh badhat gharon par dabav banati hai."
+      },
+      {
+        "en": "In contrast, village life is slower and cheaper.",
+        "hinglish": "Iske vipreet, gaon ki zindagi dheemi aur sasti hai."
+      },
+      {
+        "en": "As a result, many families move to smaller towns.",
+        "hinglish": "Natije ke taur par, bahut se parivaar chhote kasbon mein chale jaate hain."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "in contrast",
+        "meaning_hinglish": "iske vipreet"
+      },
+      {
+        "word": "as a result",
+        "meaning_hinglish": "natije ke taur par"
+      },
+      {
+        "word": "pressure",
+        "meaning_hinglish": "dabav"
+      },
+      {
+        "word": "conclusion",
+        "meaning_hinglish": "nishkarsh"
+      }
+    ],
+    "exercise": "Fill in the blank: Prices rose sharply. ___ rise hurt poor families. (this/these)",
+    "answer": "This"
+  },
+  {
+    "id": "c1-08",
+    "level": "C1",
+    "order": 8,
+    "title": "Word Formation and Precise Collocation",
+    "formula": "economy-economic-economical; make a decision, heavy rain, strong argument",
+    "explanation_hinglish": "Ek shabd ke poore parivaar ko seekho: economy, economic, economical, economist — har ek ka kaam alag hai. Saath mein sahi jodiyan (collocations) yaad karo: make a decision (do a decision galat), heavy traffic, strong argument.",
+    "examples": [
+      {
+        "en": "The economic growth of the country is slow.",
+        "hinglish": "Desh ki aarthik badhat dheemi hai."
+      },
+      {
+        "en": "This car is economical to run.",
+        "hinglish": "Yeh car chalane mein sasti padti hai."
+      },
+      {
+        "en": "She made a strong argument in her essay.",
+        "hinglish": "Usne apne essay mein mazboot tark diya."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "economical",
+        "meaning_hinglish": "kifayati"
+      },
+      {
+        "word": "argument",
+        "meaning_hinglish": "tark"
+      },
+      {
+        "word": "precise",
+        "meaning_hinglish": "sateek"
+      },
+      {
+        "word": "growth",
+        "meaning_hinglish": "badhat"
+      }
+    ],
+    "exercise": "Fill in the blank: We need to ___ a decision today. (make/do)",
+    "answer": "make"
+  },
+  {
+    "id": "c1-09",
+    "level": "C1",
+    "order": 9,
+    "title": "Punctuation Mastery: Commas, Semicolons, Dashes",
+    "formula": "independent clause; independent clause. Colon: list/explanation.",
+    "explanation_hinglish": "Semicolon do poore sentences ko jodta hai jab woh qareebi sambandh rakhein. Colon list ya samjhane se pehle aata hai. Comma ki galti se matlab badal sakta hai, isliye har comma ka kaam samjho.",
+    "examples": [
+      {
+        "en": "The course is long; however, it is worth it.",
+        "hinglish": "Course lamba hai; phir bhi, yeh keemti hai."
+      },
+      {
+        "en": "You need three things: time, patience and practice.",
+        "hinglish": "Tumhe teen cheezein chahiye: samay, sabr aur practice."
+      },
+      {
+        "en": "My teacher, who is very patient, helped me a lot.",
+        "hinglish": "Mere teacher, jo bahut sabr wale hain, ne meri bahut madad ki."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "patience",
+        "meaning_hinglish": "sabr"
+      },
+      {
+        "word": "worth",
+        "meaning_hinglish": "keemti / layak"
+      },
+      {
+        "word": "list",
+        "meaning_hinglish": "soochi"
+      },
+      {
+        "word": "explain",
+        "meaning_hinglish": "samjhana"
+      }
+    ],
+    "exercise": "Add punctuation: I like tea coffee and juice.",
+    "answer": "I like tea, coffee and juice."
+  },
+  {
+    "id": "c1-10",
+    "level": "C1",
+    "order": 10,
+    "title": "Register: Formal, Neutral and Informal",
+    "formula": "formal: purchase, assist, therefore; informal: buy, help, so",
+    "explanation_hinglish": "Har jagah ki bhasha alag hoti hai. IELTS essay mein formal shabd (purchase, therefore, in addition), Speaking mein natural neutral boli, aur doston ke saath informal. Essay mein 'a lot of stuff' aur 'kids' jaise shabd band girate hain.",
+    "examples": [
+      {
+        "en": "Many people purchase goods online. (formal)",
+        "hinglish": "Bahut log online saaman kharidte hain."
+      },
+      {
+        "en": "I bought some stuff yesterday. (informal)",
+        "hinglish": "Maine kal kuch saaman kharida."
+      },
+      {
+        "en": "Therefore, governments should invest in schools. (formal)",
+        "hinglish": "Isliye, sarkaron ko schoolon mein nivesh karna chahiye."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "purchase",
+        "meaning_hinglish": "kharidna (formal)"
+      },
+      {
+        "word": "assist",
+        "meaning_hinglish": "madad karna (formal)"
+      },
+      {
+        "word": "invest",
+        "meaning_hinglish": "nivesh karna"
+      },
+      {
+        "word": "goods",
+        "meaning_hinglish": "saaman"
+      }
+    ],
+    "exercise": "Make formal: 'A lot of kids use phones.'",
+    "answer": "Many children use mobile phones."
+  },
+  {
+    "id": "c2-01",
+    "level": "C2",
+    "order": 1,
+    "title": "Subtle Modality: Would, Could and Might",
+    "formula": "would = hypothetical/habitual past; could/might = weaker possibility",
+    "explanation_hinglish": "C2 par modal shabdon ke bareek farq samjho: 'would' kalpana aur purani aadat dono ke liye, 'could' mumkin lekin kamzor, 'might' usse bhi kam pakka. 'That would be the postman' matlab andaza hai, pakki baat nahi.",
+    "examples": [
+      {
+        "en": "When we were children, we would play outside all day.",
+        "hinglish": "Jab hum bacche the, hum saara din bahar khelte the."
+      },
+      {
+        "en": "That would be the courier at the door.",
+        "hinglish": "Darwaze par shayad courier hoga."
+      },
+      {
+        "en": "You might have told me earlier.",
+        "hinglish": "Tum mujhe pehle bata sakte the (shikayat ke lehje mein)."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "subtle",
+        "meaning_hinglish": "bareek / halka"
+      },
+      {
+        "word": "habit",
+        "meaning_hinglish": "aadat"
+      },
+      {
+        "word": "courier",
+        "meaning_hinglish": "courier wala"
+      },
+      {
+        "word": "inform",
+        "meaning_hinglish": "soochit karna"
+      }
+    ],
+    "exercise": "Choose the softer criticism: 'You (must/might) have informed me.'",
+    "answer": "might"
+  },
+  {
+    "id": "c2-02",
+    "level": "C2",
+    "order": 2,
+    "title": "Fronting and Emphasis",
+    "formula": "Object/adverbial fronting: This I cannot accept. Down came the rain.",
+    "explanation_hinglish": "Sentence ke kisi hisse ko aage laakar zor diya jaata hai: 'This mistake I will never repeat.' Kahani wale andaaz mein 'Down came the rain' jaisa ulta order bhi chalta hai. Yeh sahityik aur vaktrita wala andaaz hai, roz ki boli nahi.",
+    "examples": [
+      {
+        "en": "This opportunity I will not waste.",
+        "hinglish": "Yeh mauka main barbaad nahi karunga."
+      },
+      {
+        "en": "Into the hall walked the principal.",
+        "hinglish": "Hall mein principal chalte hue aaye."
+      },
+      {
+        "en": "Little did he know what awaited him.",
+        "hinglish": "Use bilkul andaza nahi tha ki aage kya hone wala hai."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "waste",
+        "meaning_hinglish": "barbaad karna"
+      },
+      {
+        "word": "behaviour",
+        "meaning_hinglish": "vyavhaar"
+      },
+      {
+        "word": "await",
+        "meaning_hinglish": "intezaar karna"
+      },
+      {
+        "word": "emphasis",
+        "meaning_hinglish": "zor"
+      }
+    ],
+    "exercise": "Front the object: I cannot accept this behaviour.",
+    "answer": "This behaviour I cannot accept."
+  },
+  {
+    "id": "c2-03",
+    "level": "C2",
+    "order": 3,
+    "title": "Information Structure: Old to New",
+    "formula": "theme (known) first, focus (new) last; passive/cleft to reorder",
+    "explanation_hinglish": "Angrezi sentence aam taur par jaani hui baat se shuru hokar nayi baat par khatm hota hai. Isi liye passive aur cleft ka istemal hota hai taaki sahi cheez aakhir mein zor ke saath aaye. Achhi writing ka raaz yahi kram hai.",
+    "examples": [
+      {
+        "en": "The report was written by a young officer. (focus: officer)",
+        "hinglish": "Report ek naujawan adhikaari ne likhi thi."
+      },
+      {
+        "en": "A young officer wrote the report. (focus: report)",
+        "hinglish": "Ek naujawan adhikaari ne report likhi."
+      },
+      {
+        "en": "What the town needs most is a hospital.",
+        "hinglish": "Kasbe ko sabse zyada jis cheez ki zaroorat hai woh hospital hai."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "structure",
+        "meaning_hinglish": "dhancha"
+      },
+      {
+        "word": "focus",
+        "meaning_hinglish": "kendr"
+      },
+      {
+        "word": "known",
+        "meaning_hinglish": "jaana hua"
+      },
+      {
+        "word": "order",
+        "meaning_hinglish": "kram"
+      }
+    ],
+    "exercise": "Which sentence focuses on 'a hospital'? A) The town needs a hospital. B) What the town needs is a hospital.",
+    "answer": "B"
+  },
+  {
+    "id": "c2-04",
+    "level": "C2",
+    "order": 4,
+    "title": "Apposition and Complex Modification",
+    "formula": "noun, appositive phrase, verb; reduced relative clauses",
+    "explanation_hinglish": "Noun ke bagal mein comma ke beech extra pehchan jodna apposition hai: 'Dr. Rao, the head of the department, spoke first.' Isse kam shabdon mein ghani jaankari milti hai, jo unche star ki writing ki nishani hai.",
+    "examples": [
+      {
+        "en": "Mr. Khan, our oldest teacher, retired yesterday.",
+        "hinglish": "Mr. Khan, hamare sabse purane teacher, kal retire hue."
+      },
+      {
+        "en": "The river, swollen by rain, flooded the fields.",
+        "hinglish": "Nadi, baarish se phuli hui, ne kheton mein baadh la di."
+      },
+      {
+        "en": "Her latest novel, a story of village life, won an award.",
+        "hinglish": "Uska taaza upanyaas, gaon ki zindagi ki kahaani, inaam jeet gaya."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "retire",
+        "meaning_hinglish": "seva-nivritt hona"
+      },
+      {
+        "word": "flood",
+        "meaning_hinglish": "baadh"
+      },
+      {
+        "word": "novel",
+        "meaning_hinglish": "upanyaas"
+      },
+      {
+        "word": "award",
+        "meaning_hinglish": "puraskaar"
+      }
+    ],
+    "exercise": "Add apposition: 'Shadab passed the exam.' (add: my friend)",
+    "answer": "Shadab, my friend, passed the exam."
+  },
+  {
+    "id": "c2-05",
+    "level": "C2",
+    "order": 5,
+    "title": "Concessive Clauses: Much As, However Hard",
+    "formula": "much as + clause; however + adjective; adjective + as/though + clause",
+    "explanation_hinglish": "'Halaanki' bolne ke unche tareeke: Much as I respect him, I disagree. However hard you try... Aur: Tired as he was, he kept working. Yeh IELTS se aage ki, lekin band 8-9 wali range dikhane wali banawat hai.",
+    "examples": [
+      {
+        "en": "Much as I admire her, I cannot support this plan.",
+        "hinglish": "Main uski jitni bhi izzat karun, is yojana ka samarthan nahi kar sakta."
+      },
+      {
+        "en": "However difficult it seems, grammar can be mastered.",
+        "hinglish": "Yeh jitna bhi mushkil lage, grammar par pakad ban sakti hai."
+      },
+      {
+        "en": "Young as he is, he leads the team well.",
+        "hinglish": "Chhoti umar ke bawajood, woh team ko achhe se chalata hai."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "admire",
+        "meaning_hinglish": "prashansa karna"
+      },
+      {
+        "word": "support",
+        "meaning_hinglish": "samarthan karna"
+      },
+      {
+        "word": "master",
+        "meaning_hinglish": "pakad banana"
+      },
+      {
+        "word": "despite",
+        "meaning_hinglish": "ke bawajood"
+      }
+    ],
+    "exercise": "Rewrite with 'however': No matter how hard you work, rest is necessary.",
+    "answer": "However hard you work, rest is necessary."
+  },
+  {
+    "id": "c2-06",
+    "level": "C2",
+    "order": 6,
+    "title": "Conditional Alternatives and Unreal Past",
+    "formula": "provided that, as long as, supposing, in case; It's time you...",
+    "explanation_hinglish": "'If' ke alawa shart ke aur roop: provided that (basharte), as long as (jab tak), supposing (maan lo), in case (kahin aisa na ho). 'It is time you started' mein past roop aata hai lekin matlab abhi ka hai.",
+    "examples": [
+      {
+        "en": "You can borrow my book provided that you return it tomorrow.",
+        "hinglish": "Tum meri kitaab le sakte ho basharte kal lauta do."
+      },
+      {
+        "en": "Take an umbrella in case it rains.",
+        "hinglish": "Chhata le lo, kahin baarish na ho jaye."
+      },
+      {
+        "en": "It is time we left for the station.",
+        "hinglish": "Samay ho gaya hai ki hum station ke liye niklein."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "provided that",
+        "meaning_hinglish": "basharte"
+      },
+      {
+        "word": "borrow",
+        "meaning_hinglish": "udhaar lena"
+      },
+      {
+        "word": "umbrella",
+        "meaning_hinglish": "chhata"
+      },
+      {
+        "word": "honestly",
+        "meaning_hinglish": "imaandaari se"
+      }
+    ],
+    "exercise": "Fill in the blank: I will help you ___ long as you try honestly.",
+    "answer": "as"
+  },
+  {
+    "id": "c2-07",
+    "level": "C2",
+    "order": 7,
+    "title": "Nominal vs Verbal Style: Choosing Your Voice",
+    "formula": "nominal = dense/formal; verbal = clear/dynamic",
+    "explanation_hinglish": "Ek hi baat do andaaz mein: 'The implementation of the policy led to...' (nominal, ghana, formal) ya 'When the policy was implemented...' (verbal, saaf, jeevant). C2 lekhak mauqe ke hisaab se chunta hai, aadat se nahi.",
+    "examples": [
+      {
+        "en": "The arrival of the train ended the wait. (nominal)",
+        "hinglish": "Train ke aane se intezaar khatm hua."
+      },
+      {
+        "en": "When the train arrived, the wait ended. (verbal)",
+        "hinglish": "Jab train aayi, intezaar khatm hua."
+      },
+      {
+        "en": "His explanation of the rule was clear.",
+        "hinglish": "Uska niyam samjhana saaf tha."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "implementation",
+        "meaning_hinglish": "laagu karna"
+      },
+      {
+        "word": "arrival",
+        "meaning_hinglish": "aagman"
+      },
+      {
+        "word": "delay",
+        "meaning_hinglish": "deri"
+      },
+      {
+        "word": "style",
+        "meaning_hinglish": "andaaz / shaili"
+      }
+    ],
+    "exercise": "Make verbal: 'The destruction of the bridge caused delays.'",
+    "answer": "When the bridge was destroyed, it caused delays."
+  },
+  {
+    "id": "c2-08",
+    "level": "C2",
+    "order": 8,
+    "title": "Connotation: Near-Synonyms, Different Feelings",
+    "formula": "slim/thin/skinny; cheap/inexpensive; stubborn/determined",
+    "explanation_hinglish": "Synonym hamesha barabar nahi hote — har shabd ka ehsaas alag hai: slim (achha), thin (aam), skinny (bura). Determined prashansa hai, stubborn aalochna. Sahi shabd chunna hi C2 ki asal kasauti hai.",
+    "examples": [
+      {
+        "en": "She is slim and healthy.",
+        "hinglish": "Woh dubli-patli aur sehatmand hai."
+      },
+      {
+        "en": "He is too stubborn to listen.",
+        "hinglish": "Woh itna ziddi hai ki sunta hi nahi."
+      },
+      {
+        "en": "This is an inexpensive but reliable phone.",
+        "hinglish": "Yeh sasta lekin bharosemand phone hai."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "reliable",
+        "meaning_hinglish": "bharosemand"
+      },
+      {
+        "word": "determined",
+        "meaning_hinglish": "dridh-nishchayi"
+      },
+      {
+        "word": "stubborn",
+        "meaning_hinglish": "ziddi"
+      },
+      {
+        "word": "healthy",
+        "meaning_hinglish": "sehatmand"
+      }
+    ],
+    "exercise": "Choose the positive word: He is very (stubborn/determined) to succeed.",
+    "answer": "determined"
+  },
+  {
+    "id": "c2-09",
+    "level": "C2",
+    "order": 9,
+    "title": "Idiomatic Language: Use with Care",
+    "formula": "break the ice, a blessing in disguise; speaking yes, formal writing rarely",
+    "explanation_hinglish": "Muhavare boli ko rang dete hain: break the ice (jhijhak todna), a blessing in disguise (chhupa hua fayda). Speaking mein ek-do sahi muhavare achhe lagte hain, lekin formal essay mein inhe aam taur par bacha jaata hai.",
+    "examples": [
+      {
+        "en": "A smile helps break the ice with strangers.",
+        "hinglish": "Muskurahat ajnabiyon se jhijhak todne mein madad karti hai."
+      },
+      {
+        "en": "Losing that job was a blessing in disguise.",
+        "hinglish": "Woh naukri khona chhupa hua fayda saabit hua."
+      },
+      {
+        "en": "Do not beat around the bush; tell me directly.",
+        "hinglish": "Ghooma-phira kar mat bolo; seedha batao."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "stranger",
+        "meaning_hinglish": "ajnabi"
+      },
+      {
+        "word": "directly",
+        "meaning_hinglish": "seedha"
+      },
+      {
+        "word": "awkward",
+        "meaning_hinglish": "ajeeb / asahaj"
+      },
+      {
+        "word": "disguise",
+        "meaning_hinglish": "bhesh / chhupa roop"
+      }
+    ],
+    "exercise": "What does 'break the ice' mean?",
+    "answer": "to ease initial awkwardness / jhijhak todna"
+  },
+  {
+    "id": "c2-10",
+    "level": "C2",
+    "order": 10,
+    "title": "Self-Editing: Band 9 Accuracy",
+    "formula": "checklist: tense, agreement, articles, plurals, collocation, punctuation",
+    "explanation_hinglish": "Sabse uncha star naye grammar se nahi, galtiyon ki safai se aata hai. Apni writing ko is kram mein jaancho: tense, subject-verb agreement, articles, plural -s, collocation, punctuation. Ek baar mein ek hi cheez dekho.",
+    "examples": [
+      {
+        "en": "The number of students has increased. (not have)",
+        "hinglish": "Students ki sankhya badhi hai."
+      },
+      {
+        "en": "Each of the boys was present. (not were)",
+        "hinglish": "Har ladka haazir tha."
+      },
+      {
+        "en": "She gave me useful advice. (advice uncountable hai)",
+        "hinglish": "Usne mujhe faydemand salah di."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "accuracy",
+        "meaning_hinglish": "sateekta"
+      },
+      {
+        "word": "agreement",
+        "meaning_hinglish": "mel (subject-verb)"
+      },
+      {
+        "word": "advice",
+        "meaning_hinglish": "salah"
+      },
+      {
+        "word": "information",
+        "meaning_hinglish": "jaankari"
+      }
+    ],
+    "exercise": "Correct the sentence: 'The informations are wrong.'",
+    "answer": "The information is wrong."
+  }
+]

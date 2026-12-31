@@ -1,41 +1,189 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AngreziKeys IELTS — English from Zero by Shadab Shaikh</title>
-<meta name="description" content="Learn IELTS English from zero with Hindi and Hinglish meanings. 19,700 words, typing, listening, dictation and flashcards.">
-<link rel="icon" href="logo.svg"><link rel="stylesheet" href="css/style.css"></head>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AngreziKeys — English First, Then IELTS | by Shadab Shaikh</title>
+<meta name="description" content="Learn English from absolute zero (A0 to C2), then prepare for IELTS. English interface with Hindi and Hinglish meanings for every word.">
+<link rel="icon" href="logo.svg">
+<link rel="stylesheet" href="css/style.css">
+</head>
 <body>
-<header><div class="brand"><img src="logo.svg" alt="AngreziKeys logo"><div><strong>AngreziKeys <span>IELTS</span></strong><small>English from Zero · by Shadab Shaikh</small></div></div>
-<nav id="nav"></nav></header>
-<main>
-<section class="hero"><h1>IELTS English,<br><em>bilkul zero se.</em></h1>
-<p>Interface English mein hai, har word ka meaning <b>Hindi + Hinglish</b> mein. Roz 2 ghante, step by step — Listening, Reading, Writing, Speaking.</p>
-<div class="stats"><div><b id="totalWords">19,700</b><span>IELTS words</span></div><div><b id="learned">0</b><span>Words learned</span></div><div><b id="streak">0</b><span>Day streak</span></div><div><b id="accuracy">—</b><span>Typing accuracy</span></div></div>
-<button class="primary" onclick="show('learn')">Start Learning →</button></section>
+<a class="skip" href="#main">Skip to content</a>
 
-<section id="view-learn" class="view"><h2>Learn Words</h2><p class="sub">Type the word. Galti ho toh word book mein chala jayega, phir review hoga.</p>
-<div class="card"><div class="word" id="word">Loading…</div><div class="phon" id="phon"></div>
-<div class="meaning" id="meaning"></div><div class="example" id="example"></div>
-<input id="typing" autocomplete="off" placeholder="Type the word here…">
-<div class="row"><button onclick="speak()">🔊 Listen</button><button onclick="nextWord()">Next →</button><button onclick="saveWord()">★ Save</button></div>
-<div class="progress"><i id="bar"></i></div><small id="counter"></small></div></section>
+<header class="topbar">
+  <a class="brand" href="#" onclick="show('path');return false" aria-label="AngreziKeys home">
+    <img src="logo.svg" alt="" width="48" height="48">
+    <span class="brand-text"><strong>AngreziKeys</strong><small>English First · Then IELTS · by Shadab Shaikh</small></span>
+  </a>
+  <nav id="nav" aria-label="Main navigation"></nav>
+</header>
 
-<section id="view-flash" class="view"><h2>Flashcards</h2><p class="sub">Word dekho, meaning yaad karo, phir flip karo.</p>
-<div class="card flip" id="flash" onclick="flip()"><div class="word" id="flashFront"></div><div class="meaning hidden" id="flashBack"></div></div>
-<div class="row"><button onclick="flashNext(false)">✗ Nahi aaya</button><button class="primary" onclick="flashNext(true)">✓ Yaad hai</button></div></section>
+<main id="main">
 
-<section id="view-dictation" class="view"><h2>Dictation</h2><p class="sub">Sunno, phir bina dekhe likho. IELTS Listening ki practice.</p>
-<div class="card"><button class="primary" onclick="dictate()">🔊 Play Word</button>
-<input id="dictInput" autocomplete="off" placeholder="Jo suna, woh likho…">
-<div class="row"><button onclick="checkDict()">Check</button><button onclick="nextDict()">Next →</button></div>
-<p id="dictResult"></p></div></section>
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-labelledby="hero-title">
+    <p class="eyebrow">A0 → C2 · One honest path</p>
+    <h1 id="hero-title">English first.<br><em>Then IELTS.</em></h1>
+    <p class="hero-sub">Start from absolute zero, build real English level by level, and only then
+      train for the IELTS exam. The interface is in English — every word and explanation carries
+      its <b>Hindi + Hinglish</b> meaning, so nothing ever feels out of reach.</p>
+    <div class="hero-cta">
+      <button class="primary" onclick="openLevel('A0')">Start at A0 — Absolute Zero →</button>
+      <button class="ghost" onclick="show('path')">View the full course path</button>
+    </div>
+    <div class="stats" role="list" aria-label="Your progress">
+      <div role="listitem"><b id="totalWords">19,700</b><span>IELTS words with Hindi meanings</span></div>
+      <div role="listitem"><b id="lessonsDone">0</b><span>Lessons completed</span></div>
+      <div role="listitem"><b id="learned">0</b><span>Words learned</span></div>
+      <div role="listitem"><b id="streak">0</b><span>Day streak</span></div>
+      <div role="listitem"><b id="accuracy">—</b><span>Typing accuracy</span></div>
+    </div>
+  </section>
 
-<section id="view-dictionary" class="view"><h2>Dictionary</h2><p class="sub">19,700 IELTS words — Hindi + Hinglish meaning ke saath.</p>
-<input id="search" placeholder="Search word… e.g. cancel">
-<div id="results"></div></section>
+  <!-- ============ COURSE PATH ============ -->
+  <section id="view-path" class="view" aria-labelledby="path-title">
+    <div class="section-head">
+      <p class="eyebrow">Course path</p>
+      <h2 id="path-title">Two phases. Seven levels. No shortcuts.</h2>
+      <p class="sub">Phase 1 builds your English. Phase 2 turns that English into an IELTS band score.
+        Tap any level to open its lessons. <span class="hi-hint">Pehle English mazboot karo, phir IELTS ki taiyaari — yahi sahi order hai.</span></p>
+    </div>
+    <div id="coursePath"></div>
+    <div class="daily-plan card-flat">
+      <h3>Your daily plan — 2 hours</h3>
+      <div class="plan-grid">
+        <div><b>15 min</b><span>Word review</span><small>purane words revise karo</small></div>
+        <div><b>45 min</b><span>New lesson</span><small>words → grammar → practice</small></div>
+        <div><b>25 min</b><span>Listening / Reading</span><small>ek din sunna, ek din padhna</small></div>
+        <div><b>25 min</b><span>Speaking / Writing</span><small>bolna ya likhna — output zaroor do</small></div>
+        <div><b>10 min</b><span>Fun English</span><small>bina pressure ke — song, story, video</small></div>
+      </div>
+      <p class="honest">Honest timeline: at 2 hours a day, Band 6.0–6.5 takes about 9–12 months from zero.
+        Anyone promising it in 30 days is not telling the truth. <span class="hi-hint">Roz thoda, roz pakka.</span></p>
+    </div>
+  </section>
 
-<section id="view-course" class="view"><h2>IELTS Course — Zero to Band 7+</h2><div id="course"></div></section>
+  <!-- ============ LESSONS / LESSON VIEWER ============ -->
+  <section id="view-lessons" class="view" aria-labelledby="lessons-title">
+    <div class="section-head">
+      <p class="eyebrow">Lessons</p>
+      <h2 id="lessons-title">Lesson library</h2>
+      <p class="sub">Pick a level, open a lesson, and follow the loop: new words → grammar bite →
+        skill practice → speak or write → quick test.</p>
+    </div>
 
-<section id="view-book" class="view"><h2>My Word Book</h2><p class="sub">Saved aur galti wale words yahan review honge.</p><div id="book"></div></section>
+    <div class="lesson-toolbar">
+      <div class="level-chips" id="levelChips" role="group" aria-label="Filter lessons by level"></div>
+      <label class="search-box">
+        <span class="sr-only">Search lessons</span>
+        <input id="lessonSearch" type="search" autocomplete="off" placeholder="Search lessons… e.g. market, tense, essay">
+      </label>
+    </div>
+    <p class="lesson-status" id="lessonStatus" role="status" aria-live="polite"></p>
+
+    <div class="lesson-layout">
+      <div class="lesson-list" id="lessonList" aria-label="Lessons"></div>
+      <article class="lesson-viewer card-flat" id="lessonViewer" aria-live="polite"></article>
+    </div>
+  </section>
+
+  <!-- ============ LEARN WORDS ============ -->
+  <section id="view-learn" class="view" aria-labelledby="learn-title">
+    <div class="section-head">
+      <p class="eyebrow">Vocabulary</p>
+      <h2 id="learn-title">Learn words by typing</h2>
+      <p class="sub">Read the word, understand its Hindi meaning, then type it correctly.
+        Mistakes go to your Word Book for review.</p>
+    </div>
+    <div class="card">
+      <div class="word" id="word">Loading…</div>
+      <div class="phon" id="phon"></div>
+      <div class="meaning" id="meaning"></div>
+      <div class="example" id="example"></div>
+      <label class="sr-only" for="typing">Type the word</label>
+      <input id="typing" autocomplete="off" autocapitalize="none" placeholder="Type the word here…">
+      <div class="row">
+        <button onclick="speak()">🔊 Listen</button>
+        <button onclick="nextWord()">Next word →</button>
+        <button onclick="saveWord()">★ Save to Word Book</button>
+      </div>
+      <div class="progress" aria-hidden="true"><i id="bar"></i></div>
+      <small id="counter"></small>
+    </div>
+  </section>
+
+  <!-- ============ FLASHCARDS ============ -->
+  <section id="view-flash" class="view" aria-labelledby="flash-title">
+    <div class="section-head">
+      <p class="eyebrow">Memory</p>
+      <h2 id="flash-title">Flashcards</h2>
+      <p class="sub">See the word, recall the Hindi meaning in your head, then tap the card to check.</p>
+    </div>
+    <div class="card flip" id="flash" onclick="flip()" role="button" tabindex="0"
+         aria-label="Flashcard — activate to reveal the meaning"
+         onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();flip()}">
+      <div class="word" id="flashFront"></div>
+      <div class="meaning hidden" id="flashBack"></div>
+      <small class="flip-hint">Tap to flip</small>
+    </div>
+    <div class="row">
+      <button onclick="flashNext(false)">✗ I don't know it yet</button>
+      <button class="primary" onclick="flashNext(true)">✓ I remember it</button>
+    </div>
+  </section>
+
+  <!-- ============ DICTATION ============ -->
+  <section id="view-dictation" class="view" aria-labelledby="dict-title">
+    <div class="section-head">
+      <p class="eyebrow">Listening</p>
+      <h2 id="dict-title">Dictation</h2>
+      <p class="sub">Listen carefully and write what you hear — core practice for IELTS Listening.
+        <span class="hi-hint">Sunno, phir bina dekhe likho.</span></p>
+    </div>
+    <div class="card">
+      <button class="primary" onclick="dictate()">🔊 Play the word</button>
+      <label class="sr-only" for="dictInput">Write the word you heard</label>
+      <input id="dictInput" autocomplete="off" autocapitalize="none" placeholder="Write what you heard…">
+      <div class="row">
+        <button onclick="checkDict()">Check answer</button>
+        <button onclick="nextDict()">Next word →</button>
+      </div>
+      <p id="dictResult" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- ============ DICTIONARY ============ -->
+  <section id="view-dictionary" class="view" aria-labelledby="dict2-title">
+    <div class="section-head">
+      <p class="eyebrow">Reference</p>
+      <h2 id="dict2-title">Dictionary</h2>
+      <p class="sub">Search the IELTS word list — every entry shows Hindi (Devanagari) + Hinglish meaning,
+        pronunciation and an example sentence.</p>
+    </div>
+    <label class="sr-only" for="search">Search the dictionary</label>
+    <input id="search" type="search" autocomplete="off" placeholder="Search a word… e.g. cancel">
+    <div id="results"></div>
+  </section>
+
+  <!-- ============ WORD BOOK ============ -->
+  <section id="view-book" class="view" aria-labelledby="book-title">
+    <div class="section-head">
+      <p class="eyebrow">Review</p>
+      <h2 id="book-title">My Word Book</h2>
+      <p class="sub">Words you saved and words you got wrong — review them until they stick.
+        <span class="hi-hint">Galti wale words yahin sudhrenge.</span></p>
+    </div>
+    <div id="book"></div>
+  </section>
+
 </main>
-<footer>AngreziKeys IELTS · Made by <b>Shadab Shaikh</b> · MIT License · Apna scratch-built software</footer>
-<script src="js/app.js"></script></body></html>
+
+<footer>
+  <p><b>AngreziKeys</b> — English First, Then IELTS · Made by <b>Shadab Shaikh</b> · MIT License</p>
+  <p class="foot-hi">Roz thoda, roz pakka — a little every day, every day for sure.</p>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
