@@ -111,14 +111,18 @@
       "electron/**",
       "dist-web/**",
       "build/icon.png",
+      "LICENSE",
+      "NOTICE.md",
       "data/*.json",
       "package.json"
     ],
     "nsis": {
       "artifactName": "AngreziKeys-Setup-${version}.exe",
+      "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
-      "oneClick": true,
+      "license": "build/terms.txt",
+      "oneClick": false,
       "perMachine": false,
       "shortcutName": "AngreziKeys"
     },

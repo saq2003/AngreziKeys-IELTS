@@ -92,6 +92,9 @@ assert.match(mainJs, /\\0/, 'electron/main.js must reject null bytes')
 
 const pkg = JSON.parse(fs.readFileSync(path.join(root, 'package.json'), 'utf8'))
 assert.ok(pkg.build.files.includes('build/icon.png'), 'build.files must include build/icon.png')
+assert.equal(pkg.build.nsis.oneClick, false, 'NSIS installer must show wizard instead of one-click silent install')
+assert.equal(pkg.build.nsis.license, 'build/terms.txt', 'NSIS installer must show Terms & Conditions license screen')
+assert.ok(fs.existsSync(path.join(root, pkg.build.nsis.license)), 'build/terms.txt must exist')
 
 const viteCfg = fs.readFileSync(path.join(root, 'vite.config.ts'), 'utf8')
 assert.match(viteCfg, /try\s*\{[\s\S]*decodeURIComponent/, 'vite.config.ts must wrap decodeURIComponent')

@@ -1,0 +1,44 @@
+AngreziKeys - Terms and Conditions & License Agreement
+Version 1.1.0
+
+Please read these Terms and Conditions carefully before installing AngreziKeys.
+By clicking "I Agree" and installing this software, you accept these terms.
+
+1. License (GNU GPLv3)
+AngreziKeys is free, open-source software distributed under the GNU General
+Public License v3.0 (GPLv3). The user interface, typing engine, keyboards,
+dark mode system, animations, and local IndexedDB/FSRS components are ported
+from Qwerty Learner by RealKai42 (Kaiyi) and contributors:
+  https://github.com/RealKai42/qwerty-learner
+
+The 700,000-word English/Hindi/Hinglish/IELTS dataset, Hinglish course
+lessons, and Windows/Android packaging are maintained in:
+  https://github.com/saq2003/AngreziKeys-IELTS
+
+You may use, study, modify, and redistribute this software under the terms
+of GNU GPLv3, provided copyright notices and GPLv3 terms are preserved.
+
+2. Privacy and Offline Storage
+AngreziKeys stores your learning progress, settings, Word Book, Error Book,
+and review schedules locally on your device. No analytics, tracking scripts,
+or Mixpanel/Google telemetry are included. Optional auto-update checks query
+GitHub Releases for newer versions of the installer.
+
+3. Pronunciation & Audio
+Word pronunciation uses your operating system's built-in speech voices
+(Web Speech API). No third-party Chinese dictionary audio APIs are used.
+
+4. Educational Disclaimer & Trademarks
+AngreziKeys is an independent learning tool. It is not affiliated with,
+endorsed by, or sponsored by IELTS, IDP Education, the British Council, or
+Cambridge University Press & Assessment. "IELTS" is used solely to describe
+the exam format for study purposes. No specific exam band score is guaranteed.
+
+5. No Warranty & Limitation of Liability
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+CONTRIBUTORS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING
+FROM THE USE OF THIS SOFTWARE.
+
+Click "I Agree" to continue installing AngreziKeys, or "Cancel" to exit.
