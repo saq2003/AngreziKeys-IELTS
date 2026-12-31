@@ -29,6 +29,14 @@ jobs:
       - name: Install dependencies
         run: npm install
 
+      - name: Ensure logo.png exists
+        run: |
+          if [ ! -f logo.png ] && [ -f logo.svg ]; then
+            sudo apt-get update
+            sudo apt-get install -y librsvg2-bin
+            rsvg-convert -w 512 -h 512 logo.svg -o logo.png
+          fi
+
       - name: Prepare web assets for Android
         run: npm run android:prepare
 
