@@ -441,12 +441,7 @@ function meaning(w) {
   return `${esc(hi)}${w.english ? `<br><small>${esc(w.english)}</small>` : ''}`;
 }
 async function loadWords() {
-  for (const p of [1, 2, 3, 4, 5]) {
-    try {
-      const r = await fetch(`data/angrezikeys-ielts-part${p}.json`);
-      if (r.ok) words.push(...await r.json());
-    } catch { /* keep going — partial data is still useful */ }
-  }
+  const parts=await Promise.all([1,2,3,4,5].map(async p=>{try{const r=await fetch(`data/angrezikeys-ielts-part${p}.json`);return r.ok?await r.json():[]}catch{return[]}})); parts.forEach(a=>words.push(...a));
   words = words.filter(w => w && w.name);
   if (!words.length) {
     $('word').textContent = 'Word list unavailable';
@@ -470,7 +465,7 @@ function render() {
   $('bar').style.width = ((idx % 100) + 1) + '%';
   $('counter').textContent = `Word ${idx + 1} of ${words.length}`;
 }
-function nextWord() { if (!words.length) return; idx = (idx + 1) % words.length; store.set('idx', idx); render(); }
+function nextWord() { clearTimeout(window._akT); if (!words.length) return; idx = (idx + 1) % words.length; store.set('idx', idx); render(); }
 function speak() { if (words[idx]) speakText(words[idx].name); }
 function saveWord() {
   if (!words[idx]) return;
@@ -486,7 +481,7 @@ $('typing').addEventListener('input', e => {
     if (!countedThisWord) { attempts++; correct++; countedThisWord = true; }
     const learned = new Set(store.get('learned', [])); learned.add(w.name);
     store.set('learned', [...learned]); updateStats();
-    setTimeout(nextWord, 450);
+    clearTimeout(window._akT); window._akT=setTimeout(nextWord,450);
   } else if (w.name.toLowerCase().startsWith(typed)) {
     e.target.className = '';
   } else {
