@@ -1,0 +1,54 @@
+name: Build Windows Installer
+
+# Tag push (v1.0.0) -> builds .exe and publishes a GitHub Release automatically.
+# Manual run (Actions tab -> Run workflow) -> builds .exe as a downloadable artifact.
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Build Windows installer (.exe)
+        run: npm run dist:win
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Upload installer as artifact (manual runs)
+        if: github.event_name == 'workflow_dispatch'
+        uses: actions/upload-artifact@v4
+        with:
+          name: AngreziKeys-Windows
+          path: dist/*.exe
+          if-no-files-found: error
+
+      - name: Publish GitHub Release (tag runs)
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          name: AngreziKeys ${{ github.ref_name }}
+          body: |
+            **AngreziKeys — English First. IELTS Next.** By Shadab Shaikh.
+
+            Windows mein install karne ke liye **AngreziKeys-Setup** wali .exe download karke double-click karo.
+            Bina install chalana hai toh **AngreziKeys-Portable** wali .exe chalao.
+
+            Note: installer signed nahi hai, isliye Windows SmartScreen "More info -> Run anyway" maang sakta hai.
+          files: dist/*.exe
+          fail_on_unmatched_files: true
