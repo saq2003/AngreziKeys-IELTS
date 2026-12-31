@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AngreziKeys IELTS — English from Zero by Shadab Shaikh</title>
+<meta name="description" content="Learn IELTS English from zero with Hindi and Hinglish meanings. 19,700 words, typing, listening, dictation and flashcards.">
+<link rel="icon" href="logo.svg"><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header><div class="brand"><img src="logo.svg" alt="AngreziKeys logo"><div><strong>AngreziKeys <span>IELTS</span></strong><small>English from Zero · by Shadab Shaikh</small></div></div>
+<nav id="nav"></nav></header>
+<main>
+<section class="hero"><h1>IELTS English,<br><em>bilkul zero se.</em></h1>
+<p>Interface English mein hai, har word ka meaning <b>Hindi + Hinglish</b> mein. Roz 2 ghante, step by step — Listening, Reading, Writing, Speaking.</p>
+<div class="stats"><div><b id="totalWords">19,700</b><span>IELTS words</span></div><div><b id="learned">0</b><span>Words learned</span></div><div><b id="streak">0</b><span>Day streak</span></div><div><b id="accuracy">—</b><span>Typing accuracy</span></div></div>
+<button class="primary" onclick="show('learn')">Start Learning →</button></section>
+
+<section id="view-learn" class="view"><h2>Learn Words</h2><p class="sub">Type the word. Galti ho toh word book mein chala jayega, phir review hoga.</p>
+<div class="card"><div class="word" id="word">Loading…</div><div class="phon" id="phon"></div>
+<div class="meaning" id="meaning"></div><div class="example" id="example"></div>
+<input id="typing" autocomplete="off" placeholder="Type the word here…">
+<div class="row"><button onclick="speak()">🔊 Listen</button><button onclick="nextWord()">Next →</button><button onclick="saveWord()">★ Save</button></div>
+<div class="progress"><i id="bar"></i></div><small id="counter"></small></div></section>
+
+<section id="view-flash" class="view"><h2>Flashcards</h2><p class="sub">Word dekho, meaning yaad karo, phir flip karo.</p>
+<div class="card flip" id="flash" onclick="flip()"><div class="word" id="flashFront"></div><div class="meaning hidden" id="flashBack"></div></div>
+<div class="row"><button onclick="flashNext(false)">✗ Nahi aaya</button><button class="primary" onclick="flashNext(true)">✓ Yaad hai</button></div></section>
+
+<section id="view-dictation" class="view"><h2>Dictation</h2><p class="sub">Sunno, phir bina dekhe likho. IELTS Listening ki practice.</p>
+<div class="card"><button class="primary" onclick="dictate()">🔊 Play Word</button>
+<input id="dictInput" autocomplete="off" placeholder="Jo suna, woh likho…">
+<div class="row"><button onclick="checkDict()">Check</button><button onclick="nextDict()">Next →</button></div>
+<p id="dictResult"></p></div></section>
+
+<section id="view-dictionary" class="view"><h2>Dictionary</h2><p class="sub">19,700 IELTS words — Hindi + Hinglish meaning ke saath.</p>
+<input id="search" placeholder="Search word… e.g. cancel">
+<div id="results"></div></section>
+
+<section id="view-course" class="view"><h2>IELTS Course — Zero to Band 7+</h2><div id="course"></div></section>
+
+<section id="view-book" class="view"><h2>My Word Book</h2><p class="sub">Saved aur galti wale words yahan review honge.</p><div id="book"></div></section>
+</main>
+<footer>AngreziKeys IELTS · Made by <b>Shadab Shaikh</b> · MIT License · Apna scratch-built software</footer>
+<script src="js/app.js"></script></body></html>
