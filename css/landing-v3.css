@@ -128,3 +128,124 @@ footer .brand-text strong{color:#fff}
   .brand-text small{display:none}
   .header-dl{padding:9px 13px}
 }
+
+/* ===== Final harmonious palette — matched to logo gradient teal→blue→violet. By Tuppers. Logo unchanged. ===== */
+:root{
+  --teal:#0aa79b; --teal-bright:#17c3b2; --blue:#3b6fd4; --violet:#7c4dff; --violet-dark:#6538e0;
+  --ink:#14172e; --ink-soft:#1d2142;
+  --bg:#f5f6fc; --surface:#ffffff; --surface-soft:#f2f4fd;
+  --line:#e2e6f4; --line-strong:#c9d1ec;
+  --text:#14172e; --muted:#525876; --faint:#767da0;
+  --grad:linear-gradient(120deg,#0fb5a8 0%,#3b6fd4 52%,#7c4dff 100%);
+  --grad-soft:linear-gradient(120deg,rgba(15,181,168,.14),rgba(59,111,212,.12) 52%,rgba(124,77,255,.14));
+  --shadow-sm:0 1px 2px rgba(20,23,46,.05),0 6px 18px rgba(59,80,180,.07);
+  --shadow:0 24px 60px rgba(43,52,140,.16);
+  --ring:0 0 0 4px rgba(124,77,255,.20);
+}
+body{background:
+  radial-gradient(1000px 520px at 92% -8%,rgba(124,77,255,.16),transparent 60%),
+  radial-gradient(900px 500px at -10% 6%,rgba(15,181,168,.16),transparent 58%),
+  radial-gradient(700px 420px at 55% 0%,rgba(59,111,212,.10),transparent 60%),
+  var(--bg);color:var(--text)}
+::selection{background:rgba(124,77,255,.25);color:var(--ink)}
+:focus-visible{outline-color:var(--violet)}
+/* header */
+.topbar{background:rgba(245,246,252,.86);border-bottom:1px solid var(--line);box-shadow:0 6px 24px rgba(43,52,140,.06)}
+nav{background:#fff;border:1px solid var(--line);box-shadow:var(--shadow-sm)}
+nav button{color:var(--muted)}
+nav button:hover{background:var(--surface-soft);color:var(--ink)}
+nav button.active{background:var(--grad);color:#fff;box-shadow:0 6px 16px rgba(90,80,220,.35)}
+.dl-btn,.header-dl{background:var(--grad);color:#fff!important;border:0;box-shadow:0 10px 24px rgba(90,80,220,.35)}
+.dl-btn:hover{box-shadow:0 16px 34px rgba(90,80,220,.45)}
+.header-dl{box-shadow:0 8px 20px rgba(90,80,220,.32)}
+/* hero */
+.v3-kicker{border:1px solid var(--line-strong);background:#fff;box-shadow:var(--shadow-sm);color:var(--ink)}
+.v3-kicker i{background:var(--teal);box-shadow:0 0 0 4px rgba(15,181,168,.18)}
+.v3-hero{padding:72px 0 60px}
+.v3-hero h1{color:var(--ink)}
+.v3-hero h1 em{font-style:italic;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.v3-hero h1 .hl{background:linear-gradient(transparent 64%,rgba(124,77,255,.28) 64%);padding:0 6px}
+.v3-sub{color:var(--muted)} .v3-sub b{color:var(--ink)}
+.v3-dl{background:var(--grad);border:0;box-shadow:0 16px 36px rgba(90,80,220,.40)}
+.v3-dl:hover{transform:translateY(-2px);box-shadow:0 22px 44px rgba(90,80,220,.48)}
+.v3-start{background:#fff;color:var(--ink);border:1px solid var(--line-strong);box-shadow:var(--shadow-sm)}
+.v3-start:hover{background:var(--surface-soft);border-color:var(--violet);color:var(--violet-dark)}
+.v3-note{color:var(--faint)}
+.v3-proof{background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);border-radius:20px}
+.v3-proof div{border-left:1px solid var(--line)}
+.v3-proof b{color:var(--ink)} .v3-proof span{color:var(--muted)}
+/* practice panel — deep indigo ink, logo-gradient accents */
+.v3-panel{background:radial-gradient(560px 300px at 85% -10%,rgba(124,77,255,.38),transparent 62%),radial-gradient(480px 260px at -10% 110%,rgba(15,181,168,.30),transparent 60%),#12142b;color:#f2f4ff;box-shadow:0 40px 90px rgba(24,28,80,.42)}
+.v3-panel::before{background:var(--grad);color:#fff;border:0;box-shadow:0 10px 24px rgba(90,80,220,.45)}
+.v3-panel-top{color:#a6abd0}
+.v3-levels span{border-color:#343a63;color:#c3c8e8;background:rgba(255,255,255,.03)}
+.v3-levels .on{background:#fff;color:#12142b;border-color:#fff}
+.v3-levels .ielts{color:#c4a8ff;border-color:rgba(124,77,255,.65);background:rgba(124,77,255,.14)}
+.v3-word-label{color:#8f96c4}
+.v3-meaning{color:var(--teal-bright)}
+.v3-input{border-color:#343a63;background:rgba(255,255,255,.05);color:#fff}
+.v3-input .cursor{background:var(--teal-bright)}
+.v3-keys span{border-color:#343a63;background:rgba(255,255,255,.05);color:#c3c8e8}
+.v3-panel-foot{color:#a6abd0}
+/* marquee + rows */
+.v3-marquee{background:linear-gradient(90deg,#0d8f83,#2f5fc0 52%,#6538e0);color:#fff}
+.v3-rows-head h2{color:var(--ink)}
+.v3-rows-head h2 em{font-style:italic;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.v3-row{border-top:1px solid var(--line);color:var(--text)}
+.v3-row:last-child{border-bottom:1px solid var(--line)}
+.v3-row:hover{background:rgba(255,255,255,.72)}
+.v3-row .no{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.v3-row p{color:var(--muted)}
+.v3-row .arr{color:var(--violet)}
+/* download */
+.v3-download{background:radial-gradient(720px 380px at 92% -16%,rgba(124,77,255,.42),transparent 62%),radial-gradient(560px 300px at -8% 112%,rgba(15,181,168,.34),transparent 60%),#12142b;box-shadow:0 40px 90px rgba(24,28,80,.40)}
+.v3-download h2 em{font-style:italic;background:linear-gradient(120deg,#17c3b2,#7aa5f0 55%,#c4a8ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.v3-download p{color:#b9bee0}
+.v3-dl-card{background:#fff;color:var(--text);border:0;box-shadow:0 18px 44px rgba(6,8,32,.38)}
+.v3-dl-card span{color:var(--muted)} .v3-dl-card small{color:var(--faint)}
+.v3-dl-card.main{box-shadow:0 0 0 3px rgba(23,195,178,.85),0 22px 50px rgba(6,8,32,.42)}
+.v3-badge{background:var(--grad);border:0;color:#fff;box-shadow:0 8px 20px rgba(90,80,220,.45)}
+.v3-dl-note{color:#9aa1c8!important} .v3-dl-note a{color:var(--teal-bright)}
+/* app views */
+.card,.card-flat,.level-card,.lesson-item,.empty-state,#results>div,#book>div,.bento article,.steps article,.faq details{background:var(--surface);border-color:var(--line);box-shadow:var(--shadow-sm)}
+.card::before{background:var(--grad)}
+.word{color:var(--ink)} .meaning{color:#0a8a7f}
+input{background:#fff;color:var(--text);border-color:var(--line-strong);caret-color:var(--violet)}
+input:focus{border-color:var(--violet);box-shadow:var(--ring)}
+button{background:#fff;color:var(--text);border-color:var(--line-strong)}
+button:hover{border-color:var(--violet);color:var(--violet-dark)}
+button.primary{background:var(--grad);color:#fff;border:0;box-shadow:0 12px 28px rgba(90,80,220,.36)}
+button.primary:hover{background:var(--grad);color:#fff;filter:brightness(1.06)}
+.lesson-list{background:var(--surface-soft);border-color:var(--line)}
+.lesson-item.active{background:#fff;border-left-color:var(--violet)}
+.level-chips{background:#fff;border:1px solid var(--line)}
+.level-chips button.active{background:var(--grad);color:#fff;box-shadow:0 6px 16px rgba(90,80,220,.32)}
+.lv-word,.plan-grid div{background:var(--surface-soft);border-color:var(--line)}
+.lv-word b{color:var(--ink)} .lv-word .w-meaning{color:#0a8a7f}
+.level-code{color:var(--ink)} .hi-hint{color:#0a8a7f}
+.eyebrow{background:#fff;border:1px solid var(--line-strong);color:var(--violet-dark)}
+.strip{background:#fff;border:1px solid var(--line);box-shadow:var(--shadow)}
+.strip b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.compare-wrap{background:#fff;border:1px solid var(--line)}
+.compare .us{color:#0a8a7f;background:rgba(15,181,168,.08)}
+.compare thead .us{color:var(--violet-dark)}
+.step-no{background:var(--grad);color:#fff;box-shadow:0 8px 20px rgba(90,80,220,.35)}
+.faq summary::after{color:var(--violet)}
+.final-cta{background:radial-gradient(760px 380px at 50% -12%,rgba(124,77,255,.44),transparent 65%),radial-gradient(540px 280px at 88% 112%,rgba(15,181,168,.34),transparent 60%),#12142b;border:0;box-shadow:0 40px 90px rgba(24,28,80,.40)}
+.dl-btn-ghost{background:transparent;border:1.5px solid #4a5080;color:#fff!important;box-shadow:none}
+.dl-btn-ghost:hover{border-color:var(--teal-bright);color:var(--teal-bright)!important}
+footer{background:#10122a;color:#c3c8e8}
+footer .brand-text strong{color:#fff}
+.foot-brand p,.foot-col a{color:#a6abd0}
+.foot-col a:hover{color:var(--teal-bright)}
+.foot-base{border-color:#262b52;color:#8f96c4}
+@media(max-width:900px){.header-dl{box-shadow:0 8px 20px rgba(90,80,220,.32)}}
+/* legacy token remap so no amber/yellow survives anywhere */
+:root{--amber:#7c4dff;--amber-soft:#efe9ff;--amber-ink:#6538e0;--green:#0a8a7f;--green-soft:#dcf5f1;--indigo:#5a50dc;--indigo-dark:#4a3fd0;--indigo-deep:#23265c;--indigo-soft:#eef0fe;--indigo-line:#ccd2f5}
+.phase-badge,.lesson-item .li-level.ielts,.lv-kicker .li-level.ielts{background:var(--grad);color:#fff}
+.level-card.ielts .node{border-color:var(--violet);background:var(--violet);color:#fff}
+.level-card.ielts .level-code{color:var(--violet-dark)}
+.level-card.ielts .level-band{color:var(--violet-dark);background:#efe9ff;border-color:#d6c8f5}
+.path::before{background:var(--grad)}
+.stats div::before{background:var(--grad)}
+.progress i,.level-progress i{background:var(--grad)}
