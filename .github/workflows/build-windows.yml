@@ -1,7 +1,8 @@
 name: Build Windows Installer
 
-# Tag push (v1.0.0) -> builds .exe and publishes a GitHub Release automatically.
-# Manual run (Actions tab -> Run workflow) -> builds .exe as a downloadable artifact.
+# Tag push (v1.1.0) -> builds .exe files and attaches them to the GitHub Release.
+# Manual run (Actions tab -> Run workflow) -> builds .exe files as a downloadable artifact.
+# Release title and notes are managed on the Releases page and are not overwritten here.
 on:
   push:
     tags: ['v*']
@@ -38,17 +39,9 @@ jobs:
           path: dist/*.exe
           if-no-files-found: error
 
-      - name: Publish GitHub Release (tag runs)
-        if: startsWith(github.ref, 'refs/tags/v')
+      - name: Attach .exe files to GitHub Release (tag runs)
+        if: startsWith(github.ref, 'refs/tags/')
         uses: softprops/action-gh-release@v2
         with:
-          name: AngreziKeys ${{ github.ref_name }}
-          body: |
-            **AngreziKeys — English First. IELTS Next.** By Shadab Shaikh.
-
-            Windows mein install karne ke liye **AngreziKeys-Setup** wali .exe download karke double-click karo.
-            Bina install chalana hai toh **AngreziKeys-Portable** wali .exe chalao.
-
-            Note: installer signed nahi hai, isliye Windows SmartScreen "More info -> Run anyway" maang sakta hai.
           files: dist/*.exe
           fail_on_unmatched_files: true
