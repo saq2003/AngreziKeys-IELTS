@@ -35,12 +35,17 @@ function createWindow() {
     title: 'AngreziKeys — English First, Then IELTS',
     icon: path.join(APP_ROOT, 'build', 'icon.png'),
     autoHideMenuBar: true,
+    show: false,
+    backgroundColor: '#f6f7fc',
     webPreferences: {
       nodeIntegration: false,
       contextIsolation: true,
       sandbox: true,
+      spellcheck: false,
+      backgroundThrottling: false,
     },
   });
+  win.once('ready-to-show', () => win.show());
   win.loadURL('app://angrezikeys/index.html');
   // External links open in the user's browser, never inside the app.
   win.webContents.setWindowOpenHandler(({ url }) => {

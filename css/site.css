@@ -506,3 +506,11 @@ footer .brand-text small{color:#8f96c4}
 #liveTyped .bad{color:#fb7185}
 @media(max-width:720px){.kb-row button{height:36px;font-size:.62rem;border-radius:6px;border-bottom-width:2px}}
 @media(max-width:380px){.kb-row button{height:32px;font-size:.55rem}}
+
+/* Performance: skip off-screen rendering, isolate heavy panel, cheaper mobile blur */
+.block,.download,.final-cta,footer{content-visibility:auto;contain-intrinsic-size:auto 640px}
+.panel{contain:layout paint}
+.keyboard{contain:layout paint}
+.marquee-track{will-change:transform}
+@media(max-width:760px){.topbar{backdrop-filter:none;background:rgba(246,247,252,.96)}}
+@media(prefers-reduced-motion:reduce){.marquee-track{will-change:auto}}

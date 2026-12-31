@@ -11,8 +11,7 @@
       "logo.svg",
       "css/**",
       "js/**",
-      "data/**",
-      "course/**",
+      "data/*.json",
       "package.json"
     ],
     "nsis": {
@@ -51,9 +50,9 @@
         }
       ]
     },
-    "copyright": "Copyright © 2026 Tuppers"
+    "copyright": "Copyright \u00a9 2026 Tuppers"
   },
-  "description": "AngreziKeys — English First (A0 to C2), Then IELTS. By Tuppers.",
+  "description": "AngreziKeys \u2014 English First (A0 to C2), Then IELTS. By Tuppers.",
   "devDependencies": {
     "electron": "^31.7.0",
     "electron-builder": "^24.13.3",
@@ -70,7 +69,7 @@
     "test": "node tests/smoke.test.mjs"
   },
   "version": "1.0.1",
-  "homepage": "https://saq2003.github.io/AngreziKeys-IELTS/",
+  "homepage": "https://angrezikeys.vercel.app/",
   "repository": {
     "type": "git",
     "url": "https://github.com/saq2003/AngreziKeys-IELTS.git"

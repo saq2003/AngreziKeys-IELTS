@@ -6,10 +6,21 @@
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c =>
   ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const store = {
-  get(k, d) { try { return JSON.parse(localStorage.getItem('ak-' + k)) ?? d; } catch { return d; } },
-  set(k, v) { try { localStorage.setItem('ak-' + k, JSON.stringify(v)); } catch { /* private mode */ } }
-};
+const store = (() => {
+  const cache = new Map(), pending = new Map(); let timer = 0;
+  const flush = () => { clearTimeout(timer); timer = 0;
+    for (const [k, v] of pending) { try { localStorage.setItem('ak-' + k, JSON.stringify(v)); } catch {} }
+    pending.clear(); };
+  addEventListener('pagehide', flush);
+  document.addEventListener('visibilitychange', () => { if (document.hidden) flush(); });
+  return {
+    get(k, d) { if (cache.has(k)) return cache.get(k);
+      let v; try { v = JSON.parse(localStorage.getItem('ak-' + k)) ?? d; } catch { v = d; }
+      cache.set(k, v); return v; },
+    set(k, v) { cache.set(k, v); pending.set(k, v);
+      if (!timer) timer = setTimeout(flush, 250); } // coalesce rapid typing writes
+  };
+})();
 const asArray = v => Array.isArray(v) ? v : (v == null || v === '' ? [] : [v]);
 const firstStr = (obj, keys) => {
   for (const k of keys) {
@@ -259,6 +270,8 @@ function normaliseLesson(raw, inheritedLevel, index) {
   };
 }
 
+let lessonsPromise=null;
+function ensureLessons(){ if(!lessonsPromise) lessonsPromise=loadLessons(); return lessonsPromise; }
 async function loadLessons() {
   try {
     const r = await fetch('data/course-lessons.json');
@@ -283,6 +296,7 @@ async function loadLessons() {
     lessonsSource = 'starter';
   }
   lessons.sort((a, b) => (LEVEL_ORDER[a.level] - LEVEL_ORDER[b.level]) || (a.order - b.order));
+  for (const l of lessons) l._search = [l.title,l.hint,l.desc,l.level,...l.words.map(w=>w.en+' '+w.meaning)].join(' ').toLowerCase();
   if (!lessons.some(l => l.level === activeLevel) && activeLevel !== 'ALL') activeLevel = 'ALL';
   renderPath(); renderChips(); renderLessonList(); updateStats();
 }
@@ -290,13 +304,12 @@ async function loadLessons() {
 /* ============================== Lesson list + viewer ============================== */
 function filteredLessons() {
   const q = ($('lessonSearch').value || '').trim().toLowerCase();
-  return lessons.filter(l =>
-    (activeLevel === 'ALL' || l.level === activeLevel) &&
-    (!q || [l.title, l.hint, l.desc, l.level, ...l.words.map(w => w.en + ' ' + w.meaning)]
-      .join(' ').toLowerCase().includes(q)));
+  return lessons.filter(l => (activeLevel === 'ALL' || l.level === activeLevel) &&
+    (!q || (l._search || '').includes(q)));
 }
 function renderChips() {
-  const counts = code => lessons.filter(l => l.level === code).length;
+  const countMap = {}; for (const l of lessons) countMap[l.level]=(countMap[l.level]||0)+1;
+  const counts = code => countMap[code]||0;
   $('levelChips').innerHTML =
     `<button type="button" data-chip="ALL" class="${activeLevel === 'ALL' ? 'active' : ''}">All levels</button>` +
     LEVELS.map(l => `<button type="button" data-chip="${l.code}" class="${activeLevel === l.code ? 'active' : ''}"
@@ -323,7 +336,8 @@ function renderLessonList() {
     return;
   }
   if (!list.some(l => l.id === activeLessonId)) activeLessonId = list[0].id;
-  $('lessonList').innerHTML = list.map(l => `
+  const visible = list.length > 40 ? [...list.slice(0,40), ...(list.slice(40).some(l=>l.id===activeLessonId)?[list.find(l=>l.id===activeLessonId)]:[])] : list;
+  $('lessonList').innerHTML = visible.map(l => `
     <button type="button" class="lesson-item${l.id === activeLessonId ? ' active' : ''}" data-lesson="${esc(l.id)}">
       <span class="li-top"><span class="li-level${isIeltsLevel(l.level) ? ' ielts' : ''}">${l.level}</span>
         <span class="li-meta">${esc(lessonMeta(l))}</span>
@@ -427,6 +441,8 @@ function show(v) {
   const el = $('view-' + v);
   if (el) el.classList.add('on');
   document.querySelectorAll('nav button').forEach(b => { const on=b.dataset.v===v; b.classList.toggle('active',on); on?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'); });
+  if (['learn','flash','dictation','dictionary','book'].includes(v)) ensureWords();
+  if (v === 'lessons' || v === 'path') ensureLessons();
   if (v === 'book') renderBook();
   if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
@@ -613,6 +629,8 @@ function updateWordCounts(done) {
   }
   if (words[idx]) $('counter').textContent = `Word ${idx + 1} of ${words.length}`;
 }
+let wordsPromise=null;
+function ensureWords(){ if(!wordsPromise) wordsPromise=loadWords(); return wordsPromise; }
 async function loadWords() {
   let initialised = false;
   const state = await loadDictionaryParts({
@@ -629,7 +647,7 @@ async function loadWords() {
       if (s.done) dictLoading = false;
       updateWordCounts(s.done);
       // Results already on screen fill in as more parts arrive.
-      if (initialised && $('search').value.trim().length >= 2) runSearch();
+      if (initialised && $('search').value.trim().length >= 2 && (s.done || !window._akSearchAt || Date.now()-window._akSearchAt>600)) { window._akSearchAt=Date.now(); runSearch(); }
       if (s.done && document.querySelector('#view-book.on')) renderBook();
     }
   });
@@ -795,9 +813,13 @@ renderPath();
 renderChips();
 show('path');
 window.scrollTo(0, 0);
-loadLessons();
-loadWords();
 updateStats();
+// Landing stays instant: heavy course/dictionary data loads in idle time,
+// or immediately when the user opens a view that needs it (see show()).
+const idleBoot = fn => 'requestIdleCallback' in window
+  ? requestIdleCallback(fn, { timeout: 4000 }) : setTimeout(fn, 1200);
+idleBoot(() => ensureLessons());
+setTimeout(() => idleBoot(() => ensureWords()), 2500);
 
 /* ================= Live practice: clickable keyboard ================= */
 (function livePractice() {
@@ -816,6 +838,8 @@ updateStats();
     ['journey', 'यात्रा · yaatra'],
   ];
   let idx = 0, typed = '', hits = 0, tries = 0, caps = false, shift = false, locked = false;
+  const keyBtns = [...kb.querySelectorAll('button[data-key]')];
+  const keyMap = new Map(); for (const b of keyBtns) { const k=b.dataset.key.toLowerCase(); if(!keyMap.has(k)) keyMap.set(k,[]); keyMap.get(k).push(b); }
   const word = () => WORDS[idx][0];
 
   function render() {
@@ -827,17 +851,15 @@ updateStats();
       c === w[i] ? esc(c) : `<span class="bad">${esc(c)}</span>`).join('');
     accEl.textContent = tries ? Math.round(hits / tries * 100) + '%' : '—';
     const next = w[typed.length];
-    kb.querySelectorAll('button').forEach(b => {
-      const k = b.dataset.key;
-      b.classList.toggle('k-next', !!next && k.toLowerCase() === next.toLowerCase());
-      b.classList.toggle('k-hit', typed.toLowerCase().includes(k.toLowerCase()) && k.length === 1);
-      b.classList.toggle('k-on', (k === 'Caps' && caps) || (k === 'Shift' && shift));
-    });
+    const typedSet = new Set(typed.toLowerCase());
+    for (const b of keyBtns) { const k=b.dataset.key, kl=k.toLowerCase();
+      b.classList.toggle('k-next', !!next && kl === next.toLowerCase());
+      b.classList.toggle('k-hit', k.length===1 && typedSet.has(kl));
+      b.classList.toggle('k-on', (k==='Caps'&&caps)||(k==='Shift'&&shift)); }
   }
   function flash(key) {
-    const b = [...kb.querySelectorAll('button')]
-      .find(x => x.dataset.key.toLowerCase() === String(key).toLowerCase());
-    if (b) { b.classList.add('pressed'); setTimeout(() => b.classList.remove('pressed'), 140); }
+    for (const b of keyMap.get(String(key).toLowerCase()) || []) {
+      b.classList.add('pressed'); setTimeout(() => b.classList.remove('pressed'), 140); }
   }
   function complete() {
     locked = true;
