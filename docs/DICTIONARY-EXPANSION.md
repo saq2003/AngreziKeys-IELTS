@@ -1,6 +1,6 @@
 # Dictionary Expansion Plan — Toward 700,000 Entries
 
-Author: Tuppers. Current verified total: **92,809 unique entries** (parts 1–54).
+Author: Tuppers. Current verified total: **124,809 unique entries** (parts 1–74).
 
 ## Honest reality
 700,000 unique English headwords with accurate Hindi meanings do not exist in any
