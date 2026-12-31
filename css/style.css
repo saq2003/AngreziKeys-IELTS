@@ -296,3 +296,38 @@ footer p{margin:4px 0}
   body{background:#fff}
   .card,.card-flat,.level-card{box-shadow:none}
 }
+
+/* ---------- Premium redesign + download (by Tuppers) ---------- */
+body{background:radial-gradient(1100px 560px at 85% -10%,rgba(124,108,240,.28),transparent 60%),radial-gradient(900px 500px at -10% 0%,rgba(255,201,77,.22),transparent 55%),linear-gradient(180deg,#f4f4fd,#fbfbfe 420px)}
+.topbar{background:rgba(255,255,255,.82);box-shadow:0 8px 30px rgba(49,46,129,.08)}
+.top-actions{display:flex;align-items:center;gap:12px;min-width:0}
+.dl-btn{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#16a34a,#0b7a55);color:#fff!important;text-decoration:none;font-weight:800;padding:14px 24px;border-radius:14px;box-shadow:0 10px 24px rgba(11,122,85,.35);transition:transform .15s,box-shadow .15s;min-height:52px}
+.dl-btn:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(11,122,85,.42)}
+.dl-btn-small{padding:10px 18px;min-height:44px;border-radius:999px;white-space:nowrap;font-size:14.5px}
+.hero{position:relative;padding:72px 0 36px;text-align:left}
+.hero h1{font-size:clamp(52px,8.5vw,92px)}
+.hero-sub{font-size:20px}
+.hero-note{color:var(--faint);font-weight:650;margin:16px 0 0}
+.hero-cta{align-items:center}
+.hero-cta .primary{min-height:52px;border-radius:14px;font-size:16.5px}
+.stats div{border-radius:20px;box-shadow:0 14px 34px rgba(49,46,129,.10)}
+.download{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center;margin:34px 0 8px;padding:44px;border-radius:28px;color:#fff;background:radial-gradient(700px 380px at 90% -20%,rgba(255,201,77,.35),transparent 60%),linear-gradient(135deg,#171233,#312e81 55%,#4f46e5);box-shadow:0 28px 60px rgba(23,18,51,.35);scroll-margin-top:100px}
+.download h2{color:#fff;font-size:clamp(30px,4.5vw,44px)}
+.download-copy p{color:#d9d7f5;font-size:17px;line-height:1.7}
+.eyebrow-dark{background:rgba(255,201,77,.16);border-color:rgba(255,201,77,.5);color:var(--amber)}
+.download-points{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px;font-weight:650;color:#efefff}
+.download-cards{display:grid;gap:14px}
+.dl-card{position:relative;display:grid;gap:4px;background:#fff;color:var(--text);text-decoration:none;border-radius:20px;padding:24px 26px;box-shadow:0 18px 40px rgba(0,0,0,.25);transition:transform .15s,box-shadow .15s}
+.dl-card:hover{transform:translateY(-3px);box-shadow:0 24px 48px rgba(0,0,0,.32)}
+.dl-card strong{font-size:22px;color:#0b7a55;letter-spacing:-.3px}
+.dl-card span{font-weight:700;color:var(--muted)}
+.dl-card small{color:var(--faint)}
+.dl-card-main{outline:3px solid var(--amber)}
+.dl-card-badge{position:absolute;top:-13px;right:20px;background:var(--amber);color:var(--indigo-deep)!important;font-size:12px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;padding:5px 13px;border-radius:999px}
+.dl-note{color:#cfcdf2;font-size:14px;line-height:1.65;margin:2px 4px 0}
+.dl-note a{color:var(--amber);font-weight:750}
+.card,.card-flat,.level-card{border-radius:22px}
+.foot-dl a{color:var(--indigo-dark);font-weight:750;text-decoration:none}
+.foot-dl a:hover{text-decoration:underline}
+@media(max-width:900px){.download{grid-template-columns:1fr;padding:32px 24px}.top-actions{flex-direction:column;align-items:stretch}.dl-btn-small{justify-content:center}}
+@media(max-width:640px){.hero{padding-top:40px}.hero-cta .dl-btn,.hero-cta .primary{flex:1;justify-content:center;text-align:center}.download{padding:28px 20px;border-radius:22px}.dl-card strong{font-size:19px}}
