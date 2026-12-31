@@ -441,7 +441,7 @@ function meaning(w) {
   return `${esc(hi)}${w.english ? `<br><small>${esc(w.english)}</small>` : ''}`;
 }
 async function loadWords() {
-  const parts=await Promise.all([1,2,3,4,5].map(async p=>{try{const r=await fetch(`data/angrezikeys-ielts-part${p}.json`);return r.ok?await r.json():[]}catch{return[]}})); parts.forEach(a=>words.push(...a));
+  const parts=await Promise.all([1,2,3,4,5,6,7,8,9].map(async p=>{try{const r=await fetch(`data/angrezikeys-ielts-part${p}.json`);return r.ok?await r.json():[]}catch{return[]}})); parts.forEach(a=>words.push(...a));
   words = words.filter(w => w && w.name);
   if (!words.length) {
     $('word').textContent = 'Word list unavailable';

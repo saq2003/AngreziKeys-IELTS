@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/words-19%2C700-2563eb" alt="19,700 words">
+  <img src="https://img.shields.io/badge/words-22%2C900-2563eb" alt="22,900 words">
   <img src="https://img.shields.io/badge/levels-A0_to_C2-16a34a" alt="Levels A0 to C2">
   <img src="https://img.shields.io/badge/then-IELTS-d97706" alt="Then IELTS">
   <img src="https://img.shields.io/badge/Hindi_%2B_Hinglish-meanings-7c3aed" alt="Hindi and Hinglish meanings">
@@ -71,10 +71,10 @@ The complete course design is available in [`course/COURSE.md`](course/COURSE.md
 
 ## Features
 
-### A 19,700-word dictionary with Hindi and Hinglish support
+### A 22,900-word dictionary with Hindi and Hinglish support
 
-- **19,700 words**, each with a Hindi (Devanagari) meaning, a Hinglish meaning, a simple-English definition, part of speech, US/UK pronunciation, and an example sentence.
-- Dictionary data is stored in five JSON files (`data/angrezikeys-ielts-part1.json` to `part5.json`). No database and no server are required.
+- **22,900 words**, each with a Hindi (Devanagari) meaning, a Hinglish meaning, a simple-English definition, part of speech, US/UK pronunciation, and an example sentence.
+- Dictionary data is stored in nine JSON files (`data/angrezikeys-ielts-part1.json` to `part9.json`). No database and no server are required.
 
 ### Practice modes
 
@@ -83,7 +83,7 @@ The complete course design is available in [`course/COURSE.md`](course/COURSE.md
 | **Learn** | See a word, understand its meaning, and type it. Feedback is instant, and mistakes are saved to the Word Book automatically. |
 | **Flashcards** | Recall the meaning, flip the card to check, and mark whether you knew it. |
 | **Dictation** | Listen to a word and type it without seeing it — training listening and spelling together. |
-| **Dictionary** | Search any of the 19,700 words instantly. |
+| **Dictionary** | Search any of the 22,900 words instantly. |
 | **Course** | The complete A0-to-IELTS roadmap and daily study plan, built into the app. |
 | **Word Book** | Saved words and past mistakes in one place, ready for review. |
 
@@ -147,6 +147,10 @@ angrezikeys-ielts/
 │   ├── angrezikeys-ielts-part3.json   # 4,000 words
 │   ├── angrezikeys-ielts-part4.json   # 3,575 words
 │   ├── angrezikeys-ielts-part5.json   # 4,125 words
+│   ├── angrezikeys-ielts-part6.json   # 800 phrases (A-D)
+│   ├── angrezikeys-ielts-part7.json   # 800 phrases (E-K)
+│   ├── angrezikeys-ielts-part8.json   # 800 phrases (L-R)
+│   ├── angrezikeys-ielts-part9.json   # 800 phrases (S-Z)
 │   └── course-lessons.json            # Structured lesson content
 ├── course/
 │   ├── COURSE.md               # Complete course design (A0 to IELTS)
@@ -162,7 +166,7 @@ angrezikeys-ielts/
 └── README.md
 ```
 
-Total dictionary size: 4,000 + 4,000 + 4,000 + 3,575 + 4,125 = **19,700 words**.
+Total dictionary size: 4,000 + 4,000 + 4,000 + 3,575 + 4,125 + 800 + 800 + 800 + 800 = **22,900 words**.
 
 ## Technology
 
@@ -170,11 +174,11 @@ Total dictionary size: 4,000 + 4,000 + 4,000 + 3,575 + 4,125 = **19,700 words**.
 - **HTML5, CSS3, and vanilla JavaScript** — no framework and no build step for the interface.
 - **Web Speech API** — pronunciation and dictation audio.
 - **Local storage** — progress, streaks, and the Word Book, kept entirely on the device.
-- **JSON data files** — fast, offline-friendly access to all 19,700 words.
+- **JSON data files** — fast, offline-friendly access to all 22,900 words.
 
 ## Quality
 
-Before every release, the checklist in [`docs/QUALITY-CHECK.md`](docs/QUALITY-CHECK.md) is run, covering data integrity (19,700 words, complete fields, no duplicates), all practice modes, layout, accessibility, privacy, and content accuracy. The automated smoke test (`npm test`) verifies the dictionary and lesson data.
+Before every release, the checklist in [`docs/QUALITY-CHECK.md`](docs/QUALITY-CHECK.md) is run, covering data integrity (22,900 words, complete fields, no duplicates), all practice modes, layout, accessibility, privacy, and content accuracy. The automated smoke test (`npm test`) verifies the dictionary and lesson data.
 
 Found an incorrect meaning or example? Please open an issue with the word, the error, and the correct version.
 
