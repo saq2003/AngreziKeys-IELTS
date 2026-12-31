@@ -1,0 +1,15 @@
+{
+  "name": "AngreziKeys — English First, Then IELTS",
+  "short_name": "AngreziKeys",
+  "description": "Learn English from absolute zero (A0 to C2), then prepare for IELTS. Hindi and Hinglish meanings for every word. By Tuppers.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#060f1e",
+  "theme_color": "#060f1e",
+  "icons": [
+    { "src": "logo.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "favicon.png", "sizes": "256x256", "type": "image/png", "purpose": "any" }
+  ]
+}

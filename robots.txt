@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://saq2003.github.io/AngreziKeys-IELTS/sitemap.xml
