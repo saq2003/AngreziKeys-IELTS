@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#060f1e">
+<meta name="theme-color" content="#f6f1e7">
 <meta property="og:title" content="AngreziKeys — English First, Then IELTS">
 <meta property="og:description" content="A0 to C2 English, then IELTS. 57,213 words with Hindi + Hinglish meanings. By Tuppers.">
 <meta property="og:type" content="website">
@@ -24,7 +24,8 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","name":"AngreziKeys","url":"https://angrezikeys.vercel.app/","applicationCategory":"EducationalApplication","operatingSystem":"Web, Windows","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Tuppers"},"description":"Learn English from absolute zero (A0 to C2), then prepare for IELTS. Hindi and Hinglish meanings for every word."}
 </script>
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=20261231c">
+<link rel="stylesheet" href="css/landing-v3.css?v=20261231c">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -39,108 +40,71 @@
 
 <main id="main">
 
-  <!-- ============ HERO ============ -->
-  <section class="hero" aria-labelledby="hero-title">
-    <p class="hero-badge"><span class="badge-dot" aria-hidden="true"></span> Free &amp; open source · MIT License · by Tuppers</p>
-    <p class="eyebrow">A0 → C2 · One honest path</p>
-    <h1 id="hero-title">English first.<br><em>Then IELTS.</em></h1>
-    <p class="hero-sub">Start from absolute zero, build real English level by level, and only then
-      train for the IELTS exam. The interface is in English — every word and explanation carries
-      its <b>Hindi + Hinglish</b> meaning, so nothing ever feels out of reach.</p>
-    <div class="hero-cta">
-      <a class="dl-btn dl-btn-hero" href="https://github.com/saq2003/AngreziKeys-IELTS/releases/download/v1.0.0/AngreziKeys-Setup-1.0.0.exe">⬇ Download for Windows</a>
-      <button class="primary" onclick="openLevel('A0')">Start learning free →</button>
-      <button class="ghost" onclick="show('path')">View the full course path</button>
-    </div>
-    <p class="hero-note">Free forever · No account · No ads · Works in your browser and on Windows · Silent updates</p>
-    <div class="stats" role="list" aria-label="Your progress">
-      <div role="listitem"><b id="totalWords">57,213</b><span>IELTS words with Hindi meanings</span></div>
-      <div role="listitem"><b id="lessonsDone">0</b><span>Lessons completed</span></div>
-      <div role="listitem"><b id="learned">0</b><span>Words learned</span></div>
-      <div role="listitem"><b id="streak">0</b><span>Day streak</span></div>
-      <div role="listitem"><b id="accuracy">—</b><span>Typing accuracy</span></div>
-    </div>
-  </section>
-
-
-  <!-- ============ SHOWCASE ============ -->
-  <section class="showcase" aria-label="AngreziKeys app preview">
-    <div class="app-window">
-      <div class="window-bar"><span></span><span></span><span></span><b>AngreziKeys — Learn Words</b><small>by Tuppers</small></div>
-      <div class="window-body">
-        <aside class="window-side"><b>Course</b><span class="on">A0 · Absolute Zero</span><span>A1 · Beginner</span><span>A2 · Elementary</span><span>B1 · Intermediate</span><span>B2 · Upper-Int.</span><span>C1 · Advanced</span><span>C2 · Mastery</span><span class="ielts">IELTS · Band 8.5</span></aside>
-        <div class="window-main">
-          <p class="mono-label">TYPE THE WORD · सुनो, समझो, टाइप करो</p>
-          <div class="show-word">achieve</div>
-          <p class="show-meaning">हासिल करना · haasil karna · to succeed in reaching a goal</p>
-          <div class="show-input">achiev<span class="cursor"></span></div>
-          <div class="keys" aria-hidden="true"><span>Q</span><span>W</span><span>E</span><span>R</span><span>T</span><span>Y</span><span>U</span><span>I</span><span>O</span><span>P</span></div>
-          <div class="show-row"><span>✓ Accuracy 96%</span><span>🔥 12-day streak</span><span>57,213 words</span></div>
-        </div>
+  <!-- ============ LANDING V3 ============ -->
+  <section class="v3-hero" aria-labelledby="hero-title">
+    <div>
+      <p class="v3-kicker"><i></i> Free forever · Open source · by Tuppers</p>
+      <h1 id="hero-title">From <em>zero English</em> to your <span class="hl">IELTS band.</span></h1>
+      <p class="v3-sub">No English? Perfect starting point. Learn level by level — <b>A0 to C2 first, IELTS after</b> — with <b>Hindi + Hinglish</b> meanings for every single word.</p>
+      <div class="v3-cta">
+        <a class="v3-dl" href="https://github.com/saq2003/AngreziKeys-IELTS/releases/download/v1.0.0/AngreziKeys-Setup-1.0.0.exe">⬇ Download for Windows — Free</a>
+        <button class="v3-start" onclick="openLevel('A0')">Start from zero →</button>
       </div>
+      <p class="v3-note">No account · No ads · No tracking · Silent updates · Works offline</p>
+      <div class="v3-proof" role="list" aria-label="AngreziKeys in numbers">
+        <div role="listitem"><b id="totalWords">57,213</b><span>words with Hindi meanings</span></div>
+        <div role="listitem"><b>70</b><span>lessons, A0 to C2</span></div>
+        <div role="listitem"><b id="lessonsDone">0</b><span>lessons you finished</span></div>
+        <div role="listitem"><b id="streak">0</b><span>day streak</span></div>
+      </div>
+      <span class="sr-only">Words learned <b id="learned">0</b> · Typing accuracy <b id="accuracy">—</b></span>
     </div>
-    <div class="bento">
-      <article><p class="mono-label">01 · ENGLISH FIRST</p><h3>A0 to C2, level by level</h3><p>70 lessons with Hindi + Hinglish explanations. No English needed to start.</p></article>
-      <article><p class="mono-label">02 · THEN IELTS</p><h3>Band-focused training</h3><p>Listening, Reading, Writing and Speaking — after your English is strong.</p></article>
-      <article><p class="mono-label">03 · TYPE TO REMEMBER</p><h3>Practice-first vocabulary</h3><p>Typing, flashcards and dictation turn words into memory.</p></article>
-      <article><p class="mono-label">04 · 57,213 WORDS</p><h3>A dictionary that speaks Hindi</h3><p>Every word carries Hindi (Devanagari) + Hinglish meaning, pronunciation and an example sentence. Search is instant.</p></article>
-      <article><p class="mono-label">05 · OFFLINE READY</p><h3>Install once, learn anywhere</h3><p>The Windows app carries the full course and dictionary offline, with silent background updates.</p></article>
-      <article><p class="mono-label">06 · FREE FOREVER</p><h3>Web + Windows, no account</h3><p>No sign-up, no ads, no tracking. Your progress stays on your own device.</p><a href="#download">Download for Windows ↓</a></article>
-    </div>
-  </section>
-
-  <!-- ============ STATS STRIP ============ -->
-  <section class="strip" aria-label="AngreziKeys in numbers">
-    <div><b>57,213</b><span>words with Hindi + Hinglish meanings</span></div>
-    <div><b>70</b><span>lessons, A0 to C2</span></div>
-    <div><b>7</b><span>levels, then IELTS</span></div>
-    <div><b>4</b><span>IELTS skills trained</span></div>
-    <div><b>₹0</b><span>free forever, open source</span></div>
-  </section>
-
-  <!-- ============ HOW IT WORKS ============ -->
-  <section class="landing" aria-labelledby="how-title">
-    <div class="section-head center">
-      <p class="eyebrow">How it works</p>
-      <h2 id="how-title">Your learning loop, sorted.</h2>
-      <p class="sub">One simple daily rhythm takes you from your first word to exam day.</p>
-    </div>
-    <div class="steps">
-      <article><span class="step-no">1</span><h3>Learn the lesson</h3><p>Grammar and vocabulary explained in Hindi + Hinglish, with examples you can actually use.</p></article>
-      <article><span class="step-no">2</span><h3>Type the words</h3><p>Typing practice with instant feedback. Mistakes land in your Word Book for review.</p></article>
-      <article><span class="step-no">3</span><h3>Listen &amp; recall</h3><p>Dictation and flashcards train your ear and lock words into long-term memory.</p></article>
-      <article><span class="step-no">4</span><h3>Train for IELTS</h3><p>Once your English is strong, switch to band-focused Listening, Reading, Writing and Speaking.</p></article>
+    <div class="v3-panel" aria-label="AngreziKeys practice preview">
+      <div class="v3-panel-top"><span><img src="logo.svg" alt="" width="34" height="34"> AngreziKeys</span><span>by Tuppers</span></div>
+      <div class="v3-levels"><span class="on">A0 Zero</span><span>A1</span><span>A2</span><span>B1</span><span>B2</span><span>C1</span><span>C2</span><span class="ielts">IELTS 8.5</span></div>
+      <p class="v3-word-label">Type the word · सुनो, समझो, टाइप करो</p>
+      <div class="v3-word">achieve</div>
+      <p class="v3-meaning">हासिल करना · haasil karna</p>
+      <div class="v3-input">achiev<span class="cursor"></span></div>
+      <div class="v3-keys" aria-hidden="true"><span>Q</span><span>W</span><span>E</span><span>R</span><span>T</span><span>Y</span><span>U</span><span>I</span><span>O</span><span>P</span></div>
+      <div class="v3-panel-foot"><span>✓ Accuracy 96%</span><span>🔥 12-day streak</span><span>57,213 words</span></div>
     </div>
   </section>
 
-  <!-- ============ DOWNLOAD ============ -->
-  <section id="download" class="download" aria-labelledby="download-title">
-    <div class="download-copy">
-      <p class="eyebrow eyebrow-dark">Windows app · Free</p>
-      <h2 id="download-title">Download AngreziKeys for Windows</h2>
-      <p>Install once and learn offline — the full course, dictionary, flashcards and dictation,
-        with silent background updates. No account, no ads, no tracking.</p>
-      <ul class="download-points">
-        <li>✓ Silent auto-updates — always the latest version</li>
-        <li>✓ Works offline after install</li>
-        <li>✓ Your progress stays on your computer</li>
-      </ul>
+  <div class="v3-marquee" aria-hidden="true"><div class="v3-marquee-track">
+    <span>English first ✦ Then IELTS ✦ Hindi + Hinglish meanings ✦ 57,213 words ✦ Free forever ✦ By Tuppers ✦</span>
+    <span>English first ✦ Then IELTS ✦ Hindi + Hinglish meanings ✦ 57,213 words ✦ Free forever ✦ By Tuppers ✦</span>
+  </div></div>
+
+  <section class="v3-rows" aria-labelledby="how-title">
+    <div class="v3-rows-head">
+      <h2 id="how-title">One path.<br><em>No shortcuts,</em> no confusion.</h2>
+      <p>Most apps throw IELTS at you before you can form a sentence. AngreziKeys does it in the right order — real English first, exam training second.</p>
     </div>
-    <div class="download-cards">
-      <a class="dl-card dl-card-main" href="https://github.com/saq2003/AngreziKeys-IELTS/releases/download/v1.0.0/AngreziKeys-Setup-1.0.0.exe">
-        <span class="dl-card-badge">Recommended</span>
-        <strong>⬇ AngreziKeys Setup</strong>
-        <span>Windows installer · v1.0.0 · 75.8 MB</span>
+    <a class="v3-row" href="#" onclick="show('path');return false"><span class="no">01</span><h3>English, level by level</h3><p>A0 to C2 in 70 lessons. Grammar and words explained in Hindi + Hinglish, with examples you can actually use.</p><span class="arr">→</span></a>
+    <a class="v3-row" href="#" onclick="show('learn');return false"><span class="no">02</span><h3>Type it. Remember it.</h3><p>Typing practice, flashcards and dictation turn 57,213 words into memory. Mistakes go to your Word Book.</p><span class="arr">→</span></a>
+    <a class="v3-row" href="#" onclick="show('lessons');return false"><span class="no">03</span><h3>Then, IELTS training</h3><p>Listening, Reading, Writing and Speaking — band-focused, once your English is strong enough to score.</p><span class="arr">→</span></a>
+    <a class="v3-row" href="#download"><span class="no">04</span><h3>Free. Offline. Yours.</h3><p>Web or Windows app. No account, no ads, silent updates, progress stays on your computer.</p><span class="arr">↓</span></a>
+  </section>
+
+  <section id="download" class="v3-download" aria-labelledby="download-title">
+    <div>
+      <p class="v3-kicker"><i></i> Windows app · Free</p>
+      <h2 id="download-title">Get AngreziKeys <em>on your PC.</em></h2>
+      <p>Install once and learn offline — full course, dictionary, flashcards and dictation, with silent background updates.</p>
+      <ul><li>✓ Silent auto-updates — always latest</li><li>✓ Works fully offline after install</li><li>✓ Your progress never leaves your computer</li></ul>
+    </div>
+    <div class="v3-dl-cards">
+      <a class="v3-dl-card main" href="https://github.com/saq2003/AngreziKeys-IELTS/releases/download/v1.0.0/AngreziKeys-Setup-1.0.0.exe">
+        <span class="v3-badge">Recommended</span>
+        <strong>⬇ Download Setup</strong><span>Windows installer · v1.0.0 · 75.8 MB</span>
         <small>Double-click to install. Updates itself silently.</small>
       </a>
-      <a class="dl-card" href="https://github.com/saq2003/AngreziKeys-IELTS/releases/download/v1.0.0/AngreziKeys-Portable-1.0.0.exe">
-        <strong>⬇ AngreziKeys Portable</strong>
-        <span>No install · v1.0.0 · 75.6 MB</span>
+      <a class="v3-dl-card" href="https://github.com/saq2003/AngreziKeys-IELTS/releases/download/v1.0.0/AngreziKeys-Portable-1.0.0.exe">
+        <strong>⬇ Download Portable</strong><span>No install · v1.0.0 · 75.6 MB</span>
         <small>Run directly — nothing is installed.</small>
       </a>
-      <p class="dl-note">Windows may show a SmartScreen note because the installer is unsigned:
-        choose <b>More info → Run anyway</b>.
-        <a href="https://github.com/saq2003/AngreziKeys-IELTS/releases/latest">All releases on GitHub →</a></p>
+      <p class="v3-dl-note">SmartScreen may warn because the installer is unsigned: <b>More info → Run anyway</b>. <a href="https://github.com/saq2003/AngreziKeys-IELTS/releases/latest">All releases →</a></p>
     </div>
   </section>
 
@@ -375,6 +339,6 @@
   </div>
 </footer>
 
-<script src="js/app.js"></script>
+<script src="js/app.js?v=20261231c"></script>
 </body>
 </html>
