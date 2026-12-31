@@ -120,6 +120,16 @@ npm test           # Run the smoke test suite
 
 Every `v*` tag triggers the GitHub Actions workflow in [`.github/workflows/build-windows.yml`](.github/workflows/build-windows.yml), which builds the Windows installer and publishes it to Releases automatically.
 
+## Download for Android
+
+AngreziKeys is also available as an Android app (APK), built with Capacitor. The full 700,000-word dictionary is bundled inside the app, so it works fully offline.
+
+1. Open the [**Releases page**](https://github.com/saq2003/AngreziKeys-IELTS/releases).
+2. Download **AngreziKeys.apk**.
+3. Tap the file to install. Android may ask you to allow installs from your browser/files app, and may show an "Install anyway" prompt — the APK is not Play Store signed. This is expected for independent open-source software.
+
+Every `v*` tag also triggers [`.github/workflows/build-android.yml`](.github/workflows/build-android.yml), which builds the APK and attaches it to the same GitHub Release automatically.
+
 ## Daily Study Plan
 
 Two hours a day, in four focused blocks:
