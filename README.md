@@ -108,20 +108,30 @@ Full course design: [`course/COURSE.md`](course/COURSE.md)
 - **No build step, no dependencies** — plain HTML, CSS aur vanilla JavaScript
 - Kisi bhi static host (GitHub Pages, Netlify, apna server) par daal do
 
-## Quick Start
+## Download — Windows Software
 
-Koi install nahi chahiye. Ek chhota local server chalao (dictionary data
-JSON files se load hota hai, isliye `file://` par browser use rok sakta hai):
+AngreziKeys ab proper **Windows software** hai. Koi localhost, koi server nahi:
+
+1. [**Releases page**](https://github.com/saq2003/AngreziKeys-IELTS/releases) kholo
+2. **AngreziKeys-Setup-1.0.0.exe** download karo
+3. Double-click karke install karo — Desktop par AngreziKeys icon ban jayega
+
+Bina install chalana hai toh **AngreziKeys-Portable-1.0.0.exe** chalao.
+
+> Installer code-signed nahi hai, isliye Windows SmartScreen pehle
+> "More info → Run anyway" maang sakta hai. Ye normal hai.
+
+### Developers ke liye
 
 ```bash
-git clone <is-repo-ka-url>
-cd angrezikeys-ielts-scratch
-python3 -m http.server 8000
-# phir browser mein http://localhost:8000 kholo
+npm install
+npm start          # Electron app local chalao
+npm run dist:win   # Windows .exe installer banao (dist/ folder mein)
 ```
 
-Ya seedha kisi static host par deploy karo — GitHub Pages ke liye repo
-settings mein Pages on karke root folder select karna kaafi hai.
+Har `v*` tag push par GitHub Actions
+([`build-windows.yml`](.github/workflows/build-windows.yml)) Windows
+installer khud banakar Release mein publish kar deta hai.
 
 ## Daily Plan
 
