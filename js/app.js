@@ -426,7 +426,7 @@ function show(v) {
   document.querySelectorAll('.view').forEach(e => e.classList.remove('on'));
   const el = $('view-' + v);
   if (el) el.classList.add('on');
-  document.querySelectorAll('nav button').forEach(b => b.classList.toggle('active', b.dataset.v === v));
+  document.querySelectorAll('nav button').forEach(b => { const on=b.dataset.v===v; b.classList.toggle('active',on); on?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'); });
   if (v === 'book') renderBook();
   if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
@@ -529,14 +529,13 @@ function checkDict() {
 }
 
 /* Dictionary search */
-$('search').addEventListener('input', e => {
+let searchTimer; $('search').addEventListener('input', e => { clearTimeout(searchTimer); searchTimer=setTimeout(()=>{
   const q = e.target.value.trim().toLowerCase();
   if (q.length < 2) { $('results').innerHTML = ''; return; }
   $('results').innerHTML = words.filter(w => w.name.toLowerCase().includes(q)).slice(0, 30)
     .map(w => `<div><b>${esc(w.name)}</b> <small>/${esc(w.usphone || '')}/ ${esc(w.pos || '')}</small>
       <br>${meaning(w)}${w.example ? `<br><i>${esc(w.example)}</i>` : ''}</div>`).join('')
-    || '<div>No word found. Try a shorter spelling.</div>';
-});
+    || '<div>No word found. Try a shorter spelling.</div>'; },120); });
 
 /* Word Book */
 function renderBook() {
