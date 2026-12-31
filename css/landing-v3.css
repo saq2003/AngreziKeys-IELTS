@@ -328,3 +328,42 @@ footer{margin-top:44px;padding:42px 5vw 26px}
   .final-cta{margin-top:40px;padding:38px 16px 34px}
   footer{padding:36px 18px 24px}
 }
+
+/* ===== v5 — full keyboard in Live Practice (mobile too) + GitHub buttons. By Tuppers. Logo unchanged. ===== */
+.gh-btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:800;border-radius:999px;transition:transform .15s,box-shadow .15s,background .15s,color .15s;white-space:nowrap}
+.gh-icon{flex:0 0 auto;display:block}
+.gh-header{min-height:42px;padding:8px 16px;font-size:14px;color:var(--ink)!important;background:#fff;border:1.5px solid var(--line-strong);box-shadow:var(--shadow-sm)}
+.gh-header:hover{border-color:var(--ink);background:var(--ink);color:#fff!important;transform:translateY(-1px)}
+.gh-hero{min-height:54px;padding:14px 24px;font-size:15.5px;border-radius:14px;color:#fff!important;background:var(--ink);border:1.5px solid var(--ink);box-shadow:0 14px 32px rgba(20,23,46,.30)}
+.gh-hero:hover{transform:translateY(-2px);box-shadow:0 20px 40px rgba(20,23,46,.38)}
+.gh-hero .gh-icon{width:20px;height:20px}
+.foot-btns{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.gh-footer{min-height:42px;padding:9px 18px;font-size:14px;color:#fff!important;background:transparent;border:1.5px solid #4a5080}
+.gh-footer:hover{border-color:var(--teal-bright);color:var(--teal-bright)!important;transform:translateY(-1px)}
+/* full keyboard — always visible, scales to panel width on every screen */
+.v3-keyboard{display:grid;gap:5px;margin-top:14px;width:100%}
+.kb-row{display:flex;gap:5px;width:100%}
+.kb-row span{flex:1 1 0;min-width:0;height:38px;display:grid;place-items:center;border:1px solid #343a63;border-bottom-width:3px;border-radius:8px;background:rgba(255,255,255,.05);color:#c3c8e8;font-weight:800;font-size:12.5px;line-height:1;overflow:hidden}
+.kb-row span.k-wide{flex:1.6 1 0}
+.kb-row span.k-xwide{flex:2.1 1 0}
+.kb-row span.k-space{flex:6 1 0}
+.kb-row span.k-hit{background:linear-gradient(120deg,rgba(15,181,168,.55),rgba(59,111,212,.55));border-color:rgba(23,195,178,.8);color:#fff}
+.kb-row span.k-next{background:var(--grad);border-color:transparent;color:#fff;box-shadow:0 6px 16px rgba(90,80,220,.55)}
+@media(max-width:900px){
+  .topbar{grid-template-columns:minmax(0,1fr) auto auto;grid-template-areas:"brand gh dl" "nav nav nav"}
+  .gh-header{grid-area:gh;justify-self:end;width:42px;height:42px;min-height:42px;padding:0;justify-content:center;border-radius:50%}
+  .gh-header .gh-text{display:none}
+  .gh-header .gh-icon{width:20px;height:20px}
+}
+@media(max-width:560px){
+  .v3-keys{display:flex}
+  .v3-keyboard{gap:3px;margin-top:12px}
+  .kb-row{gap:3px}
+  .kb-row span{height:31px;font-size:9.5px;border-radius:6px;border-bottom-width:2px}
+  .v3-panel{padding:20px 14px 16px}
+  .gh-hero{width:100%;justify-content:center;min-height:50px;font-size:15px}
+}
+@media(max-width:380px){
+  .kb-row span{height:28px;font-size:8.5px}
+  .brand-text strong{font-size:17px}
+}
