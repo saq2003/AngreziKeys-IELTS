@@ -24,7 +24,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","name":"AngreziKeys","url":"https://angrezikeys.vercel.app/","applicationCategory":"EducationalApplication","operatingSystem":"Web, Windows","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Tuppers"},"description":"Learn English from absolute zero (A0 to C2), then prepare for IELTS. Hindi and Hinglish meanings for every word."}
 </script>
-<link rel="stylesheet" href="css/site.css?v=20261231h">
+<link rel="stylesheet" href="css/site.css?v=20261231i">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -65,7 +65,7 @@
       <span class="sr-only">Words learned <b id="learned">0</b> · Typing accuracy <b id="accuracy">—</b> · Lessons done <b id="lessonsDone">0</b> · Streak <b id="streak">0</b></span>
     </div>
 
-    <div class="panel" aria-label="AngreziKeys live practice preview">
+    <div class="panel" id="livePanel" tabindex="0" role="group" aria-label="Live practice — click the keyboard keys or type on your keyboard">
       <span class="panel-badge">LIVE PRACTICE</span>
       <div class="panel-top">
         <span class="who"><img src="logo.svg" alt="" width="30" height="30"> AngreziKeys</span>
@@ -73,11 +73,11 @@
       </div>
       <div class="levels"><span class="on">A0 Zero</span><span>A1</span><span>A2</span><span>B1</span><span>B2</span><span>C1</span><span>C2</span><span class="ielts">IELTS 8.5</span></div>
       <p class="word-label">Type the word · सुनो, समझो, टाइप करो</p>
-      <div class="panel-word">achieve</div>
-      <p class="panel-meaning">हासिल करना · haasil karna</p>
-      <div class="panel-input">achiev<span class="cursor"></span></div>
-      <div class="keyboard" aria-hidden="true"><div class="kb-row"><span>`</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span><span>-</span><span>=</span><span class="k-wide">⌫</span></div><div class="kb-row"><span class="k-wide">Tab</span><span>Q</span><span>W</span><span class="k-next">E</span><span>R</span><span>T</span><span>Y</span><span>U</span><span class="k-hit">I</span><span>O</span><span>P</span><span>[</span><span>]</span><span>\</span></div><div class="kb-row"><span class="k-xwide">Caps</span><span class="k-hit">A</span><span>S</span><span>D</span><span>F</span><span>G</span><span class="k-hit">H</span><span>J</span><span>K</span><span>L</span><span>;</span><span>'</span><span class="k-xwide">Enter</span></div><div class="kb-row"><span class="k-xwide">Shift</span><span>Z</span><span>X</span><span class="k-hit">C</span><span class="k-hit">V</span><span>B</span><span>N</span><span>M</span><span>,</span><span>.</span><span>/</span><span class="k-xwide">Shift</span></div><div class="kb-row"><span class="k-wide">Ctrl</span><span class="k-wide">Alt</span><span class="k-space">Space</span><span class="k-wide">Alt</span><span class="k-wide">Ctrl</span></div></div>
-      <div class="panel-foot"><span>✓ Accuracy <b>96%</b></span><span>Hindi + Hinglish meaning</span><span><b>57,213</b> words</span></div>
+      <div class="panel-word" id="liveWord">achieve</div>
+      <p class="panel-meaning" id="liveMeaning">हासिल करना · haasil karna</p>
+      <div class="panel-input" id="liveInput" aria-live="polite"><span id="liveTyped"></span><span class="cursor"></span></div>
+      <div class="keyboard" id="liveKeyboard" role="group" aria-label="On-screen keyboard"><div class="kb-row"><button type="button" data-key="`" aria-label="Key `">`</button><button type="button" data-key="1" aria-label="Key 1">1</button><button type="button" data-key="2" aria-label="Key 2">2</button><button type="button" data-key="3" aria-label="Key 3">3</button><button type="button" data-key="4" aria-label="Key 4">4</button><button type="button" data-key="5" aria-label="Key 5">5</button><button type="button" data-key="6" aria-label="Key 6">6</button><button type="button" data-key="7" aria-label="Key 7">7</button><button type="button" data-key="8" aria-label="Key 8">8</button><button type="button" data-key="9" aria-label="Key 9">9</button><button type="button" data-key="0" aria-label="Key 0">0</button><button type="button" data-key="-" aria-label="Key -">-</button><button type="button" data-key="=" aria-label="Key =">=</button><button type="button" class="k-wide" data-key="Backspace" aria-label="Key ⌫">⌫</button></div><div class="kb-row"><button type="button" class="k-wide" data-key="Tab" aria-label="Key Tab">Tab</button><button type="button" data-key="Q" aria-label="Key Q">Q</button><button type="button" data-key="W" aria-label="Key W">W</button><button type="button" data-key="E" aria-label="Key E">E</button><button type="button" data-key="R" aria-label="Key R">R</button><button type="button" data-key="T" aria-label="Key T">T</button><button type="button" data-key="Y" aria-label="Key Y">Y</button><button type="button" data-key="U" aria-label="Key U">U</button><button type="button" data-key="I" aria-label="Key I">I</button><button type="button" data-key="O" aria-label="Key O">O</button><button type="button" data-key="P" aria-label="Key P">P</button><button type="button" data-key="[" aria-label="Key [">[</button><button type="button" data-key="]" aria-label="Key ]">]</button><button type="button" data-key="\" aria-label="Key \">\</button></div><div class="kb-row"><button type="button" class="k-xwide" data-key="Caps" aria-label="Key Caps">Caps</button><button type="button" data-key="A" aria-label="Key A">A</button><button type="button" data-key="S" aria-label="Key S">S</button><button type="button" data-key="D" aria-label="Key D">D</button><button type="button" data-key="F" aria-label="Key F">F</button><button type="button" data-key="G" aria-label="Key G">G</button><button type="button" data-key="H" aria-label="Key H">H</button><button type="button" data-key="J" aria-label="Key J">J</button><button type="button" data-key="K" aria-label="Key K">K</button><button type="button" data-key="L" aria-label="Key L">L</button><button type="button" data-key=";" aria-label="Key ;">;</button><button type="button" data-key="'" aria-label="Key '">'</button><button type="button" class="k-xwide" data-key="Enter" aria-label="Key Enter">Enter</button></div><div class="kb-row"><button type="button" class="k-xwide" data-key="Shift" aria-label="Key Shift">Shift</button><button type="button" data-key="Z" aria-label="Key Z">Z</button><button type="button" data-key="X" aria-label="Key X">X</button><button type="button" data-key="C" aria-label="Key C">C</button><button type="button" data-key="V" aria-label="Key V">V</button><button type="button" data-key="B" aria-label="Key B">B</button><button type="button" data-key="N" aria-label="Key N">N</button><button type="button" data-key="M" aria-label="Key M">M</button><button type="button" data-key="," aria-label="Key ,">,</button><button type="button" data-key="." aria-label="Key .">.</button><button type="button" data-key="/" aria-label="Key /">/</button><button type="button" class="k-xwide" data-key="Shift" aria-label="Key Shift">Shift</button></div><div class="kb-row"><button type="button" class="k-wide" data-key="Control" aria-label="Key Ctrl">Ctrl</button><button type="button" class="k-wide" data-key="Alt" aria-label="Key Alt">Alt</button><button type="button" class="k-space" data-key=" " aria-label="Key Space">Space</button><button type="button" class="k-wide" data-key="Alt" aria-label="Key Alt">Alt</button><button type="button" class="k-wide" data-key="Control" aria-label="Key Ctrl">Ctrl</button></div></div>
+      <div class="panel-foot"><span>✓ Accuracy <b id="liveAccuracy">—</b></span><span id="liveStatus">Click keys to type</span><span>Hindi + Hinglish meaning</span><span><b>57,213</b> words</span></div>
     </div>
   </section>
   <div class="marquee" aria-hidden="true"><div class="marquee-track">
@@ -356,6 +356,6 @@
   </div>
 </footer>
 
-<script src="js/app.js?v=20261231h"></script>
+<script src="js/app.js?v=20261231i"></script>
 </body>
 </html>

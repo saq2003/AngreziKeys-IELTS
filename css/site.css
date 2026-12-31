@@ -482,3 +482,27 @@ footer .brand-text small{color:#8f96c4}
   body{background:#fff}
   .card,.card-flat,.level-card,.panel{box-shadow:none}
 }
+
+/* clickable live-practice keyboard */
+.panel{cursor:text}.panel:focus-visible{outline:3px solid var(--teal-bright);outline-offset:3px}
+.kb-row button{flex:1 1 0;min-width:0;height:40px;display:grid;place-items:center;overflow:hidden;
+  border:1px solid #343a63;border-bottom-width:3px;border-radius:8px;cursor:pointer;
+  background:rgba(255,255,255,.05);color:#c3c8e8;font:800 .8rem/1 inherit;padding:0;
+  transition:transform .08s,background .12s,color .12s,border-color .12s;touch-action:manipulation;
+  -webkit-tap-highlight-color:transparent;user-select:none}
+.kb-row button:hover{background:rgba(255,255,255,.13);color:#fff}
+.kb-row button:active,.kb-row button.pressed{transform:translateY(2px);border-bottom-width:1px;
+  background:var(--grad);color:#fff;border-color:transparent}
+.kb-row button.k-wide{flex:1.6 1 0}.kb-row button.k-xwide{flex:2.15 1 0}.kb-row button.k-space{flex:6.2 1 0}
+.kb-row button.k-hit{background:linear-gradient(115deg,rgba(15,181,168,.6),rgba(59,111,212,.6));
+  border-color:rgba(23,195,178,.85);color:#fff}
+.kb-row button.k-next{background:var(--grad);border-color:transparent;color:#fff;
+  box-shadow:0 6px 18px rgba(90,80,220,.6);animation:keypulse 1.6s ease-in-out infinite}
+.kb-row button.k-on{background:#fff;color:#12142b;border-color:#fff}
+.panel-word .done{color:var(--teal-bright)}
+.panel-word .todo{color:#fff}
+.panel-input.wrong{border-color:#fb7185;animation:shake .3s ease}
+.panel-input.complete{border-color:var(--teal-bright);box-shadow:0 0 0 4px rgba(23,195,178,.25)}
+#liveTyped .bad{color:#fb7185}
+@media(max-width:720px){.kb-row button{height:36px;font-size:.62rem;border-radius:6px;border-bottom-width:2px}}
+@media(max-width:380px){.kb-row button{height:32px;font-size:.55rem}}

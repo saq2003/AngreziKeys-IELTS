@@ -798,3 +798,92 @@ window.scrollTo(0, 0);
 loadLessons();
 loadWords();
 updateStats();
+
+/* ================= Live practice: clickable keyboard ================= */
+(function livePractice() {
+  const panel = $('livePanel'), wordEl = $('liveWord'), meaningEl = $('liveMeaning'),
+        inputEl = $('liveInput'), typedEl = $('liveTyped'), kb = $('liveKeyboard'),
+        accEl = $('liveAccuracy'), statusEl = $('liveStatus');
+  if (!panel || !kb) return;
+  const WORDS = [
+    ['achieve', 'हासिल करना · haasil karna'],
+    ['learn', 'सीखना · seekhna'],
+    ['english', 'अंग्रेज़ी · angrezi'],
+    ['practice', 'अभ्यास · abhyaas'],
+    ['confident', 'आत्मविश्वासी · aatmvishwasi'],
+    ['success', 'सफलता · safalta'],
+    ['improve', 'सुधारना · sudhaarna'],
+    ['journey', 'यात्रा · yaatra'],
+  ];
+  let idx = 0, typed = '', hits = 0, tries = 0, caps = false, shift = false, locked = false;
+  const word = () => WORDS[idx][0];
+
+  function render() {
+    const w = word();
+    wordEl.innerHTML = [...w].map((c, i) =>
+      `<span class="${i < typed.length ? 'done' : 'todo'}">${esc(c)}</span>`).join('');
+    meaningEl.textContent = WORDS[idx][1];
+    typedEl.innerHTML = [...typed].map((c, i) =>
+      c === w[i] ? esc(c) : `<span class="bad">${esc(c)}</span>`).join('');
+    accEl.textContent = tries ? Math.round(hits / tries * 100) + '%' : '—';
+    const next = w[typed.length];
+    kb.querySelectorAll('button').forEach(b => {
+      const k = b.dataset.key;
+      b.classList.toggle('k-next', !!next && k.toLowerCase() === next.toLowerCase());
+      b.classList.toggle('k-hit', typed.toLowerCase().includes(k.toLowerCase()) && k.length === 1);
+      b.classList.toggle('k-on', (k === 'Caps' && caps) || (k === 'Shift' && shift));
+    });
+  }
+  function flash(key) {
+    const b = [...kb.querySelectorAll('button')]
+      .find(x => x.dataset.key.toLowerCase() === String(key).toLowerCase());
+    if (b) { b.classList.add('pressed'); setTimeout(() => b.classList.remove('pressed'), 140); }
+  }
+  function complete() {
+    locked = true;
+    inputEl.classList.add('complete');
+    statusEl.textContent = '✓ Correct! Next word…';
+    if (window.speechSynthesis) speakText(word());
+    setTimeout(() => {
+      idx = (idx + 1) % WORDS.length; typed = ''; locked = false;
+      inputEl.classList.remove('complete');
+      statusEl.textContent = 'Click keys to type';
+      render();
+    }, 1100);
+  }
+  function press(raw) {
+    if (locked) return;
+    flash(raw);
+    if (raw === 'Caps') { caps = !caps; render(); return; }
+    if (raw === 'Shift') { shift = !shift; render(); return; }
+    if (raw === 'Control' || raw === 'Alt' || raw === 'Tab') return;
+    if (raw === 'Backspace') { typed = typed.slice(0, -1); render(); return; }
+    if (raw === 'Enter') { if (typed === word()) complete(); return; }
+    if (raw.length !== 1) return;
+    let ch = raw;
+    if (/[a-z]/i.test(ch)) ch = (caps !== shift) ? ch.toUpperCase() : ch.toLowerCase();
+    shift = false;
+    if (typed.length >= word().length) return;
+    tries++;
+    if (ch.toLowerCase() === word()[typed.length]) hits++;
+    else { inputEl.classList.remove('wrong'); void inputEl.offsetWidth; inputEl.classList.add('wrong'); }
+    typed += ch.toLowerCase();
+    render();
+    if (typed === word()) complete();
+    else statusEl.textContent = typed.length + ' / ' + word().length + ' letters';
+  }
+  kb.addEventListener('click', e => {
+    const b = e.target.closest('button[data-key]');
+    if (!b) return;
+    e.preventDefault();
+    press(b.dataset.key);
+    panel.focus({ preventScroll: true });
+  });
+  panel.addEventListener('keydown', e => {
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    if (e.key === ' ' || e.key === 'Tab') e.preventDefault();
+    if (e.key.length === 1 || ['Backspace', 'Enter', 'CapsLock', 'Shift'].includes(e.key))
+      press(e.key === 'CapsLock' ? 'Caps' : e.key);
+  });
+  render();
+})();
