@@ -1,0 +1,5987 @@
+[
+ {
+  "name": "child welfare development",
+  "trans": [
+   "n. बाल कल्याण विकास; baal kalyaan vikaas"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "improvement or growth relating to child welfare",
+  "hindi": {
+   "devanagari": "बाल कल्याण विकास",
+   "hinglish": "baal kalyaan vikaas"
+  },
+  "pos": "noun",
+  "example": "A successful child welfare development can improve daily life in the area."
+ },
+ {
+  "name": "youth empowerment planning",
+  "trans": [
+   "n. युवा सशक्तिकरण योजना; yuva sashaktikaran yojana"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "the process of making plans for youth empowerment",
+  "hindi": {
+   "devanagari": "युवा सशक्तिकरण योजना",
+   "hinglish": "yuva sashaktikaran yojana"
+  },
+  "pos": "noun",
+  "example": "The report examined the youth empowerment planning in rural and urban areas."
+ },
+ {
+  "name": "women empowerment framework",
+  "trans": [
+   "n. महिला सशक्तिकरण ढांचा; mahila sashaktikaran dhaancha"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a basic structure or system for dealing with women empowerment",
+  "hindi": {
+   "devanagari": "महिला सशक्तिकरण ढांचा",
+   "hinglish": "mahila sashaktikaran dhaancha"
+  },
+  "pos": "noun",
+  "example": "Community leaders discussed the women empowerment framework at the meeting."
+ },
+ {
+  "name": "gender equality assessment",
+  "trans": [
+   "n. लैंगिक समानता आकलन; laingik samaanta aakalan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a judgement or evaluation of gender equality",
+  "hindi": {
+   "devanagari": "लैंगिक समानता आकलन",
+   "hinglish": "laingik samaanta aakalan"
+  },
+  "pos": "noun",
+  "example": "Local residents supported the gender equality assessment."
+ },
+ {
+  "name": "social inclusion engagement",
+  "trans": [
+   "n. सामाजिक समावेश सहभागिता; saamaajik samaavesh sahbhaagita"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "involvement of people in social inclusion",
+  "hindi": {
+   "devanagari": "सामाजिक समावेश सहभागिता",
+   "hinglish": "saamaajik samaavesh sahbhaagita"
+  },
+  "pos": "noun",
+  "example": "The council invested in the social inclusion engagement."
+ },
+ {
+  "name": "disability inclusion programme",
+  "trans": [
+   "n. दिव्यांग समावेश कार्यक्रम; divyaang samaavesh kaaryakram"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "an organised plan of activities dealing with disability inclusion",
+  "hindi": {
+   "devanagari": "दिव्यांग समावेश कार्यक्रम",
+   "hinglish": "divyaang samaavesh kaaryakram"
+  },
+  "pos": "noun",
+  "example": "Volunteers helped to organise the disability inclusion programme."
+ },
+ {
+  "name": "rural development initiative",
+  "trans": [
+   "n. ग्रामीण विकास पहल; graameen vikaas pahal"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a new plan or action dealing with rural development",
+  "hindi": {
+   "devanagari": "ग्रामीण विकास पहल",
+   "hinglish": "graameen vikaas pahal"
+  },
+  "pos": "noun",
+  "example": "A successful rural development initiative can improve daily life in the area."
+ },
+ {
+  "name": "urban development policy",
+  "trans": [
+   "n. शहरी विकास नीति; shahari vikaas neeti"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a set of rules or plans dealing with urban development",
+  "hindi": {
+   "devanagari": "शहरी विकास नीति",
+   "hinglish": "shahari vikaas neeti"
+  },
+  "pos": "noun",
+  "example": "The report examined the urban development policy in rural and urban areas."
+ },
+ {
+  "name": "slum upgrading reform",
+  "trans": [
+   "n. झुग्गी सुधार सुधार; jhuggi sudhaar sudhaar"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "changes made to improve slum upgrading",
+  "hindi": {
+   "devanagari": "झुग्गी सुधार सुधार",
+   "hinglish": "jhuggi sudhaar sudhaar"
+  },
+  "pos": "noun",
+  "example": "Community leaders discussed the slum upgrading reform at the meeting."
+ },
+ {
+  "name": "affordable housing awareness",
+  "trans": [
+   "n. किफायती आवास जागरूकता; kifaayati aavaas jaagrookta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "knowledge and understanding of affordable housing",
+  "hindi": {
+   "devanagari": "किफायती आवास जागरूकता",
+   "hinglish": "kifaayati aavaas jaagrookta"
+  },
+  "pos": "noun",
+  "example": "Local residents supported the affordable housing awareness."
+ },
+ {
+  "name": "homelessness prevention support",
+  "trans": [
+   "n. बेघरता रोकथाम सहायता; begharta rokthaam sahaayta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help given in relation to homelessness prevention",
+  "hindi": {
+   "devanagari": "बेघरता रोकथाम सहायता",
+   "hinglish": "begharta rokthaam sahaayta"
+  },
+  "pos": "noun",
+  "example": "The council invested in the homelessness prevention support."
+ },
+ {
+  "name": "poverty reduction services",
+  "trans": [
+   "n. गरीबी कमी सेवाएं; gareebi kami sevaayein"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "organised help or work relating to poverty reduction",
+  "hindi": {
+   "devanagari": "गरीबी कमी सेवाएं",
+   "hinglish": "gareebi kami sevaayein"
+  },
+  "pos": "noun",
+  "example": "Volunteers helped to organise the poverty reduction services."
+ },
+ {
+  "name": "unemployment support development",
+  "trans": [
+   "n. बेरोज़गारी सहायता विकास; berozgaari sahaayta vikaas"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "improvement or growth relating to unemployment support",
+  "hindi": {
+   "devanagari": "बेरोज़गारी सहायता विकास",
+   "hinglish": "berozgaari sahaayta vikaas"
+  },
+  "pos": "noun",
+  "example": "A successful unemployment support development can improve daily life in the area."
+ },
+ {
+  "name": "food security planning",
+  "trans": [
+   "n. खाद्य सुरक्षा योजना; khaadya suraksha yojana"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "the process of making plans for food security",
+  "hindi": {
+   "devanagari": "खाद्य सुरक्षा योजना",
+   "hinglish": "khaadya suraksha yojana"
+  },
+  "pos": "noun",
+  "example": "The report examined the food security planning in rural and urban areas."
+ },
+ {
+  "name": "clean water access framework",
+  "trans": [
+   "n. स्वच्छ जल पहुँच ढांचा; svachchh jal pahunch dhaancha"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a basic structure or system for dealing with clean water access",
+  "hindi": {
+   "devanagari": "स्वच्छ जल पहुँच ढांचा",
+   "hinglish": "svachchh jal pahunch dhaancha"
+  },
+  "pos": "noun",
+  "example": "Community leaders discussed the clean water access framework at the meeting."
+ },
+ {
+  "name": "sanitation access assessment",
+  "trans": [
+   "n. स्वच्छता पहुँच आकलन; svachchhta pahunch aakalan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a judgement or evaluation of sanitation access",
+  "hindi": {
+   "devanagari": "स्वच्छता पहुँच आकलन",
+   "hinglish": "svachchhta pahunch aakalan"
+  },
+  "pos": "noun",
+  "example": "Local residents supported the sanitation access assessment."
+ },
+ {
+  "name": "public transport engagement",
+  "trans": [
+   "n. सार्वजनिक परिवहन सहभागिता; saarvajanik parivahan sahbhaagita"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "involvement of people in public transport",
+  "hindi": {
+   "devanagari": "सार्वजनिक परिवहन सहभागिता",
+   "hinglish": "saarvajanik parivahan sahbhaagita"
+  },
+  "pos": "noun",
+  "example": "The council invested in the public transport engagement."
+ },
+ {
+  "name": "road safety programme",
+  "trans": [
+   "n. सड़क सुरक्षा कार्यक्रम; sadak suraksha kaaryakram"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "an organised plan of activities dealing with road safety",
+  "hindi": {
+   "devanagari": "सड़क सुरक्षा कार्यक्रम",
+   "hinglish": "sadak suraksha kaaryakram"
+  },
+  "pos": "noun",
+  "example": "Volunteers helped to organise the road safety programme."
+ },
+ {
+  "name": "traffic congestion initiative",
+  "trans": [
+   "n. यातायात जाम पहल; yaataayaat jaam pahal"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a new plan or action dealing with traffic congestion",
+  "hindi": {
+   "devanagari": "यातायात जाम पहल",
+   "hinglish": "yaataayaat jaam pahal"
+  },
+  "pos": "noun",
+  "example": "A successful traffic congestion initiative can improve daily life in the area."
+ },
+ {
+  "name": "air pollution policy",
+  "trans": [
+   "n. वायु प्रदूषण नीति; vaayu pradooshan neeti"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a set of rules or plans dealing with air pollution",
+  "hindi": {
+   "devanagari": "वायु प्रदूषण नीति",
+   "hinglish": "vaayu pradooshan neeti"
+  },
+  "pos": "noun",
+  "example": "The report examined the air pollution policy in rural and urban areas."
+ },
+ {
+  "name": "noise pollution reform",
+  "trans": [
+   "n. ध्वनि प्रदूषण सुधार; dhvani pradooshan sudhaar"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "changes made to improve noise pollution",
+  "hindi": {
+   "devanagari": "ध्वनि प्रदूषण सुधार",
+   "hinglish": "dhvani pradooshan sudhaar"
+  },
+  "pos": "noun",
+  "example": "Community leaders discussed the noise pollution reform at the meeting."
+ },
+ {
+  "name": "waste management awareness",
+  "trans": [
+   "n. कचरा प्रबंधन जागरूकता; kachra prabandhan jaagrookta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "knowledge and understanding of waste management",
+  "hindi": {
+   "devanagari": "कचरा प्रबंधन जागरूकता",
+   "hinglish": "kachra prabandhan jaagrookta"
+  },
+  "pos": "noun",
+  "example": "Local residents supported the waste management awareness."
+ },
+ {
+  "name": "recycling awareness support",
+  "trans": [
+   "n. पुनर्चक्रण जागरूकता सहायता; punarchakran jaagrookta sahaayta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help given in relation to recycling awareness",
+  "hindi": {
+   "devanagari": "पुनर्चक्रण जागरूकता सहायता",
+   "hinglish": "punarchakran jaagrookta sahaayta"
+  },
+  "pos": "noun",
+  "example": "The council invested in the recycling awareness support."
+ },
+ {
+  "name": "tree plantation services",
+  "trans": [
+   "n. वृक्षारोपण सेवाएं; vrikshaaropan sevaayein"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "organised help or work relating to tree plantation",
+  "hindi": {
+   "devanagari": "वृक्षारोपण सेवाएं",
+   "hinglish": "vrikshaaropan sevaayein"
+  },
+  "pos": "noun",
+  "example": "Volunteers helped to organise the tree plantation services."
+ },
+ {
+  "name": "park maintenance development",
+  "trans": [
+   "n. पार्क रखरखाव विकास; park rakh-rakhaav vikaas"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "improvement or growth relating to park maintenance",
+  "hindi": {
+   "devanagari": "पार्क रखरखाव विकास",
+   "hinglish": "park rakh-rakhaav vikaas"
+  },
+  "pos": "noun",
+  "example": "A successful park maintenance development can improve daily life in the area."
+ },
+ {
+  "name": "neighbourhood safety planning",
+  "trans": [
+   "n. मोहल्ला सुरक्षा योजना; mohalla suraksha yojana"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "the process of making plans for neighbourhood safety",
+  "hindi": {
+   "devanagari": "मोहल्ला सुरक्षा योजना",
+   "hinglish": "mohalla suraksha yojana"
+  },
+  "pos": "noun",
+  "example": "The report examined the neighbourhood safety planning in rural and urban areas."
+ },
+ {
+  "name": "community policing framework",
+  "trans": [
+   "n. सामुदायिक पुलिसिंग ढांचा; saamudaayik policing dhaancha"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a basic structure or system for dealing with community policing",
+  "hindi": {
+   "devanagari": "सामुदायिक पुलिसिंग ढांचा",
+   "hinglish": "saamudaayik policing dhaancha"
+  },
+  "pos": "noun",
+  "example": "Community leaders discussed the community policing framework at the meeting."
+ },
+ {
+  "name": "volunteer work assessment",
+  "trans": [
+   "n. स्वयंसेवी कार्य आकलन; svayamsevi kaarya aakalan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a judgement or evaluation of volunteer work",
+  "hindi": {
+   "devanagari": "स्वयंसेवी कार्य आकलन",
+   "hinglish": "svayamsevi kaarya aakalan"
+  },
+  "pos": "noun",
+  "example": "Local residents supported the volunteer work assessment."
+ },
+ {
+  "name": "charitable giving engagement",
+  "trans": [
+   "n. दान देना सहभागिता; daan dena sahbhaagita"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "involvement of people in charitable giving",
+  "hindi": {
+   "devanagari": "दान देना सहभागिता",
+   "hinglish": "daan dena sahbhaagita"
+  },
+  "pos": "noun",
+  "example": "The council invested in the charitable giving engagement."
+ },
+ {
+  "name": "blood donation programme",
+  "trans": [
+   "n. रक्तदान कार्यक्रम; raktadaan kaaryakram"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "an organised plan of activities dealing with blood donation",
+  "hindi": {
+   "devanagari": "रक्तदान कार्यक्रम",
+   "hinglish": "raktadaan kaaryakram"
+  },
+  "pos": "noun",
+  "example": "Volunteers helped to organise the blood donation programme."
+ },
+ {
+  "name": "organ donation initiative",
+  "trans": [
+   "n. अंगदान पहल; angdaan pahal"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a new plan or action dealing with organ donation",
+  "hindi": {
+   "devanagari": "अंगदान पहल",
+   "hinglish": "angdaan pahal"
+  },
+  "pos": "noun",
+  "example": "A successful organ donation initiative can improve daily life in the area."
+ },
+ {
+  "name": "disaster relief policy",
+  "trans": [
+   "n. आपदा राहत नीति; aapda raahat neeti"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a set of rules or plans dealing with disaster relief",
+  "hindi": {
+   "devanagari": "आपदा राहत नीति",
+   "hinglish": "aapda raahat neeti"
+  },
+  "pos": "noun",
+  "example": "The report examined the disaster relief policy in rural and urban areas."
+ },
+ {
+  "name": "flood relief reform",
+  "trans": [
+   "n. बाढ़ राहत सुधार; baadh raahat sudhaar"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "changes made to improve flood relief",
+  "hindi": {
+   "devanagari": "बाढ़ राहत सुधार",
+   "hinglish": "baadh raahat sudhaar"
+  },
+  "pos": "noun",
+  "example": "Community leaders discussed the flood relief reform at the meeting."
+ },
+ {
+  "name": "earthquake preparedness awareness",
+  "trans": [
+   "n. भूकंप तैयारी जागरूकता; bhookamp taiyaari jaagrookta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "knowledge and understanding of earthquake preparedness",
+  "hindi": {
+   "devanagari": "भूकंप तैयारी जागरूकता",
+   "hinglish": "bhookamp taiyaari jaagrookta"
+  },
+  "pos": "noun",
+  "example": "Local residents supported the earthquake preparedness awareness."
+ },
+ {
+  "name": "fire safety support",
+  "trans": [
+   "n. अग्नि सुरक्षा सहायता; agni suraksha sahaayta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help given in relation to fire safety",
+  "hindi": {
+   "devanagari": "अग्नि सुरक्षा सहायता",
+   "hinglish": "agni suraksha sahaayta"
+  },
+  "pos": "noun",
+  "example": "The council invested in the fire safety support."
+ },
+ {
+  "name": "emergency response services",
+  "trans": [
+   "n. आपातकालीन प्रतिक्रिया सेवाएं; aapaatkaaleen pratikriya sevaayein"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "organised help or work relating to emergency response",
+  "hindi": {
+   "devanagari": "आपातकालीन प्रतिक्रिया सेवाएं",
+   "hinglish": "aapaatkaaleen pratikriya sevaayein"
+  },
+  "pos": "noun",
+  "example": "Volunteers helped to organise the emergency response services."
+ },
+ {
+  "name": "social cohesion development",
+  "trans": [
+   "n. सामाजिक एकता विकास; saamaajik ekta vikaas"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "improvement or growth relating to social cohesion",
+  "hindi": {
+   "devanagari": "सामाजिक एकता विकास",
+   "hinglish": "saamaajik ekta vikaas"
+  },
+  "pos": "noun",
+  "example": "A successful social cohesion development can improve daily life in the area."
+ },
+ {
+  "name": "cultural diversity planning",
+  "trans": [
+   "n. सांस्कृतिक विविधता योजना; saanskritik vividhata yojana"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "the process of making plans for cultural diversity",
+  "hindi": {
+   "devanagari": "सांस्कृतिक विविधता योजना",
+   "hinglish": "saanskritik vividhata yojana"
+  },
+  "pos": "noun",
+  "example": "The report examined the cultural diversity planning in rural and urban areas."
+ },
+ {
+  "name": "religious tolerance framework",
+  "trans": [
+   "n. धार्मिक सहिष्णुता ढांचा; dhaarmik sahishnuta dhaancha"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a basic structure or system for dealing with religious tolerance",
+  "hindi": {
+   "devanagari": "धार्मिक सहिष्णुता ढांचा",
+   "hinglish": "dhaarmik sahishnuta dhaancha"
+  },
+  "pos": "noun",
+  "example": "Community leaders discussed the religious tolerance framework at the meeting."
+ },
+ {
+  "name": "primary education programme",
+  "trans": [
+   "n. प्राथमिक शिक्षा कार्यक्रम; praathamik shiksha kaaryakram"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "an organised plan of activities dealing with primary education",
+  "hindi": {
+   "devanagari": "प्राथमिक शिक्षा कार्यक्रम",
+   "hinglish": "praathamik shiksha kaaryakram"
+  },
+  "pos": "noun",
+  "example": "Teachers discussed the primary education programme during the staff meeting."
+ },
+ {
+  "name": "secondary education policy",
+  "trans": [
+   "n. माध्यमिक शिक्षा नीति; maadhyamik shiksha neeti"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a set of rules or plans dealing with secondary education",
+  "hindi": {
+   "devanagari": "माध्यमिक शिक्षा नीति",
+   "hinglish": "maadhyamik shiksha neeti"
+  },
+  "pos": "noun",
+  "example": "Students benefit from a well-planned secondary education policy."
+ },
+ {
+  "name": "higher education framework",
+  "trans": [
+   "n. उच्च शिक्षा ढांचा; uchch shiksha dhaancha"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a basic structure or system for dealing with higher education",
+  "hindi": {
+   "devanagari": "उच्च शिक्षा ढांचा",
+   "hinglish": "uchch shiksha dhaancha"
+  },
+  "pos": "noun",
+  "example": "The school introduced a new higher education framework this term."
+ },
+ {
+  "name": "vocational training reform",
+  "trans": [
+   "n. व्यावसायिक प्रशिक्षण सुधार; vyaavasaayik prashikshan sudhaar"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "changes made to improve vocational training",
+  "hindi": {
+   "devanagari": "व्यावसायिक प्रशिक्षण सुधार",
+   "hinglish": "vyaavasaayik prashikshan sudhaar"
+  },
+  "pos": "noun",
+  "example": "Parents asked questions about the vocational training reform."
+ },
+ {
+  "name": "technical education initiative",
+  "trans": [
+   "n. तकनीकी शिक्षा पहल; takneeki shiksha pahal"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a new plan or action dealing with technical education",
+  "hindi": {
+   "devanagari": "तकनीकी शिक्षा पहल",
+   "hinglish": "takneeki shiksha pahal"
+  },
+  "pos": "noun",
+  "example": "A clear technical education initiative helps learners make steady progress."
+ },
+ {
+  "name": "adult literacy standards",
+  "trans": [
+   "n. वयस्क साक्षरता मानक; vayask saaksharta maanak"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "accepted levels of quality relating to adult literacy",
+  "hindi": {
+   "devanagari": "वयस्क साक्षरता मानक",
+   "hinglish": "vayask saaksharta maanak"
+  },
+  "pos": "noun",
+  "example": "The university reviewed its adult literacy standards for the next academic year."
+ },
+ {
+  "name": "digital literacy guidelines",
+  "trans": [
+   "n. डिजिटल साक्षरता दिशानिर्देश; digital saaksharta disha-nirdesh"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "advice or rules explaining how to deal with digital literacy",
+  "hindi": {
+   "devanagari": "डिजिटल साक्षरता दिशानिर्देश",
+   "hinglish": "digital saaksharta disha-nirdesh"
+  },
+  "pos": "noun",
+  "example": "Teachers discussed the digital literacy guidelines during the staff meeting."
+ },
+ {
+  "name": "science education assessment",
+  "trans": [
+   "n. विज्ञान शिक्षा आकलन; vigyaan shiksha aakalan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a judgement or evaluation of science education",
+  "hindi": {
+   "devanagari": "विज्ञान शिक्षा आकलन",
+   "hinglish": "vigyaan shiksha aakalan"
+  },
+  "pos": "noun",
+  "example": "Students benefit from a well-planned science education assessment."
+ },
+ {
+  "name": "maths education training",
+  "trans": [
+   "n. गणित शिक्षा प्रशिक्षण; ganit shiksha prashikshan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "teaching skills relating to maths education",
+  "hindi": {
+   "devanagari": "गणित शिक्षा प्रशिक्षण",
+   "hinglish": "ganit shiksha prashikshan"
+  },
+  "pos": "noun",
+  "example": "The school introduced a new maths education training this term."
+ },
+ {
+  "name": "language learning support",
+  "trans": [
+   "n. भाषा सीखना सहायता; bhaasha seekhna sahaayta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help given in relation to language learning",
+  "hindi": {
+   "devanagari": "भाषा सीखना सहायता",
+   "hinglish": "bhaasha seekhna sahaayta"
+  },
+  "pos": "noun",
+  "example": "Parents asked questions about the language learning support."
+ },
+ {
+  "name": "english speaking guidance",
+  "trans": [
+   "n. अंग्रेज़ी बोलना मार्गदर्शन; angrezi bolna maargdarshan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help and advice relating to english speaking",
+  "hindi": {
+   "devanagari": "अंग्रेज़ी बोलना मार्गदर्शन",
+   "hinglish": "angrezi bolna maargdarshan"
+  },
+  "pos": "noun",
+  "example": "A clear english speaking guidance helps learners make steady progress."
+ },
+ {
+  "name": "reading comprehension development",
+  "trans": [
+   "n. पठन समझ विकास; pathan samajh vikaas"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "improvement or growth relating to reading comprehension",
+  "hindi": {
+   "devanagari": "पठन समझ विकास",
+   "hinglish": "pathan samajh vikaas"
+  },
+  "pos": "noun",
+  "example": "The university reviewed its reading comprehension development for the next academic year."
+ },
+ {
+  "name": "writing skills programme",
+  "trans": [
+   "n. लेखन कौशल कार्यक्रम; lekhan kaushal kaaryakram"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "an organised plan of activities dealing with writing skills",
+  "hindi": {
+   "devanagari": "लेखन कौशल कार्यक्रम",
+   "hinglish": "lekhan kaushal kaaryakram"
+  },
+  "pos": "noun",
+  "example": "Teachers discussed the writing skills programme during the staff meeting."
+ },
+ {
+  "name": "listening skills policy",
+  "trans": [
+   "n. श्रवण कौशल नीति; shravan kaushal neeti"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a set of rules or plans dealing with listening skills",
+  "hindi": {
+   "devanagari": "श्रवण कौशल नीति",
+   "hinglish": "shravan kaushal neeti"
+  },
+  "pos": "noun",
+  "example": "Students benefit from a well-planned listening skills policy."
+ },
+ {
+  "name": "speaking skills framework",
+  "trans": [
+   "n. वाचन कौशल ढांचा; vaachan kaushal dhaancha"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a basic structure or system for dealing with speaking skills",
+  "hindi": {
+   "devanagari": "वाचन कौशल ढांचा",
+   "hinglish": "vaachan kaushal dhaancha"
+  },
+  "pos": "noun",
+  "example": "The school introduced a new speaking skills framework this term."
+ },
+ {
+  "name": "critical thinking reform",
+  "trans": [
+   "n. आलोचनात्मक सोच सुधार; aalochanaatmak soch sudhaar"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "changes made to improve critical thinking",
+  "hindi": {
+   "devanagari": "आलोचनात्मक सोच सुधार",
+   "hinglish": "aalochanaatmak soch sudhaar"
+  },
+  "pos": "noun",
+  "example": "Parents asked questions about the critical thinking reform."
+ },
+ {
+  "name": "problem solving initiative",
+  "trans": [
+   "n. समस्या समाधान पहल; samasya samaadhaan pahal"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a new plan or action dealing with problem solving",
+  "hindi": {
+   "devanagari": "समस्या समाधान पहल",
+   "hinglish": "samasya samaadhaan pahal"
+  },
+  "pos": "noun",
+  "example": "A clear problem solving initiative helps learners make steady progress."
+ },
+ {
+  "name": "creative thinking standards",
+  "trans": [
+   "n. रचनात्मक सोच मानक; rachnaatmak soch maanak"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "accepted levels of quality relating to creative thinking",
+  "hindi": {
+   "devanagari": "रचनात्मक सोच मानक",
+   "hinglish": "rachnaatmak soch maanak"
+  },
+  "pos": "noun",
+  "example": "The university reviewed its creative thinking standards for the next academic year."
+ },
+ {
+  "name": "exam preparation guidelines",
+  "trans": [
+   "n. परीक्षा तैयारी दिशानिर्देश; pareeksha taiyaari disha-nirdesh"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "advice or rules explaining how to deal with exam preparation",
+  "hindi": {
+   "devanagari": "परीक्षा तैयारी दिशानिर्देश",
+   "hinglish": "pareeksha taiyaari disha-nirdesh"
+  },
+  "pos": "noun",
+  "example": "Teachers discussed the exam preparation guidelines during the staff meeting."
+ },
+ {
+  "name": "test anxiety assessment",
+  "trans": [
+   "n. परीक्षा चिंता आकलन; pareeksha chinta aakalan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a judgement or evaluation of test anxiety",
+  "hindi": {
+   "devanagari": "परीक्षा चिंता आकलन",
+   "hinglish": "pareeksha chinta aakalan"
+  },
+  "pos": "noun",
+  "example": "Students benefit from a well-planned test anxiety assessment."
+ },
+ {
+  "name": "study habits training",
+  "trans": [
+   "n. अध्ययन आदतें प्रशिक्षण; adhyayan aadatein prashikshan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "teaching skills relating to study habits",
+  "hindi": {
+   "devanagari": "अध्ययन आदतें प्रशिक्षण",
+   "hinglish": "adhyayan aadatein prashikshan"
+  },
+  "pos": "noun",
+  "example": "The school introduced a new study habits training this term."
+ },
+ {
+  "name": "classroom management support",
+  "trans": [
+   "n. कक्षा प्रबंधन सहायता; kaksha prabandhan sahaayta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help given in relation to classroom management",
+  "hindi": {
+   "devanagari": "कक्षा प्रबंधन सहायता",
+   "hinglish": "kaksha prabandhan sahaayta"
+  },
+  "pos": "noun",
+  "example": "Parents asked questions about the classroom management support."
+ },
+ {
+  "name": "teacher training guidance",
+  "trans": [
+   "n. शिक्षक प्रशिक्षण मार्गदर्शन; shikshak prashikshan maargdarshan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help and advice relating to teacher training",
+  "hindi": {
+   "devanagari": "शिक्षक प्रशिक्षण मार्गदर्शन",
+   "hinglish": "shikshak prashikshan maargdarshan"
+  },
+  "pos": "noun",
+  "example": "A clear teacher training guidance helps learners make steady progress."
+ },
+ {
+  "name": "teacher appraisal development",
+  "trans": [
+   "n. शिक्षक मूल्यांकन विकास; shikshak moolyaankan vikaas"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "improvement or growth relating to teacher appraisal",
+  "hindi": {
+   "devanagari": "शिक्षक मूल्यांकन विकास",
+   "hinglish": "shikshak moolyaankan vikaas"
+  },
+  "pos": "noun",
+  "example": "The university reviewed its teacher appraisal development for the next academic year."
+ },
+ {
+  "name": "school leadership programme",
+  "trans": [
+   "n. विद्यालय नेतृत्व कार्यक्रम; vidyaalay netritva kaaryakram"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "an organised plan of activities dealing with school leadership",
+  "hindi": {
+   "devanagari": "विद्यालय नेतृत्व कार्यक्रम",
+   "hinglish": "vidyaalay netritva kaaryakram"
+  },
+  "pos": "noun",
+  "example": "Teachers discussed the school leadership programme during the staff meeting."
+ },
+ {
+  "name": "school inspection policy",
+  "trans": [
+   "n. विद्यालय निरीक्षण नीति; vidyaalay nireekshan neeti"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a set of rules or plans dealing with school inspection",
+  "hindi": {
+   "devanagari": "विद्यालय निरीक्षण नीति",
+   "hinglish": "vidyaalay nireekshan neeti"
+  },
+  "pos": "noun",
+  "example": "Students benefit from a well-planned school inspection policy."
+ },
+ {
+  "name": "curriculum design framework",
+  "trans": [
+   "n. पाठ्यक्रम निर्माण ढांचा; paathyakram nirmaan dhaancha"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a basic structure or system for dealing with curriculum design",
+  "hindi": {
+   "devanagari": "पाठ्यक्रम निर्माण ढांचा",
+   "hinglish": "paathyakram nirmaan dhaancha"
+  },
+  "pos": "noun",
+  "example": "The school introduced a new curriculum design framework this term."
+ },
+ {
+  "name": "lesson planning reform",
+  "trans": [
+   "n. पाठ योजना सुधार; paath yojana sudhaar"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "changes made to improve lesson planning",
+  "hindi": {
+   "devanagari": "पाठ योजना सुधार",
+   "hinglish": "paath yojana sudhaar"
+  },
+  "pos": "noun",
+  "example": "Parents asked questions about the lesson planning reform."
+ },
+ {
+  "name": "formative assessment initiative",
+  "trans": [
+   "n. रचनात्मक मूल्यांकन पहल; rachnaatmak moolyaankan pahal"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a new plan or action dealing with formative assessment",
+  "hindi": {
+   "devanagari": "रचनात्मक मूल्यांकन पहल",
+   "hinglish": "rachnaatmak moolyaankan pahal"
+  },
+  "pos": "noun",
+  "example": "A clear formative assessment initiative helps learners make steady progress."
+ },
+ {
+  "name": "summative assessment standards",
+  "trans": [
+   "n. योगात्मक मूल्यांकन मानक; yogaatmak moolyaankan maanak"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "accepted levels of quality relating to summative assessment",
+  "hindi": {
+   "devanagari": "योगात्मक मूल्यांकन मानक",
+   "hinglish": "yogaatmak moolyaankan maanak"
+  },
+  "pos": "noun",
+  "example": "The university reviewed its summative assessment standards for the next academic year."
+ },
+ {
+  "name": "peer assessment guidelines",
+  "trans": [
+   "n. सहपाठी मूल्यांकन दिशानिर्देश; sahpaathi moolyaankan disha-nirdesh"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "advice or rules explaining how to deal with peer assessment",
+  "hindi": {
+   "devanagari": "सहपाठी मूल्यांकन दिशानिर्देश",
+   "hinglish": "sahpaathi moolyaankan disha-nirdesh"
+  },
+  "pos": "noun",
+  "example": "Teachers discussed the peer assessment guidelines during the staff meeting."
+ },
+ {
+  "name": "homework policy training",
+  "trans": [
+   "n. गृहकार्य नीति प्रशिक्षण; grihkaarya neeti prashikshan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "teaching skills relating to homework policy",
+  "hindi": {
+   "devanagari": "गृहकार्य नीति प्रशिक्षण",
+   "hinglish": "grihkaarya neeti prashikshan"
+  },
+  "pos": "noun",
+  "example": "Students benefit from a well-planned homework policy training."
+ },
+ {
+  "name": "school discipline support",
+  "trans": [
+   "n. विद्यालय अनुशासन सहायता; vidyaalay anushaasan sahaayta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help given in relation to school discipline",
+  "hindi": {
+   "devanagari": "विद्यालय अनुशासन सहायता",
+   "hinglish": "vidyaalay anushaasan sahaayta"
+  },
+  "pos": "noun",
+  "example": "The school introduced a new school discipline support this term."
+ },
+ {
+  "name": "student attendance guidance",
+  "trans": [
+   "n. छात्र उपस्थिति मार्गदर्शन; chhaatra upasthiti maargdarshan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help and advice relating to student attendance",
+  "hindi": {
+   "devanagari": "छात्र उपस्थिति मार्गदर्शन",
+   "hinglish": "chhaatra upasthiti maargdarshan"
+  },
+  "pos": "noun",
+  "example": "Parents asked questions about the student attendance guidance."
+ },
+ {
+  "name": "dropout prevention development",
+  "trans": [
+   "n. विद्यालय छोड़ने की रोकथाम विकास; vidyaalay chhodne ki rokthaam vikaas"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "improvement or growth relating to dropout prevention",
+  "hindi": {
+   "devanagari": "विद्यालय छोड़ने की रोकथाम विकास",
+   "hinglish": "vidyaalay chhodne ki rokthaam vikaas"
+  },
+  "pos": "noun",
+  "example": "A clear dropout prevention development helps learners make steady progress."
+ },
+ {
+  "name": "inclusive education programme",
+  "trans": [
+   "n. समावेशी शिक्षा कार्यक्रम; samaaveshi shiksha kaaryakram"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "an organised plan of activities dealing with inclusive education",
+  "hindi": {
+   "devanagari": "समावेशी शिक्षा कार्यक्रम",
+   "hinglish": "samaaveshi shiksha kaaryakram"
+  },
+  "pos": "noun",
+  "example": "The university reviewed its inclusive education programme for the next academic year."
+ },
+ {
+  "name": "special education policy",
+  "trans": [
+   "n. विशेष शिक्षा नीति; vishesh shiksha neeti"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a set of rules or plans dealing with special education",
+  "hindi": {
+   "devanagari": "विशेष शिक्षा नीति",
+   "hinglish": "vishesh shiksha neeti"
+  },
+  "pos": "noun",
+  "example": "Teachers discussed the special education policy during the staff meeting."
+ },
+ {
+  "name": "gifted education framework",
+  "trans": [
+   "n. प्रतिभाशाली शिक्षा ढांचा; pratibhaashaali shiksha dhaancha"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a basic structure or system for dealing with gifted education",
+  "hindi": {
+   "devanagari": "प्रतिभाशाली शिक्षा ढांचा",
+   "hinglish": "pratibhaashaali shiksha dhaancha"
+  },
+  "pos": "noun",
+  "example": "Students benefit from a well-planned gifted education framework."
+ },
+ {
+  "name": "remedial teaching reform",
+  "trans": [
+   "n. उपचारात्मक शिक्षण सुधार; upchaaraatmak shikshan sudhaar"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "changes made to improve remedial teaching",
+  "hindi": {
+   "devanagari": "उपचारात्मक शिक्षण सुधार",
+   "hinglish": "upchaaraatmak shikshan sudhaar"
+  },
+  "pos": "noun",
+  "example": "The school introduced a new remedial teaching reform this term."
+ },
+ {
+  "name": "private tutoring initiative",
+  "trans": [
+   "n. निजी ट्यूशन पहल; niji tuition pahal"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a new plan or action dealing with private tutoring",
+  "hindi": {
+   "devanagari": "निजी ट्यूशन पहल",
+   "hinglish": "niji tuition pahal"
+  },
+  "pos": "noun",
+  "example": "Parents asked questions about the private tutoring initiative."
+ },
+ {
+  "name": "online learning standards",
+  "trans": [
+   "n. ऑनलाइन सीखना मानक; online seekhna maanak"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "accepted levels of quality relating to online learning",
+  "hindi": {
+   "devanagari": "ऑनलाइन सीखना मानक",
+   "hinglish": "online seekhna maanak"
+  },
+  "pos": "noun",
+  "example": "A clear online learning standards helps learners make steady progress."
+ },
+ {
+  "name": "distance learning guidelines",
+  "trans": [
+   "n. दूरस्थ शिक्षा दिशानिर्देश; doorasth shiksha disha-nirdesh"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "advice or rules explaining how to deal with distance learning",
+  "hindi": {
+   "devanagari": "दूरस्थ शिक्षा दिशानिर्देश",
+   "hinglish": "doorasth shiksha disha-nirdesh"
+  },
+  "pos": "noun",
+  "example": "The university reviewed its distance learning guidelines for the next academic year."
+ },
+ {
+  "name": "blended learning assessment",
+  "trans": [
+   "n. मिश्रित शिक्षा आकलन; mishrit shiksha aakalan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a judgement or evaluation of blended learning",
+  "hindi": {
+   "devanagari": "मिश्रित शिक्षा आकलन",
+   "hinglish": "mishrit shiksha aakalan"
+  },
+  "pos": "noun",
+  "example": "Teachers discussed the blended learning assessment during the staff meeting."
+ },
+ {
+  "name": "flipped classroom training",
+  "trans": [
+   "n. उलटी कक्षा प्रशिक्षण; ulti kaksha prashikshan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "teaching skills relating to flipped classroom",
+  "hindi": {
+   "devanagari": "उलटी कक्षा प्रशिक्षण",
+   "hinglish": "ulti kaksha prashikshan"
+  },
+  "pos": "noun",
+  "example": "Students benefit from a well-planned flipped classroom training."
+ },
+ {
+  "name": "project-based learning support",
+  "trans": [
+   "n. परियोजना-आधारित शिक्षा सहायता; pariyojana-aadhaarit shiksha sahaayta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help given in relation to project-based learning",
+  "hindi": {
+   "devanagari": "परियोजना-आधारित शिक्षा सहायता",
+   "hinglish": "pariyojana-aadhaarit shiksha sahaayta"
+  },
+  "pos": "noun",
+  "example": "The school introduced a new project-based learning support this term."
+ },
+ {
+  "name": "inquiry-based learning guidance",
+  "trans": [
+   "n. जिज्ञासा-आधारित शिक्षा मार्गदर्शन; jigyaasa-aadhaarit shiksha maargdarshan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help and advice relating to inquiry-based learning",
+  "hindi": {
+   "devanagari": "जिज्ञासा-आधारित शिक्षा मार्गदर्शन",
+   "hinglish": "jigyaasa-aadhaarit shiksha maargdarshan"
+  },
+  "pos": "noun",
+  "example": "Parents asked questions about the inquiry-based learning guidance."
+ },
+ {
+  "name": "experiential learning development",
+  "trans": [
+   "n. अनुभवात्मक शिक्षा विकास; anubhavaatmak shiksha vikaas"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "improvement or growth relating to experiential learning",
+  "hindi": {
+   "devanagari": "अनुभवात्मक शिक्षा विकास",
+   "hinglish": "anubhavaatmak shiksha vikaas"
+  },
+  "pos": "noun",
+  "example": "A clear experiential learning development helps learners make steady progress."
+ },
+ {
+  "name": "collaborative learning programme",
+  "trans": [
+   "n. सहयोगात्मक शिक्षा कार्यक्रम; sahyogaatmak shiksha kaaryakram"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "an organised plan of activities dealing with collaborative learning",
+  "hindi": {
+   "devanagari": "सहयोगात्मक शिक्षा कार्यक्रम",
+   "hinglish": "sahyogaatmak shiksha kaaryakram"
+  },
+  "pos": "noun",
+  "example": "The university reviewed its collaborative learning programme for the next academic year."
+ },
+ {
+  "name": "independent learning policy",
+  "trans": [
+   "n. स्वतंत्र शिक्षा नीति; svatantra shiksha neeti"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a set of rules or plans dealing with independent learning",
+  "hindi": {
+   "devanagari": "स्वतंत्र शिक्षा नीति",
+   "hinglish": "svatantra shiksha neeti"
+  },
+  "pos": "noun",
+  "example": "Teachers discussed the independent learning policy during the staff meeting."
+ },
+ {
+  "name": "lifelong learning framework",
+  "trans": [
+   "n. आजीवन शिक्षा ढांचा; aajeevan shiksha dhaancha"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a basic structure or system for dealing with lifelong learning",
+  "hindi": {
+   "devanagari": "आजीवन शिक्षा ढांचा",
+   "hinglish": "aajeevan shiksha dhaancha"
+  },
+  "pos": "noun",
+  "example": "Students benefit from a well-planned lifelong learning framework."
+ },
+ {
+  "name": "early childhood education reform",
+  "trans": [
+   "n. प्रारंभिक बाल शिक्षा सुधार; praarambhik baal shiksha sudhaar"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "changes made to improve early childhood education",
+  "hindi": {
+   "devanagari": "प्रारंभिक बाल शिक्षा सुधार",
+   "hinglish": "praarambhik baal shiksha sudhaar"
+  },
+  "pos": "noun",
+  "example": "The school introduced a new early childhood education reform this term."
+ },
+ {
+  "name": "preschool education initiative",
+  "trans": [
+   "n. पूर्व-प्राथमिक शिक्षा पहल; poorv-praathamik shiksha pahal"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a new plan or action dealing with preschool education",
+  "hindi": {
+   "devanagari": "पूर्व-प्राथमिक शिक्षा पहल",
+   "hinglish": "poorv-praathamik shiksha pahal"
+  },
+  "pos": "noun",
+  "example": "Parents asked questions about the preschool education initiative."
+ },
+ {
+  "name": "kindergarten readiness standards",
+  "trans": [
+   "n. किंडरगार्टन तैयारी मानक; kindergarten taiyaari maanak"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "accepted levels of quality relating to kindergarten readiness",
+  "hindi": {
+   "devanagari": "किंडरगार्टन तैयारी मानक",
+   "hinglish": "kindergarten taiyaari maanak"
+  },
+  "pos": "noun",
+  "example": "A clear kindergarten readiness standards helps learners make steady progress."
+ },
+ {
+  "name": "school readiness guidelines",
+  "trans": [
+   "n. विद्यालय तैयारी दिशानिर्देश; vidyaalay taiyaari disha-nirdesh"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "advice or rules explaining how to deal with school readiness",
+  "hindi": {
+   "devanagari": "विद्यालय तैयारी दिशानिर्देश",
+   "hinglish": "vidyaalay taiyaari disha-nirdesh"
+  },
+  "pos": "noun",
+  "example": "The university reviewed its school readiness guidelines for the next academic year."
+ },
+ {
+  "name": "parent involvement assessment",
+  "trans": [
+   "n. अभिभावक भागीदारी आकलन; abhibhaavak bhaageedaari aakalan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a judgement or evaluation of parent involvement",
+  "hindi": {
+   "devanagari": "अभिभावक भागीदारी आकलन",
+   "hinglish": "abhibhaavak bhaageedaari aakalan"
+  },
+  "pos": "noun",
+  "example": "Teachers discussed the parent involvement assessment during the staff meeting."
+ },
+ {
+  "name": "student counselling training",
+  "trans": [
+   "n. छात्र परामर्श प्रशिक्षण; chhaatra paraamarsh prashikshan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "teaching skills relating to student counselling",
+  "hindi": {
+   "devanagari": "छात्र परामर्श प्रशिक्षण",
+   "hinglish": "chhaatra paraamarsh prashikshan"
+  },
+  "pos": "noun",
+  "example": "Students benefit from a well-planned student counselling training."
+ },
+ {
+  "name": "career guidance support",
+  "trans": [
+   "n. करियर मार्गदर्शन सहायता; career maargdarshan sahaayta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help given in relation to career guidance",
+  "hindi": {
+   "devanagari": "करियर मार्गदर्शन सहायता",
+   "hinglish": "career maargdarshan sahaayta"
+  },
+  "pos": "noun",
+  "example": "The school introduced a new career guidance support this term."
+ },
+ {
+  "name": "university admission guidance",
+  "trans": [
+   "n. विश्वविद्यालय प्रवेश मार्गदर्शन; vishvavidyaalay pravesh maargdarshan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help and advice relating to university admission",
+  "hindi": {
+   "devanagari": "विश्वविद्यालय प्रवेश मार्गदर्शन",
+   "hinglish": "vishvavidyaalay pravesh maargdarshan"
+  },
+  "pos": "noun",
+  "example": "Parents asked questions about the university admission guidance."
+ },
+ {
+  "name": "scholarship application development",
+  "trans": [
+   "n. छात्रवृत्ति आवेदन विकास; chhaatravritti aavedan vikaas"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "improvement or growth relating to scholarship application",
+  "hindi": {
+   "devanagari": "छात्रवृत्ति आवेदन विकास",
+   "hinglish": "chhaatravritti aavedan vikaas"
+  },
+  "pos": "noun",
+  "example": "A clear scholarship application development helps learners make steady progress."
+ },
+ {
+  "name": "student loan programme",
+  "trans": [
+   "n. छात्र ऋण कार्यक्रम; chhaatra rin kaaryakram"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "an organised plan of activities dealing with student loan",
+  "hindi": {
+   "devanagari": "छात्र ऋण कार्यक्रम",
+   "hinglish": "chhaatra rin kaaryakram"
+  },
+  "pos": "noun",
+  "example": "The university reviewed its student loan programme for the next academic year."
+ },
+ {
+  "name": "campus placement policy",
+  "trans": [
+   "n. परिसर नियुक्ति नीति; parisar niyukti neeti"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a set of rules or plans dealing with campus placement",
+  "hindi": {
+   "devanagari": "परिसर नियुक्ति नीति",
+   "hinglish": "parisar niyukti neeti"
+  },
+  "pos": "noun",
+  "example": "Teachers discussed the campus placement policy during the staff meeting."
+ },
+ {
+  "name": "internship placement framework",
+  "trans": [
+   "n. इंटर्नशिप नियुक्ति ढांचा; internship niyukti dhaancha"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a basic structure or system for dealing with internship placement",
+  "hindi": {
+   "devanagari": "इंटर्नशिप नियुक्ति ढांचा",
+   "hinglish": "internship niyukti dhaancha"
+  },
+  "pos": "noun",
+  "example": "Students benefit from a well-planned internship placement framework."
+ },
+ {
+  "name": "research skills reform",
+  "trans": [
+   "n. अनुसंधान कौशल सुधार; anusandhan kaushal sudhaar"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "changes made to improve research skills",
+  "hindi": {
+   "devanagari": "अनुसंधान कौशल सुधार",
+   "hinglish": "anusandhan kaushal sudhaar"
+  },
+  "pos": "noun",
+  "example": "The school introduced a new research skills reform this term."
+ },
+ {
+  "name": "academic writing initiative",
+  "trans": [
+   "n. शैक्षणिक लेखन पहल; shaikshanik lekhan pahal"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a new plan or action dealing with academic writing",
+  "hindi": {
+   "devanagari": "शैक्षणिक लेखन पहल",
+   "hinglish": "shaikshanik lekhan pahal"
+  },
+  "pos": "noun",
+  "example": "Parents asked questions about the academic writing initiative."
+ },
+ {
+  "name": "academic integrity standards",
+  "trans": [
+   "n. शैक्षणिक ईमानदारी मानक; shaikshanik imaandaari maanak"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "accepted levels of quality relating to academic integrity",
+  "hindi": {
+   "devanagari": "शैक्षणिक ईमानदारी मानक",
+   "hinglish": "shaikshanik imaandaari maanak"
+  },
+  "pos": "noun",
+  "example": "A clear academic integrity standards helps learners make steady progress."
+ },
+ {
+  "name": "plagiarism prevention guidelines",
+  "trans": [
+   "n. साहित्यिक चोरी रोकथाम दिशानिर्देश; saahityik chori rokthaam disha-nirdesh"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "advice or rules explaining how to deal with plagiarism prevention",
+  "hindi": {
+   "devanagari": "साहित्यिक चोरी रोकथाम दिशानिर्देश",
+   "hinglish": "saahityik chori rokthaam disha-nirdesh"
+  },
+  "pos": "noun",
+  "example": "The university reviewed its plagiarism prevention guidelines for the next academic year."
+ },
+ {
+  "name": "library skills assessment",
+  "trans": [
+   "n. पुस्तकालय कौशल आकलन; pustakaalay kaushal aakalan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a judgement or evaluation of library skills",
+  "hindi": {
+   "devanagari": "पुस्तकालय कौशल आकलन",
+   "hinglish": "pustakaalay kaushal aakalan"
+  },
+  "pos": "noun",
+  "example": "Teachers discussed the library skills assessment during the staff meeting."
+ },
+ {
+  "name": "information literacy training",
+  "trans": [
+   "n. सूचना साक्षरता प्रशिक्षण; soochna saaksharta prashikshan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "teaching skills relating to information literacy",
+  "hindi": {
+   "devanagari": "सूचना साक्षरता प्रशिक्षण",
+   "hinglish": "soochna saaksharta prashikshan"
+  },
+  "pos": "noun",
+  "example": "Students benefit from a well-planned information literacy training."
+ },
+ {
+  "name": "media literacy support",
+  "trans": [
+   "n. मीडिया साक्षरता सहायता; media saaksharta sahaayta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help given in relation to media literacy",
+  "hindi": {
+   "devanagari": "मीडिया साक्षरता सहायता",
+   "hinglish": "media saaksharta sahaayta"
+  },
+  "pos": "noun",
+  "example": "The school introduced a new media literacy support this term."
+ },
+ {
+  "name": "computer literacy guidance",
+  "trans": [
+   "n. कंप्यूटर साक्षरता मार्गदर्शन; computer saaksharta maargdarshan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help and advice relating to computer literacy",
+  "hindi": {
+   "devanagari": "कंप्यूटर साक्षरता मार्गदर्शन",
+   "hinglish": "computer saaksharta maargdarshan"
+  },
+  "pos": "noun",
+  "example": "Parents asked questions about the computer literacy guidance."
+ },
+ {
+  "name": "coding education development",
+  "trans": [
+   "n. कोडिंग शिक्षा विकास; coding shiksha vikaas"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "improvement or growth relating to coding education",
+  "hindi": {
+   "devanagari": "कोडिंग शिक्षा विकास",
+   "hinglish": "coding shiksha vikaas"
+  },
+  "pos": "noun",
+  "example": "A clear coding education development helps learners make steady progress."
+ },
+ {
+  "name": "arts education programme",
+  "trans": [
+   "n. कला शिक्षा कार्यक्रम; kala shiksha kaaryakram"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "an organised plan of activities dealing with arts education",
+  "hindi": {
+   "devanagari": "कला शिक्षा कार्यक्रम",
+   "hinglish": "kala shiksha kaaryakram"
+  },
+  "pos": "noun",
+  "example": "The university reviewed its arts education programme for the next academic year."
+ },
+ {
+  "name": "music education policy",
+  "trans": [
+   "n. संगीत शिक्षा नीति; sangeet shiksha neeti"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a set of rules or plans dealing with music education",
+  "hindi": {
+   "devanagari": "संगीत शिक्षा नीति",
+   "hinglish": "sangeet shiksha neeti"
+  },
+  "pos": "noun",
+  "example": "Teachers discussed the music education policy during the staff meeting."
+ },
+ {
+  "name": "physical education framework",
+  "trans": [
+   "n. शारीरिक शिक्षा ढांचा; shaareerik shiksha dhaancha"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a basic structure or system for dealing with physical education",
+  "hindi": {
+   "devanagari": "शारीरिक शिक्षा ढांचा",
+   "hinglish": "shaareerik shiksha dhaancha"
+  },
+  "pos": "noun",
+  "example": "Students benefit from a well-planned physical education framework."
+ },
+ {
+  "name": "health education reform",
+  "trans": [
+   "n. स्वास्थ्य शिक्षा सुधार; svaasthya shiksha sudhaar"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "changes made to improve health education",
+  "hindi": {
+   "devanagari": "स्वास्थ्य शिक्षा सुधार",
+   "hinglish": "svaasthya shiksha sudhaar"
+  },
+  "pos": "noun",
+  "example": "The school introduced a new health education reform this term."
+ },
+ {
+  "name": "environmental education initiative",
+  "trans": [
+   "n. पर्यावरण शिक्षा पहल; paryaavaran shiksha pahal"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a new plan or action dealing with environmental education",
+  "hindi": {
+   "devanagari": "पर्यावरण शिक्षा पहल",
+   "hinglish": "paryaavaran shiksha pahal"
+  },
+  "pos": "noun",
+  "example": "Parents asked questions about the environmental education initiative."
+ },
+ {
+  "name": "values education standards",
+  "trans": [
+   "n. मूल्य शिक्षा मानक; moolya shiksha maanak"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "accepted levels of quality relating to values education",
+  "hindi": {
+   "devanagari": "मूल्य शिक्षा मानक",
+   "hinglish": "moolya shiksha maanak"
+  },
+  "pos": "noun",
+  "example": "A clear values education standards helps learners make steady progress."
+ },
+ {
+  "name": "primary education policy",
+  "trans": [
+   "n. प्राथमिक शिक्षा नीति; praathamik shiksha neeti"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a set of rules or plans dealing with primary education",
+  "hindi": {
+   "devanagari": "प्राथमिक शिक्षा नीति",
+   "hinglish": "praathamik shiksha neeti"
+  },
+  "pos": "noun",
+  "example": "The university reviewed its primary education policy for the next academic year."
+ },
+ {
+  "name": "secondary education framework",
+  "trans": [
+   "n. माध्यमिक शिक्षा ढांचा; maadhyamik shiksha dhaancha"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a basic structure or system for dealing with secondary education",
+  "hindi": {
+   "devanagari": "माध्यमिक शिक्षा ढांचा",
+   "hinglish": "maadhyamik shiksha dhaancha"
+  },
+  "pos": "noun",
+  "example": "Teachers discussed the secondary education framework during the staff meeting."
+ },
+ {
+  "name": "higher education reform",
+  "trans": [
+   "n. उच्च शिक्षा सुधार; uchch shiksha sudhaar"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "changes made to improve higher education",
+  "hindi": {
+   "devanagari": "उच्च शिक्षा सुधार",
+   "hinglish": "uchch shiksha sudhaar"
+  },
+  "pos": "noun",
+  "example": "Students benefit from a well-planned higher education reform."
+ },
+ {
+  "name": "vocational training initiative",
+  "trans": [
+   "n. व्यावसायिक प्रशिक्षण पहल; vyaavasaayik prashikshan pahal"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a new plan or action dealing with vocational training",
+  "hindi": {
+   "devanagari": "व्यावसायिक प्रशिक्षण पहल",
+   "hinglish": "vyaavasaayik prashikshan pahal"
+  },
+  "pos": "noun",
+  "example": "The school introduced a new vocational training initiative this term."
+ },
+ {
+  "name": "technical education standards",
+  "trans": [
+   "n. तकनीकी शिक्षा मानक; takneeki shiksha maanak"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "accepted levels of quality relating to technical education",
+  "hindi": {
+   "devanagari": "तकनीकी शिक्षा मानक",
+   "hinglish": "takneeki shiksha maanak"
+  },
+  "pos": "noun",
+  "example": "Parents asked questions about the technical education standards."
+ },
+ {
+  "name": "adult literacy guidelines",
+  "trans": [
+   "n. वयस्क साक्षरता दिशानिर्देश; vayask saaksharta disha-nirdesh"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "advice or rules explaining how to deal with adult literacy",
+  "hindi": {
+   "devanagari": "वयस्क साक्षरता दिशानिर्देश",
+   "hinglish": "vayask saaksharta disha-nirdesh"
+  },
+  "pos": "noun",
+  "example": "A clear adult literacy guidelines helps learners make steady progress."
+ },
+ {
+  "name": "digital literacy assessment",
+  "trans": [
+   "n. डिजिटल साक्षरता आकलन; digital saaksharta aakalan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a judgement or evaluation of digital literacy",
+  "hindi": {
+   "devanagari": "डिजिटल साक्षरता आकलन",
+   "hinglish": "digital saaksharta aakalan"
+  },
+  "pos": "noun",
+  "example": "The university reviewed its digital literacy assessment for the next academic year."
+ },
+ {
+  "name": "science education training",
+  "trans": [
+   "n. विज्ञान शिक्षा प्रशिक्षण; vigyaan shiksha prashikshan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "teaching skills relating to science education",
+  "hindi": {
+   "devanagari": "विज्ञान शिक्षा प्रशिक्षण",
+   "hinglish": "vigyaan shiksha prashikshan"
+  },
+  "pos": "noun",
+  "example": "Teachers discussed the science education training during the staff meeting."
+ },
+ {
+  "name": "maths education support",
+  "trans": [
+   "n. गणित शिक्षा सहायता; ganit shiksha sahaayta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help given in relation to maths education",
+  "hindi": {
+   "devanagari": "गणित शिक्षा सहायता",
+   "hinglish": "ganit shiksha sahaayta"
+  },
+  "pos": "noun",
+  "example": "Students benefit from a well-planned maths education support."
+ },
+ {
+  "name": "language learning guidance",
+  "trans": [
+   "n. भाषा सीखना मार्गदर्शन; bhaasha seekhna maargdarshan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help and advice relating to language learning",
+  "hindi": {
+   "devanagari": "भाषा सीखना मार्गदर्शन",
+   "hinglish": "bhaasha seekhna maargdarshan"
+  },
+  "pos": "noun",
+  "example": "The school introduced a new language learning guidance this term."
+ },
+ {
+  "name": "english speaking development",
+  "trans": [
+   "n. अंग्रेज़ी बोलना विकास; angrezi bolna vikaas"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "improvement or growth relating to english speaking",
+  "hindi": {
+   "devanagari": "अंग्रेज़ी बोलना विकास",
+   "hinglish": "angrezi bolna vikaas"
+  },
+  "pos": "noun",
+  "example": "Parents asked questions about the english speaking development."
+ },
+ {
+  "name": "reading comprehension programme",
+  "trans": [
+   "n. पठन समझ कार्यक्रम; pathan samajh kaaryakram"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "an organised plan of activities dealing with reading comprehension",
+  "hindi": {
+   "devanagari": "पठन समझ कार्यक्रम",
+   "hinglish": "pathan samajh kaaryakram"
+  },
+  "pos": "noun",
+  "example": "A clear reading comprehension programme helps learners make steady progress."
+ },
+ {
+  "name": "writing skills policy",
+  "trans": [
+   "n. लेखन कौशल नीति; lekhan kaushal neeti"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a set of rules or plans dealing with writing skills",
+  "hindi": {
+   "devanagari": "लेखन कौशल नीति",
+   "hinglish": "lekhan kaushal neeti"
+  },
+  "pos": "noun",
+  "example": "The university reviewed its writing skills policy for the next academic year."
+ },
+ {
+  "name": "listening skills framework",
+  "trans": [
+   "n. श्रवण कौशल ढांचा; shravan kaushal dhaancha"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a basic structure or system for dealing with listening skills",
+  "hindi": {
+   "devanagari": "श्रवण कौशल ढांचा",
+   "hinglish": "shravan kaushal dhaancha"
+  },
+  "pos": "noun",
+  "example": "Teachers discussed the listening skills framework during the staff meeting."
+ },
+ {
+  "name": "speaking skills reform",
+  "trans": [
+   "n. वाचन कौशल सुधार; vaachan kaushal sudhaar"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "changes made to improve speaking skills",
+  "hindi": {
+   "devanagari": "वाचन कौशल सुधार",
+   "hinglish": "vaachan kaushal sudhaar"
+  },
+  "pos": "noun",
+  "example": "Students benefit from a well-planned speaking skills reform."
+ },
+ {
+  "name": "critical thinking initiative",
+  "trans": [
+   "n. आलोचनात्मक सोच पहल; aalochanaatmak soch pahal"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a new plan or action dealing with critical thinking",
+  "hindi": {
+   "devanagari": "आलोचनात्मक सोच पहल",
+   "hinglish": "aalochanaatmak soch pahal"
+  },
+  "pos": "noun",
+  "example": "The school introduced a new critical thinking initiative this term."
+ },
+ {
+  "name": "problem solving standards",
+  "trans": [
+   "n. समस्या समाधान मानक; samasya samaadhaan maanak"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "accepted levels of quality relating to problem solving",
+  "hindi": {
+   "devanagari": "समस्या समाधान मानक",
+   "hinglish": "samasya samaadhaan maanak"
+  },
+  "pos": "noun",
+  "example": "Parents asked questions about the problem solving standards."
+ },
+ {
+  "name": "creative thinking guidelines",
+  "trans": [
+   "n. रचनात्मक सोच दिशानिर्देश; rachnaatmak soch disha-nirdesh"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "advice or rules explaining how to deal with creative thinking",
+  "hindi": {
+   "devanagari": "रचनात्मक सोच दिशानिर्देश",
+   "hinglish": "rachnaatmak soch disha-nirdesh"
+  },
+  "pos": "noun",
+  "example": "A clear creative thinking guidelines helps learners make steady progress."
+ },
+ {
+  "name": "exam preparation assessment",
+  "trans": [
+   "n. परीक्षा तैयारी आकलन; pareeksha taiyaari aakalan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a judgement or evaluation of exam preparation",
+  "hindi": {
+   "devanagari": "परीक्षा तैयारी आकलन",
+   "hinglish": "pareeksha taiyaari aakalan"
+  },
+  "pos": "noun",
+  "example": "The university reviewed its exam preparation assessment for the next academic year."
+ },
+ {
+  "name": "test anxiety training",
+  "trans": [
+   "n. परीक्षा चिंता प्रशिक्षण; pareeksha chinta prashikshan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "teaching skills relating to test anxiety",
+  "hindi": {
+   "devanagari": "परीक्षा चिंता प्रशिक्षण",
+   "hinglish": "pareeksha chinta prashikshan"
+  },
+  "pos": "noun",
+  "example": "Teachers discussed the test anxiety training during the staff meeting."
+ },
+ {
+  "name": "study habits support",
+  "trans": [
+   "n. अध्ययन आदतें सहायता; adhyayan aadatein sahaayta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help given in relation to study habits",
+  "hindi": {
+   "devanagari": "अध्ययन आदतें सहायता",
+   "hinglish": "adhyayan aadatein sahaayta"
+  },
+  "pos": "noun",
+  "example": "Students benefit from a well-planned study habits support."
+ },
+ {
+  "name": "classroom management guidance",
+  "trans": [
+   "n. कक्षा प्रबंधन मार्गदर्शन; kaksha prabandhan maargdarshan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help and advice relating to classroom management",
+  "hindi": {
+   "devanagari": "कक्षा प्रबंधन मार्गदर्शन",
+   "hinglish": "kaksha prabandhan maargdarshan"
+  },
+  "pos": "noun",
+  "example": "The school introduced a new classroom management guidance this term."
+ },
+ {
+  "name": "teacher training development",
+  "trans": [
+   "n. शिक्षक प्रशिक्षण विकास; shikshak prashikshan vikaas"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "improvement or growth relating to teacher training",
+  "hindi": {
+   "devanagari": "शिक्षक प्रशिक्षण विकास",
+   "hinglish": "shikshak prashikshan vikaas"
+  },
+  "pos": "noun",
+  "example": "Parents asked questions about the teacher training development."
+ },
+ {
+  "name": "teacher appraisal programme",
+  "trans": [
+   "n. शिक्षक मूल्यांकन कार्यक्रम; shikshak moolyaankan kaaryakram"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "an organised plan of activities dealing with teacher appraisal",
+  "hindi": {
+   "devanagari": "शिक्षक मूल्यांकन कार्यक्रम",
+   "hinglish": "shikshak moolyaankan kaaryakram"
+  },
+  "pos": "noun",
+  "example": "A clear teacher appraisal programme helps learners make steady progress."
+ },
+ {
+  "name": "school leadership policy",
+  "trans": [
+   "n. विद्यालय नेतृत्व नीति; vidyaalay netritva neeti"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a set of rules or plans dealing with school leadership",
+  "hindi": {
+   "devanagari": "विद्यालय नेतृत्व नीति",
+   "hinglish": "vidyaalay netritva neeti"
+  },
+  "pos": "noun",
+  "example": "The university reviewed its school leadership policy for the next academic year."
+ },
+ {
+  "name": "school inspection framework",
+  "trans": [
+   "n. विद्यालय निरीक्षण ढांचा; vidyaalay nireekshan dhaancha"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a basic structure or system for dealing with school inspection",
+  "hindi": {
+   "devanagari": "विद्यालय निरीक्षण ढांचा",
+   "hinglish": "vidyaalay nireekshan dhaancha"
+  },
+  "pos": "noun",
+  "example": "Teachers discussed the school inspection framework during the staff meeting."
+ },
+ {
+  "name": "curriculum design reform",
+  "trans": [
+   "n. पाठ्यक्रम निर्माण सुधार; paathyakram nirmaan sudhaar"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "changes made to improve curriculum design",
+  "hindi": {
+   "devanagari": "पाठ्यक्रम निर्माण सुधार",
+   "hinglish": "paathyakram nirmaan sudhaar"
+  },
+  "pos": "noun",
+  "example": "Students benefit from a well-planned curriculum design reform."
+ },
+ {
+  "name": "lesson planning initiative",
+  "trans": [
+   "n. पाठ योजना पहल; paath yojana pahal"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a new plan or action dealing with lesson planning",
+  "hindi": {
+   "devanagari": "पाठ योजना पहल",
+   "hinglish": "paath yojana pahal"
+  },
+  "pos": "noun",
+  "example": "The school introduced a new lesson planning initiative this term."
+ },
+ {
+  "name": "formative assessment standards",
+  "trans": [
+   "n. रचनात्मक मूल्यांकन मानक; rachnaatmak moolyaankan maanak"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "accepted levels of quality relating to formative assessment",
+  "hindi": {
+   "devanagari": "रचनात्मक मूल्यांकन मानक",
+   "hinglish": "rachnaatmak moolyaankan maanak"
+  },
+  "pos": "noun",
+  "example": "Parents asked questions about the formative assessment standards."
+ },
+ {
+  "name": "summative assessment guidelines",
+  "trans": [
+   "n. योगात्मक मूल्यांकन दिशानिर्देश; yogaatmak moolyaankan disha-nirdesh"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "advice or rules explaining how to deal with summative assessment",
+  "hindi": {
+   "devanagari": "योगात्मक मूल्यांकन दिशानिर्देश",
+   "hinglish": "yogaatmak moolyaankan disha-nirdesh"
+  },
+  "pos": "noun",
+  "example": "A clear summative assessment guidelines helps learners make steady progress."
+ },
+ {
+  "name": "self assessment training",
+  "trans": [
+   "n. आत्म-मूल्यांकन प्रशिक्षण; aatm-moolyaankan prashikshan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "teaching skills relating to self assessment",
+  "hindi": {
+   "devanagari": "आत्म-मूल्यांकन प्रशिक्षण",
+   "hinglish": "aatm-moolyaankan prashikshan"
+  },
+  "pos": "noun",
+  "example": "The university reviewed its self assessment training for the next academic year."
+ },
+ {
+  "name": "homework policy support",
+  "trans": [
+   "n. गृहकार्य नीति सहायता; grihkaarya neeti sahaayta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help given in relation to homework policy",
+  "hindi": {
+   "devanagari": "गृहकार्य नीति सहायता",
+   "hinglish": "grihkaarya neeti sahaayta"
+  },
+  "pos": "noun",
+  "example": "Teachers discussed the homework policy support during the staff meeting."
+ },
+ {
+  "name": "school discipline guidance",
+  "trans": [
+   "n. विद्यालय अनुशासन मार्गदर्शन; vidyaalay anushaasan maargdarshan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help and advice relating to school discipline",
+  "hindi": {
+   "devanagari": "विद्यालय अनुशासन मार्गदर्शन",
+   "hinglish": "vidyaalay anushaasan maargdarshan"
+  },
+  "pos": "noun",
+  "example": "Students benefit from a well-planned school discipline guidance."
+ },
+ {
+  "name": "student attendance development",
+  "trans": [
+   "n. छात्र उपस्थिति विकास; chhaatra upasthiti vikaas"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "improvement or growth relating to student attendance",
+  "hindi": {
+   "devanagari": "छात्र उपस्थिति विकास",
+   "hinglish": "chhaatra upasthiti vikaas"
+  },
+  "pos": "noun",
+  "example": "The school introduced a new student attendance development this term."
+ },
+ {
+  "name": "dropout prevention programme",
+  "trans": [
+   "n. विद्यालय छोड़ने की रोकथाम कार्यक्रम; vidyaalay chhodne ki rokthaam kaaryakram"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "an organised plan of activities dealing with dropout prevention",
+  "hindi": {
+   "devanagari": "विद्यालय छोड़ने की रोकथाम कार्यक्रम",
+   "hinglish": "vidyaalay chhodne ki rokthaam kaaryakram"
+  },
+  "pos": "noun",
+  "example": "Parents asked questions about the dropout prevention programme."
+ },
+ {
+  "name": "inclusive education policy",
+  "trans": [
+   "n. समावेशी शिक्षा नीति; samaaveshi shiksha neeti"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a set of rules or plans dealing with inclusive education",
+  "hindi": {
+   "devanagari": "समावेशी शिक्षा नीति",
+   "hinglish": "samaaveshi shiksha neeti"
+  },
+  "pos": "noun",
+  "example": "A clear inclusive education policy helps learners make steady progress."
+ },
+ {
+  "name": "special education framework",
+  "trans": [
+   "n. विशेष शिक्षा ढांचा; vishesh shiksha dhaancha"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a basic structure or system for dealing with special education",
+  "hindi": {
+   "devanagari": "विशेष शिक्षा ढांचा",
+   "hinglish": "vishesh shiksha dhaancha"
+  },
+  "pos": "noun",
+  "example": "The university reviewed its special education framework for the next academic year."
+ },
+ {
+  "name": "gifted education reform",
+  "trans": [
+   "n. प्रतिभाशाली शिक्षा सुधार; pratibhaashaali shiksha sudhaar"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "changes made to improve gifted education",
+  "hindi": {
+   "devanagari": "प्रतिभाशाली शिक्षा सुधार",
+   "hinglish": "pratibhaashaali shiksha sudhaar"
+  },
+  "pos": "noun",
+  "example": "Teachers discussed the gifted education reform during the staff meeting."
+ },
+ {
+  "name": "remedial teaching initiative",
+  "trans": [
+   "n. उपचारात्मक शिक्षण पहल; upchaaraatmak shikshan pahal"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a new plan or action dealing with remedial teaching",
+  "hindi": {
+   "devanagari": "उपचारात्मक शिक्षण पहल",
+   "hinglish": "upchaaraatmak shikshan pahal"
+  },
+  "pos": "noun",
+  "example": "Students benefit from a well-planned remedial teaching initiative."
+ },
+ {
+  "name": "private tutoring standards",
+  "trans": [
+   "n. निजी ट्यूशन मानक; niji tuition maanak"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "accepted levels of quality relating to private tutoring",
+  "hindi": {
+   "devanagari": "निजी ट्यूशन मानक",
+   "hinglish": "niji tuition maanak"
+  },
+  "pos": "noun",
+  "example": "The school introduced a new private tutoring standards this term."
+ },
+ {
+  "name": "online learning guidelines",
+  "trans": [
+   "n. ऑनलाइन सीखना दिशानिर्देश; online seekhna disha-nirdesh"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "advice or rules explaining how to deal with online learning",
+  "hindi": {
+   "devanagari": "ऑनलाइन सीखना दिशानिर्देश",
+   "hinglish": "online seekhna disha-nirdesh"
+  },
+  "pos": "noun",
+  "example": "Parents asked questions about the online learning guidelines."
+ },
+ {
+  "name": "distance learning assessment",
+  "trans": [
+   "n. दूरस्थ शिक्षा आकलन; doorasth shiksha aakalan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a judgement or evaluation of distance learning",
+  "hindi": {
+   "devanagari": "दूरस्थ शिक्षा आकलन",
+   "hinglish": "doorasth shiksha aakalan"
+  },
+  "pos": "noun",
+  "example": "A clear distance learning assessment helps learners make steady progress."
+ },
+ {
+  "name": "blended learning training",
+  "trans": [
+   "n. मिश्रित शिक्षा प्रशिक्षण; mishrit shiksha prashikshan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "teaching skills relating to blended learning",
+  "hindi": {
+   "devanagari": "मिश्रित शिक्षा प्रशिक्षण",
+   "hinglish": "mishrit shiksha prashikshan"
+  },
+  "pos": "noun",
+  "example": "The university reviewed its blended learning training for the next academic year."
+ },
+ {
+  "name": "flipped classroom support",
+  "trans": [
+   "n. उलटी कक्षा सहायता; ulti kaksha sahaayta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help given in relation to flipped classroom",
+  "hindi": {
+   "devanagari": "उलटी कक्षा सहायता",
+   "hinglish": "ulti kaksha sahaayta"
+  },
+  "pos": "noun",
+  "example": "Teachers discussed the flipped classroom support during the staff meeting."
+ },
+ {
+  "name": "project-based learning guidance",
+  "trans": [
+   "n. परियोजना-आधारित शिक्षा मार्गदर्शन; pariyojana-aadhaarit shiksha maargdarshan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help and advice relating to project-based learning",
+  "hindi": {
+   "devanagari": "परियोजना-आधारित शिक्षा मार्गदर्शन",
+   "hinglish": "pariyojana-aadhaarit shiksha maargdarshan"
+  },
+  "pos": "noun",
+  "example": "Students benefit from a well-planned project-based learning guidance."
+ },
+ {
+  "name": "inquiry-based learning development",
+  "trans": [
+   "n. जिज्ञासा-आधारित शिक्षा विकास; jigyaasa-aadhaarit shiksha vikaas"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "improvement or growth relating to inquiry-based learning",
+  "hindi": {
+   "devanagari": "जिज्ञासा-आधारित शिक्षा विकास",
+   "hinglish": "jigyaasa-aadhaarit shiksha vikaas"
+  },
+  "pos": "noun",
+  "example": "The school introduced a new inquiry-based learning development this term."
+ },
+ {
+  "name": "experiential learning programme",
+  "trans": [
+   "n. अनुभवात्मक शिक्षा कार्यक्रम; anubhavaatmak shiksha kaaryakram"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "an organised plan of activities dealing with experiential learning",
+  "hindi": {
+   "devanagari": "अनुभवात्मक शिक्षा कार्यक्रम",
+   "hinglish": "anubhavaatmak shiksha kaaryakram"
+  },
+  "pos": "noun",
+  "example": "Parents asked questions about the experiential learning programme."
+ },
+ {
+  "name": "collaborative learning policy",
+  "trans": [
+   "n. सहयोगात्मक शिक्षा नीति; sahyogaatmak shiksha neeti"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a set of rules or plans dealing with collaborative learning",
+  "hindi": {
+   "devanagari": "सहयोगात्मक शिक्षा नीति",
+   "hinglish": "sahyogaatmak shiksha neeti"
+  },
+  "pos": "noun",
+  "example": "A clear collaborative learning policy helps learners make steady progress."
+ },
+ {
+  "name": "independent learning framework",
+  "trans": [
+   "n. स्वतंत्र शिक्षा ढांचा; svatantra shiksha dhaancha"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a basic structure or system for dealing with independent learning",
+  "hindi": {
+   "devanagari": "स्वतंत्र शिक्षा ढांचा",
+   "hinglish": "svatantra shiksha dhaancha"
+  },
+  "pos": "noun",
+  "example": "The university reviewed its independent learning framework for the next academic year."
+ },
+ {
+  "name": "lifelong learning reform",
+  "trans": [
+   "n. आजीवन शिक्षा सुधार; aajeevan shiksha sudhaar"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "changes made to improve lifelong learning",
+  "hindi": {
+   "devanagari": "आजीवन शिक्षा सुधार",
+   "hinglish": "aajeevan shiksha sudhaar"
+  },
+  "pos": "noun",
+  "example": "Teachers discussed the lifelong learning reform during the staff meeting."
+ },
+ {
+  "name": "early childhood education initiative",
+  "trans": [
+   "n. प्रारंभिक बाल शिक्षा पहल; praarambhik baal shiksha pahal"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a new plan or action dealing with early childhood education",
+  "hindi": {
+   "devanagari": "प्रारंभिक बाल शिक्षा पहल",
+   "hinglish": "praarambhik baal shiksha pahal"
+  },
+  "pos": "noun",
+  "example": "Students benefit from a well-planned early childhood education initiative."
+ },
+ {
+  "name": "preschool education standards",
+  "trans": [
+   "n. पूर्व-प्राथमिक शिक्षा मानक; poorv-praathamik shiksha maanak"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "accepted levels of quality relating to preschool education",
+  "hindi": {
+   "devanagari": "पूर्व-प्राथमिक शिक्षा मानक",
+   "hinglish": "poorv-praathamik shiksha maanak"
+  },
+  "pos": "noun",
+  "example": "The school introduced a new preschool education standards this term."
+ },
+ {
+  "name": "kindergarten readiness guidelines",
+  "trans": [
+   "n. किंडरगार्टन तैयारी दिशानिर्देश; kindergarten taiyaari disha-nirdesh"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "advice or rules explaining how to deal with kindergarten readiness",
+  "hindi": {
+   "devanagari": "किंडरगार्टन तैयारी दिशानिर्देश",
+   "hinglish": "kindergarten taiyaari disha-nirdesh"
+  },
+  "pos": "noun",
+  "example": "Parents asked questions about the kindergarten readiness guidelines."
+ },
+ {
+  "name": "school readiness assessment",
+  "trans": [
+   "n. विद्यालय तैयारी आकलन; vidyaalay taiyaari aakalan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a judgement or evaluation of school readiness",
+  "hindi": {
+   "devanagari": "विद्यालय तैयारी आकलन",
+   "hinglish": "vidyaalay taiyaari aakalan"
+  },
+  "pos": "noun",
+  "example": "A clear school readiness assessment helps learners make steady progress."
+ },
+ {
+  "name": "parent involvement training",
+  "trans": [
+   "n. अभिभावक भागीदारी प्रशिक्षण; abhibhaavak bhaageedaari prashikshan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "teaching skills relating to parent involvement",
+  "hindi": {
+   "devanagari": "अभिभावक भागीदारी प्रशिक्षण",
+   "hinglish": "abhibhaavak bhaageedaari prashikshan"
+  },
+  "pos": "noun",
+  "example": "The university reviewed its parent involvement training for the next academic year."
+ },
+ {
+  "name": "student counselling support",
+  "trans": [
+   "n. छात्र परामर्श सहायता; chhaatra paraamarsh sahaayta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help given in relation to student counselling",
+  "hindi": {
+   "devanagari": "छात्र परामर्श सहायता",
+   "hinglish": "chhaatra paraamarsh sahaayta"
+  },
+  "pos": "noun",
+  "example": "Teachers discussed the student counselling support during the staff meeting."
+ },
+ {
+  "name": "university admission development",
+  "trans": [
+   "n. विश्वविद्यालय प्रवेश विकास; vishvavidyaalay pravesh vikaas"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "improvement or growth relating to university admission",
+  "hindi": {
+   "devanagari": "विश्वविद्यालय प्रवेश विकास",
+   "hinglish": "vishvavidyaalay pravesh vikaas"
+  },
+  "pos": "noun",
+  "example": "Students benefit from a well-planned university admission development."
+ },
+ {
+  "name": "scholarship application programme",
+  "trans": [
+   "n. छात्रवृत्ति आवेदन कार्यक्रम; chhaatravritti aavedan kaaryakram"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "an organised plan of activities dealing with scholarship application",
+  "hindi": {
+   "devanagari": "छात्रवृत्ति आवेदन कार्यक्रम",
+   "hinglish": "chhaatravritti aavedan kaaryakram"
+  },
+  "pos": "noun",
+  "example": "The school introduced a new scholarship application programme this term."
+ },
+ {
+  "name": "student loan policy",
+  "trans": [
+   "n. छात्र ऋण नीति; chhaatra rin neeti"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a set of rules or plans dealing with student loan",
+  "hindi": {
+   "devanagari": "छात्र ऋण नीति",
+   "hinglish": "chhaatra rin neeti"
+  },
+  "pos": "noun",
+  "example": "Parents asked questions about the student loan policy."
+ },
+ {
+  "name": "campus placement framework",
+  "trans": [
+   "n. परिसर नियुक्ति ढांचा; parisar niyukti dhaancha"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a basic structure or system for dealing with campus placement",
+  "hindi": {
+   "devanagari": "परिसर नियुक्ति ढांचा",
+   "hinglish": "parisar niyukti dhaancha"
+  },
+  "pos": "noun",
+  "example": "A clear campus placement framework helps learners make steady progress."
+ },
+ {
+  "name": "internship placement reform",
+  "trans": [
+   "n. इंटर्नशिप नियुक्ति सुधार; internship niyukti sudhaar"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "changes made to improve internship placement",
+  "hindi": {
+   "devanagari": "इंटर्नशिप नियुक्ति सुधार",
+   "hinglish": "internship niyukti sudhaar"
+  },
+  "pos": "noun",
+  "example": "The university reviewed its internship placement reform for the next academic year."
+ },
+ {
+  "name": "research skills initiative",
+  "trans": [
+   "n. अनुसंधान कौशल पहल; anusandhan kaushal pahal"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a new plan or action dealing with research skills",
+  "hindi": {
+   "devanagari": "अनुसंधान कौशल पहल",
+   "hinglish": "anusandhan kaushal pahal"
+  },
+  "pos": "noun",
+  "example": "Teachers discussed the research skills initiative during the staff meeting."
+ },
+ {
+  "name": "academic writing standards",
+  "trans": [
+   "n. शैक्षणिक लेखन मानक; shaikshanik lekhan maanak"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "accepted levels of quality relating to academic writing",
+  "hindi": {
+   "devanagari": "शैक्षणिक लेखन मानक",
+   "hinglish": "shaikshanik lekhan maanak"
+  },
+  "pos": "noun",
+  "example": "Students benefit from a well-planned academic writing standards."
+ },
+ {
+  "name": "academic integrity guidelines",
+  "trans": [
+   "n. शैक्षणिक ईमानदारी दिशानिर्देश; shaikshanik imaandaari disha-nirdesh"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "advice or rules explaining how to deal with academic integrity",
+  "hindi": {
+   "devanagari": "शैक्षणिक ईमानदारी दिशानिर्देश",
+   "hinglish": "shaikshanik imaandaari disha-nirdesh"
+  },
+  "pos": "noun",
+  "example": "The school introduced a new academic integrity guidelines this term."
+ },
+ {
+  "name": "plagiarism prevention assessment",
+  "trans": [
+   "n. साहित्यिक चोरी रोकथाम आकलन; saahityik chori rokthaam aakalan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a judgement or evaluation of plagiarism prevention",
+  "hindi": {
+   "devanagari": "साहित्यिक चोरी रोकथाम आकलन",
+   "hinglish": "saahityik chori rokthaam aakalan"
+  },
+  "pos": "noun",
+  "example": "Parents asked questions about the plagiarism prevention assessment."
+ },
+ {
+  "name": "library skills training",
+  "trans": [
+   "n. पुस्तकालय कौशल प्रशिक्षण; pustakaalay kaushal prashikshan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "teaching skills relating to library skills",
+  "hindi": {
+   "devanagari": "पुस्तकालय कौशल प्रशिक्षण",
+   "hinglish": "pustakaalay kaushal prashikshan"
+  },
+  "pos": "noun",
+  "example": "A clear library skills training helps learners make steady progress."
+ },
+ {
+  "name": "information literacy support",
+  "trans": [
+   "n. सूचना साक्षरता सहायता; soochna saaksharta sahaayta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help given in relation to information literacy",
+  "hindi": {
+   "devanagari": "सूचना साक्षरता सहायता",
+   "hinglish": "soochna saaksharta sahaayta"
+  },
+  "pos": "noun",
+  "example": "The university reviewed its information literacy support for the next academic year."
+ },
+ {
+  "name": "media literacy guidance",
+  "trans": [
+   "n. मीडिया साक्षरता मार्गदर्शन; media saaksharta maargdarshan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help and advice relating to media literacy",
+  "hindi": {
+   "devanagari": "मीडिया साक्षरता मार्गदर्शन",
+   "hinglish": "media saaksharta maargdarshan"
+  },
+  "pos": "noun",
+  "example": "Teachers discussed the media literacy guidance during the staff meeting."
+ },
+ {
+  "name": "computer literacy development",
+  "trans": [
+   "n. कंप्यूटर साक्षरता विकास; computer saaksharta vikaas"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "improvement or growth relating to computer literacy",
+  "hindi": {
+   "devanagari": "कंप्यूटर साक्षरता विकास",
+   "hinglish": "computer saaksharta vikaas"
+  },
+  "pos": "noun",
+  "example": "Students benefit from a well-planned computer literacy development."
+ },
+ {
+  "name": "coding education programme",
+  "trans": [
+   "n. कोडिंग शिक्षा कार्यक्रम; coding shiksha kaaryakram"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "an organised plan of activities dealing with coding education",
+  "hindi": {
+   "devanagari": "कोडिंग शिक्षा कार्यक्रम",
+   "hinglish": "coding shiksha kaaryakram"
+  },
+  "pos": "noun",
+  "example": "The school introduced a new coding education programme this term."
+ },
+ {
+  "name": "arts education policy",
+  "trans": [
+   "n. कला शिक्षा नीति; kala shiksha neeti"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a set of rules or plans dealing with arts education",
+  "hindi": {
+   "devanagari": "कला शिक्षा नीति",
+   "hinglish": "kala shiksha neeti"
+  },
+  "pos": "noun",
+  "example": "Parents asked questions about the arts education policy."
+ },
+ {
+  "name": "music education framework",
+  "trans": [
+   "n. संगीत शिक्षा ढांचा; sangeet shiksha dhaancha"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a basic structure or system for dealing with music education",
+  "hindi": {
+   "devanagari": "संगीत शिक्षा ढांचा",
+   "hinglish": "sangeet shiksha dhaancha"
+  },
+  "pos": "noun",
+  "example": "A clear music education framework helps learners make steady progress."
+ },
+ {
+  "name": "physical education reform",
+  "trans": [
+   "n. शारीरिक शिक्षा सुधार; shaareerik shiksha sudhaar"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "changes made to improve physical education",
+  "hindi": {
+   "devanagari": "शारीरिक शिक्षा सुधार",
+   "hinglish": "shaareerik shiksha sudhaar"
+  },
+  "pos": "noun",
+  "example": "The university reviewed its physical education reform for the next academic year."
+ },
+ {
+  "name": "health education initiative",
+  "trans": [
+   "n. स्वास्थ्य शिक्षा पहल; svaasthya shiksha pahal"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a new plan or action dealing with health education",
+  "hindi": {
+   "devanagari": "स्वास्थ्य शिक्षा पहल",
+   "hinglish": "svaasthya shiksha pahal"
+  },
+  "pos": "noun",
+  "example": "Teachers discussed the health education initiative during the staff meeting."
+ },
+ {
+  "name": "environmental education standards",
+  "trans": [
+   "n. पर्यावरण शिक्षा मानक; paryaavaran shiksha maanak"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "accepted levels of quality relating to environmental education",
+  "hindi": {
+   "devanagari": "पर्यावरण शिक्षा मानक",
+   "hinglish": "paryaavaran shiksha maanak"
+  },
+  "pos": "noun",
+  "example": "Students benefit from a well-planned environmental education standards."
+ },
+ {
+  "name": "values education guidelines",
+  "trans": [
+   "n. मूल्य शिक्षा दिशानिर्देश; moolya shiksha disha-nirdesh"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "advice or rules explaining how to deal with values education",
+  "hindi": {
+   "devanagari": "मूल्य शिक्षा दिशानिर्देश",
+   "hinglish": "moolya shiksha disha-nirdesh"
+  },
+  "pos": "noun",
+  "example": "The school introduced a new values education guidelines this term."
+ },
+ {
+  "name": "primary education framework",
+  "trans": [
+   "n. प्राथमिक शिक्षा ढांचा; praathamik shiksha dhaancha"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a basic structure or system for dealing with primary education",
+  "hindi": {
+   "devanagari": "प्राथमिक शिक्षा ढांचा",
+   "hinglish": "praathamik shiksha dhaancha"
+  },
+  "pos": "noun",
+  "example": "Parents asked questions about the primary education framework."
+ },
+ {
+  "name": "secondary education reform",
+  "trans": [
+   "n. माध्यमिक शिक्षा सुधार; maadhyamik shiksha sudhaar"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "changes made to improve secondary education",
+  "hindi": {
+   "devanagari": "माध्यमिक शिक्षा सुधार",
+   "hinglish": "maadhyamik shiksha sudhaar"
+  },
+  "pos": "noun",
+  "example": "A clear secondary education reform helps learners make steady progress."
+ },
+ {
+  "name": "higher education initiative",
+  "trans": [
+   "n. उच्च शिक्षा पहल; uchch shiksha pahal"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a new plan or action dealing with higher education",
+  "hindi": {
+   "devanagari": "उच्च शिक्षा पहल",
+   "hinglish": "uchch shiksha pahal"
+  },
+  "pos": "noun",
+  "example": "The university reviewed its higher education initiative for the next academic year."
+ },
+ {
+  "name": "vocational training standards",
+  "trans": [
+   "n. व्यावसायिक प्रशिक्षण मानक; vyaavasaayik prashikshan maanak"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "accepted levels of quality relating to vocational training",
+  "hindi": {
+   "devanagari": "व्यावसायिक प्रशिक्षण मानक",
+   "hinglish": "vyaavasaayik prashikshan maanak"
+  },
+  "pos": "noun",
+  "example": "Teachers discussed the vocational training standards during the staff meeting."
+ },
+ {
+  "name": "technical education guidelines",
+  "trans": [
+   "n. तकनीकी शिक्षा दिशानिर्देश; takneeki shiksha disha-nirdesh"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "advice or rules explaining how to deal with technical education",
+  "hindi": {
+   "devanagari": "तकनीकी शिक्षा दिशानिर्देश",
+   "hinglish": "takneeki shiksha disha-nirdesh"
+  },
+  "pos": "noun",
+  "example": "Students benefit from a well-planned technical education guidelines."
+ },
+ {
+  "name": "adult literacy assessment",
+  "trans": [
+   "n. वयस्क साक्षरता आकलन; vayask saaksharta aakalan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a judgement or evaluation of adult literacy",
+  "hindi": {
+   "devanagari": "वयस्क साक्षरता आकलन",
+   "hinglish": "vayask saaksharta aakalan"
+  },
+  "pos": "noun",
+  "example": "The school introduced a new adult literacy assessment this term."
+ },
+ {
+  "name": "digital literacy training",
+  "trans": [
+   "n. डिजिटल साक्षरता प्रशिक्षण; digital saaksharta prashikshan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "teaching skills relating to digital literacy",
+  "hindi": {
+   "devanagari": "डिजिटल साक्षरता प्रशिक्षण",
+   "hinglish": "digital saaksharta prashikshan"
+  },
+  "pos": "noun",
+  "example": "Parents asked questions about the digital literacy training."
+ },
+ {
+  "name": "science education support",
+  "trans": [
+   "n. विज्ञान शिक्षा सहायता; vigyaan shiksha sahaayta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help given in relation to science education",
+  "hindi": {
+   "devanagari": "विज्ञान शिक्षा सहायता",
+   "hinglish": "vigyaan shiksha sahaayta"
+  },
+  "pos": "noun",
+  "example": "A clear science education support helps learners make steady progress."
+ },
+ {
+  "name": "maths education guidance",
+  "trans": [
+   "n. गणित शिक्षा मार्गदर्शन; ganit shiksha maargdarshan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help and advice relating to maths education",
+  "hindi": {
+   "devanagari": "गणित शिक्षा मार्गदर्शन",
+   "hinglish": "ganit shiksha maargdarshan"
+  },
+  "pos": "noun",
+  "example": "The university reviewed its maths education guidance for the next academic year."
+ },
+ {
+  "name": "language learning development",
+  "trans": [
+   "n. भाषा सीखना विकास; bhaasha seekhna vikaas"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "improvement or growth relating to language learning",
+  "hindi": {
+   "devanagari": "भाषा सीखना विकास",
+   "hinglish": "bhaasha seekhna vikaas"
+  },
+  "pos": "noun",
+  "example": "Teachers discussed the language learning development during the staff meeting."
+ },
+ {
+  "name": "english speaking programme",
+  "trans": [
+   "n. अंग्रेज़ी बोलना कार्यक्रम; angrezi bolna kaaryakram"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "an organised plan of activities dealing with english speaking",
+  "hindi": {
+   "devanagari": "अंग्रेज़ी बोलना कार्यक्रम",
+   "hinglish": "angrezi bolna kaaryakram"
+  },
+  "pos": "noun",
+  "example": "Students benefit from a well-planned english speaking programme."
+ },
+ {
+  "name": "reading comprehension policy",
+  "trans": [
+   "n. पठन समझ नीति; pathan samajh neeti"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a set of rules or plans dealing with reading comprehension",
+  "hindi": {
+   "devanagari": "पठन समझ नीति",
+   "hinglish": "pathan samajh neeti"
+  },
+  "pos": "noun",
+  "example": "The school introduced a new reading comprehension policy this term."
+ },
+ {
+  "name": "writing skills framework",
+  "trans": [
+   "n. लेखन कौशल ढांचा; lekhan kaushal dhaancha"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a basic structure or system for dealing with writing skills",
+  "hindi": {
+   "devanagari": "लेखन कौशल ढांचा",
+   "hinglish": "lekhan kaushal dhaancha"
+  },
+  "pos": "noun",
+  "example": "Parents asked questions about the writing skills framework."
+ },
+ {
+  "name": "listening skills reform",
+  "trans": [
+   "n. श्रवण कौशल सुधार; shravan kaushal sudhaar"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "changes made to improve listening skills",
+  "hindi": {
+   "devanagari": "श्रवण कौशल सुधार",
+   "hinglish": "shravan kaushal sudhaar"
+  },
+  "pos": "noun",
+  "example": "A clear listening skills reform helps learners make steady progress."
+ },
+ {
+  "name": "speaking skills initiative",
+  "trans": [
+   "n. वाचन कौशल पहल; vaachan kaushal pahal"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a new plan or action dealing with speaking skills",
+  "hindi": {
+   "devanagari": "वाचन कौशल पहल",
+   "hinglish": "vaachan kaushal pahal"
+  },
+  "pos": "noun",
+  "example": "The university reviewed its speaking skills initiative for the next academic year."
+ },
+ {
+  "name": "critical thinking standards",
+  "trans": [
+   "n. आलोचनात्मक सोच मानक; aalochanaatmak soch maanak"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "accepted levels of quality relating to critical thinking",
+  "hindi": {
+   "devanagari": "आलोचनात्मक सोच मानक",
+   "hinglish": "aalochanaatmak soch maanak"
+  },
+  "pos": "noun",
+  "example": "Teachers discussed the critical thinking standards during the staff meeting."
+ },
+ {
+  "name": "problem solving guidelines",
+  "trans": [
+   "n. समस्या समाधान दिशानिर्देश; samasya samaadhaan disha-nirdesh"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "advice or rules explaining how to deal with problem solving",
+  "hindi": {
+   "devanagari": "समस्या समाधान दिशानिर्देश",
+   "hinglish": "samasya samaadhaan disha-nirdesh"
+  },
+  "pos": "noun",
+  "example": "Students benefit from a well-planned problem solving guidelines."
+ },
+ {
+  "name": "creative thinking assessment",
+  "trans": [
+   "n. रचनात्मक सोच आकलन; rachnaatmak soch aakalan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a judgement or evaluation of creative thinking",
+  "hindi": {
+   "devanagari": "रचनात्मक सोच आकलन",
+   "hinglish": "rachnaatmak soch aakalan"
+  },
+  "pos": "noun",
+  "example": "The school introduced a new creative thinking assessment this term."
+ },
+ {
+  "name": "exam preparation training",
+  "trans": [
+   "n. परीक्षा तैयारी प्रशिक्षण; pareeksha taiyaari prashikshan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "teaching skills relating to exam preparation",
+  "hindi": {
+   "devanagari": "परीक्षा तैयारी प्रशिक्षण",
+   "hinglish": "pareeksha taiyaari prashikshan"
+  },
+  "pos": "noun",
+  "example": "Parents asked questions about the exam preparation training."
+ },
+ {
+  "name": "test anxiety support",
+  "trans": [
+   "n. परीक्षा चिंता सहायता; pareeksha chinta sahaayta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help given in relation to test anxiety",
+  "hindi": {
+   "devanagari": "परीक्षा चिंता सहायता",
+   "hinglish": "pareeksha chinta sahaayta"
+  },
+  "pos": "noun",
+  "example": "A clear test anxiety support helps learners make steady progress."
+ },
+ {
+  "name": "study habits guidance",
+  "trans": [
+   "n. अध्ययन आदतें मार्गदर्शन; adhyayan aadatein maargdarshan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help and advice relating to study habits",
+  "hindi": {
+   "devanagari": "अध्ययन आदतें मार्गदर्शन",
+   "hinglish": "adhyayan aadatein maargdarshan"
+  },
+  "pos": "noun",
+  "example": "The university reviewed its study habits guidance for the next academic year."
+ },
+ {
+  "name": "classroom management development",
+  "trans": [
+   "n. कक्षा प्रबंधन विकास; kaksha prabandhan vikaas"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "improvement or growth relating to classroom management",
+  "hindi": {
+   "devanagari": "कक्षा प्रबंधन विकास",
+   "hinglish": "kaksha prabandhan vikaas"
+  },
+  "pos": "noun",
+  "example": "Teachers discussed the classroom management development during the staff meeting."
+ },
+ {
+  "name": "teacher training programme",
+  "trans": [
+   "n. शिक्षक प्रशिक्षण कार्यक्रम; shikshak prashikshan kaaryakram"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "an organised plan of activities dealing with teacher training",
+  "hindi": {
+   "devanagari": "शिक्षक प्रशिक्षण कार्यक्रम",
+   "hinglish": "shikshak prashikshan kaaryakram"
+  },
+  "pos": "noun",
+  "example": "Students benefit from a well-planned teacher training programme."
+ },
+ {
+  "name": "teacher appraisal policy",
+  "trans": [
+   "n. शिक्षक मूल्यांकन नीति; shikshak moolyaankan neeti"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a set of rules or plans dealing with teacher appraisal",
+  "hindi": {
+   "devanagari": "शिक्षक मूल्यांकन नीति",
+   "hinglish": "shikshak moolyaankan neeti"
+  },
+  "pos": "noun",
+  "example": "The school introduced a new teacher appraisal policy this term."
+ },
+ {
+  "name": "school leadership framework",
+  "trans": [
+   "n. विद्यालय नेतृत्व ढांचा; vidyaalay netritva dhaancha"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a basic structure or system for dealing with school leadership",
+  "hindi": {
+   "devanagari": "विद्यालय नेतृत्व ढांचा",
+   "hinglish": "vidyaalay netritva dhaancha"
+  },
+  "pos": "noun",
+  "example": "Parents asked questions about the school leadership framework."
+ },
+ {
+  "name": "school inspection reform",
+  "trans": [
+   "n. विद्यालय निरीक्षण सुधार; vidyaalay nireekshan sudhaar"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "changes made to improve school inspection",
+  "hindi": {
+   "devanagari": "विद्यालय निरीक्षण सुधार",
+   "hinglish": "vidyaalay nireekshan sudhaar"
+  },
+  "pos": "noun",
+  "example": "A clear school inspection reform helps learners make steady progress."
+ },
+ {
+  "name": "curriculum design initiative",
+  "trans": [
+   "n. पाठ्यक्रम निर्माण पहल; paathyakram nirmaan pahal"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a new plan or action dealing with curriculum design",
+  "hindi": {
+   "devanagari": "पाठ्यक्रम निर्माण पहल",
+   "hinglish": "paathyakram nirmaan pahal"
+  },
+  "pos": "noun",
+  "example": "The university reviewed its curriculum design initiative for the next academic year."
+ },
+ {
+  "name": "household budgeting routine",
+  "trans": [
+   "n. घरेलू बजट बनाना दिनचर्या; gharelu budget banaana dincharya"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a regular way of dealing with household budgeting",
+  "hindi": {
+   "devanagari": "घरेलू बजट बनाना दिनचर्या",
+   "hinglish": "gharelu budget banaana dincharya"
+  },
+  "pos": "noun",
+  "example": "A simple household budgeting routine can make everyday life easier."
+ },
+ {
+  "name": "grocery shopping planning",
+  "trans": [
+   "n. किराना खरीदारी योजना; kiraana khareedaari yojana"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "the process of making plans for grocery shopping",
+  "hindi": {
+   "devanagari": "किराना खरीदारी योजना",
+   "hinglish": "kiraana khareedaari yojana"
+  },
+  "pos": "noun",
+  "example": "She followed her grocery shopping planning every week."
+ },
+ {
+  "name": "meal planning management",
+  "trans": [
+   "n. भोजन योजना प्रबंधन; bhojan yojana prabandhan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "the organisation and control of meal planning",
+  "hindi": {
+   "devanagari": "भोजन योजना प्रबंधन",
+   "hinglish": "bhojan yojana prabandhan"
+  },
+  "pos": "noun",
+  "example": "Families often discuss their meal planning management at home."
+ },
+ {
+  "name": "healthy eating skills",
+  "trans": [
+   "n. स्वस्थ खान-पान कौशल; svasth khaan-paan kaushal"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "abilities needed for healthy eating",
+  "hindi": {
+   "devanagari": "स्वस्थ खान-पान कौशल",
+   "hinglish": "svasth khaan-paan kaushal"
+  },
+  "pos": "noun",
+  "example": "He learned about healthy eating skills from a helpful guide."
+ },
+ {
+  "name": "balanced diet awareness",
+  "trans": [
+   "n. संतुलित आहार जागरूकता; santulit aahaar jaagrookta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "knowledge and understanding of balanced diet",
+  "hindi": {
+   "devanagari": "संतुलित आहार जागरूकता",
+   "hinglish": "santulit aahaar jaagrookta"
+  },
+  "pos": "noun",
+  "example": "Attention to balanced diet awareness saves time and reduces stress."
+ },
+ {
+  "name": "food storage support",
+  "trans": [
+   "n. खाद्य भंडारण सहायता; khaadya bhandaaran sahaayta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help given in relation to food storage",
+  "hindi": {
+   "devanagari": "खाद्य भंडारण सहायता",
+   "hinglish": "khaadya bhandaaran sahaayta"
+  },
+  "pos": "noun",
+  "example": "The article gave practical advice on food storage support."
+ },
+ {
+  "name": "kitchen hygiene services",
+  "trans": [
+   "n. रसोई स्वच्छता सेवाएं; rasoi svachchhta sevaayein"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "organised help or work relating to kitchen hygiene",
+  "hindi": {
+   "devanagari": "रसोई स्वच्छता सेवाएं",
+   "hinglish": "rasoi svachchhta sevaayein"
+  },
+  "pos": "noun",
+  "example": "A simple kitchen hygiene services can make everyday life easier."
+ },
+ {
+  "name": "home cleaning programme",
+  "trans": [
+   "n. घर की सफाई कार्यक्रम; ghar ki safaai kaaryakram"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "an organised plan of activities dealing with home cleaning",
+  "hindi": {
+   "devanagari": "घर की सफाई कार्यक्रम",
+   "hinglish": "ghar ki safaai kaaryakram"
+  },
+  "pos": "noun",
+  "example": "She followed her home cleaning programme every week."
+ },
+ {
+  "name": "laundry routine checklist",
+  "trans": [
+   "n. कपड़े धोने की दिनचर्या जाँच-सूची; kapde dhone ki dincharya jaanch-soochi"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a list of things to check relating to laundry routine",
+  "hindi": {
+   "devanagari": "कपड़े धोने की दिनचर्या जाँच-सूची",
+   "hinglish": "kapde dhone ki dincharya jaanch-soochi"
+  },
+  "pos": "noun",
+  "example": "Families often discuss their laundry routine checklist at home."
+ },
+ {
+  "name": "wardrobe organisation safety",
+  "trans": [
+   "n. अलमारी व्यवस्था सुरक्षा; almaari vyavastha suraksha"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "being safe in relation to wardrobe organisation",
+  "hindi": {
+   "devanagari": "अलमारी व्यवस्था सुरक्षा",
+   "hinglish": "almaari vyavastha suraksha"
+  },
+  "pos": "noun",
+  "example": "He learned about wardrobe organisation safety from a helpful guide."
+ },
+ {
+  "name": "home maintenance habits",
+  "trans": [
+   "n. घर का रखरखाव आदतें; ghar ka rakh-rakhaav aadatein"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "regular practices relating to home maintenance",
+  "hindi": {
+   "devanagari": "घर का रखरखाव आदतें",
+   "hinglish": "ghar ka rakh-rakhaav aadatein"
+  },
+  "pos": "noun",
+  "example": "Attention to home maintenance habits saves time and reduces stress."
+ },
+ {
+  "name": "plumbing repair budget",
+  "trans": [
+   "n. नल मरम्मत बजट; nal marammat budget"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a plan for spending money on plumbing repair",
+  "hindi": {
+   "devanagari": "नल मरम्मत बजट",
+   "hinglish": "nal marammat budget"
+  },
+  "pos": "noun",
+  "example": "The article gave practical advice on plumbing repair budget."
+ },
+ {
+  "name": "electrical safety routine",
+  "trans": [
+   "n. बिजली सुरक्षा दिनचर्या; bijli suraksha dincharya"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a regular way of dealing with electrical safety",
+  "hindi": {
+   "devanagari": "बिजली सुरक्षा दिनचर्या",
+   "hinglish": "bijli suraksha dincharya"
+  },
+  "pos": "noun",
+  "example": "A simple electrical safety routine can make everyday life easier."
+ },
+ {
+  "name": "child safety at home planning",
+  "trans": [
+   "n. घर में बाल सुरक्षा योजना; ghar mein baal suraksha yojana"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "the process of making plans for child safety at home",
+  "hindi": {
+   "devanagari": "घर में बाल सुरक्षा योजना",
+   "hinglish": "ghar mein baal suraksha yojana"
+  },
+  "pos": "noun",
+  "example": "She followed her child safety at home planning every week."
+ },
+ {
+  "name": "personal hygiene management",
+  "trans": [
+   "n. व्यक्तिगत स्वच्छता प्रबंधन; vyaktigat svachchhta prabandhan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "the organisation and control of personal hygiene",
+  "hindi": {
+   "devanagari": "व्यक्तिगत स्वच्छता प्रबंधन",
+   "hinglish": "vyaktigat svachchhta prabandhan"
+  },
+  "pos": "noun",
+  "example": "Families often discuss their personal hygiene management at home."
+ },
+ {
+  "name": "dental hygiene skills",
+  "trans": [
+   "n. दंत स्वच्छता कौशल; dant svachchhta kaushal"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "abilities needed for dental hygiene",
+  "hindi": {
+   "devanagari": "दंत स्वच्छता कौशल",
+   "hinglish": "dant svachchhta kaushal"
+  },
+  "pos": "noun",
+  "example": "He learned about dental hygiene skills from a helpful guide."
+ },
+ {
+  "name": "skin care awareness",
+  "trans": [
+   "n. त्वचा देखभाल जागरूकता; tvacha dekhbhaal jaagrookta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "knowledge and understanding of skin care",
+  "hindi": {
+   "devanagari": "त्वचा देखभाल जागरूकता",
+   "hinglish": "tvacha dekhbhaal jaagrookta"
+  },
+  "pos": "noun",
+  "example": "Attention to skin care awareness saves time and reduces stress."
+ },
+ {
+  "name": "hair care support",
+  "trans": [
+   "n. बाल देखभाल सहायता; baal dekhbhaal sahaayta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help given in relation to hair care",
+  "hindi": {
+   "devanagari": "बाल देखभाल सहायता",
+   "hinglish": "baal dekhbhaal sahaayta"
+  },
+  "pos": "noun",
+  "example": "The article gave practical advice on hair care support."
+ },
+ {
+  "name": "sleep hygiene services",
+  "trans": [
+   "n. नींद स्वच्छता सेवाएं; neend svachchhta sevaayein"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "organised help or work relating to sleep hygiene",
+  "hindi": {
+   "devanagari": "नींद स्वच्छता सेवाएं",
+   "hinglish": "neend svachchhta sevaayein"
+  },
+  "pos": "noun",
+  "example": "A simple sleep hygiene services can make everyday life easier."
+ },
+ {
+  "name": "morning routine programme",
+  "trans": [
+   "n. सुबह की दिनचर्या कार्यक्रम; subah ki dincharya kaaryakram"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "an organised plan of activities dealing with morning routine",
+  "hindi": {
+   "devanagari": "सुबह की दिनचर्या कार्यक्रम",
+   "hinglish": "subah ki dincharya kaaryakram"
+  },
+  "pos": "noun",
+  "example": "She followed her morning routine programme every week."
+ },
+ {
+  "name": "evening routine checklist",
+  "trans": [
+   "n. शाम की दिनचर्या जाँच-सूची; shaam ki dincharya jaanch-soochi"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a list of things to check relating to evening routine",
+  "hindi": {
+   "devanagari": "शाम की दिनचर्या जाँच-सूची",
+   "hinglish": "shaam ki dincharya jaanch-soochi"
+  },
+  "pos": "noun",
+  "example": "Families often discuss their evening routine checklist at home."
+ },
+ {
+  "name": "exercise routine safety",
+  "trans": [
+   "n. व्यायाम दिनचर्या सुरक्षा; vyaayaam dincharya suraksha"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "being safe in relation to exercise routine",
+  "hindi": {
+   "devanagari": "व्यायाम दिनचर्या सुरक्षा",
+   "hinglish": "vyaayaam dincharya suraksha"
+  },
+  "pos": "noun",
+  "example": "He learned about exercise routine safety from a helpful guide."
+ },
+ {
+  "name": "walking routine habits",
+  "trans": [
+   "n. टहलने की दिनचर्या आदतें; tahalne ki dincharya aadatein"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "regular practices relating to walking routine",
+  "hindi": {
+   "devanagari": "टहलने की दिनचर्या आदतें",
+   "hinglish": "tahalne ki dincharya aadatein"
+  },
+  "pos": "noun",
+  "example": "Attention to walking routine habits saves time and reduces stress."
+ },
+ {
+  "name": "yoga practice budget",
+  "trans": [
+   "n. योग अभ्यास बजट; yog abhyaas budget"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a plan for spending money on yoga practice",
+  "hindi": {
+   "devanagari": "योग अभ्यास बजट",
+   "hinglish": "yog abhyaas budget"
+  },
+  "pos": "noun",
+  "example": "The article gave practical advice on yoga practice budget."
+ },
+ {
+  "name": "meditation practice routine",
+  "trans": [
+   "n. ध्यान अभ्यास दिनचर्या; dhyaan abhyaas dincharya"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a regular way of dealing with meditation practice",
+  "hindi": {
+   "devanagari": "ध्यान अभ्यास दिनचर्या",
+   "hinglish": "dhyaan abhyaas dincharya"
+  },
+  "pos": "noun",
+  "example": "A simple meditation practice routine can make everyday life easier."
+ },
+ {
+  "name": "stress management planning",
+  "trans": [
+   "n. तनाव प्रबंधन योजना; tanaav prabandhan yojana"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "the process of making plans for stress management",
+  "hindi": {
+   "devanagari": "तनाव प्रबंधन योजना",
+   "hinglish": "tanaav prabandhan yojana"
+  },
+  "pos": "noun",
+  "example": "She followed her stress management planning every week."
+ },
+ {
+  "name": "money management awareness",
+  "trans": [
+   "n. धन प्रबंधन जागरूकता; dhan prabandhan jaagrookta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "knowledge and understanding of money management",
+  "hindi": {
+   "devanagari": "धन प्रबंधन जागरूकता",
+   "hinglish": "dhan prabandhan jaagrookta"
+  },
+  "pos": "noun",
+  "example": "Families often discuss their money management awareness at home."
+ },
+ {
+  "name": "saving habits support",
+  "trans": [
+   "n. बचत आदतें सहायता; bachat aadatein sahaayta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help given in relation to saving habits",
+  "hindi": {
+   "devanagari": "बचत आदतें सहायता",
+   "hinglish": "bachat aadatein sahaayta"
+  },
+  "pos": "noun",
+  "example": "He learned about saving habits support from a helpful guide."
+ },
+ {
+  "name": "spending habits services",
+  "trans": [
+   "n. खर्च आदतें सेवाएं; kharch aadatein sevaayein"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "organised help or work relating to spending habits",
+  "hindi": {
+   "devanagari": "खर्च आदतें सेवाएं",
+   "hinglish": "kharch aadatein sevaayein"
+  },
+  "pos": "noun",
+  "example": "Attention to spending habits services saves time and reduces stress."
+ },
+ {
+  "name": "debt management programme",
+  "trans": [
+   "n. ऋण प्रबंधन कार्यक्रम; rin prabandhan kaaryakram"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "an organised plan of activities dealing with debt management",
+  "hindi": {
+   "devanagari": "ऋण प्रबंधन कार्यक्रम",
+   "hinglish": "rin prabandhan kaaryakram"
+  },
+  "pos": "noun",
+  "example": "The article gave practical advice on debt management programme."
+ },
+ {
+  "name": "bill payment checklist",
+  "trans": [
+   "n. बिल भुगतान जाँच-सूची; bill bhugtaan jaanch-soochi"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a list of things to check relating to bill payment",
+  "hindi": {
+   "devanagari": "बिल भुगतान जाँच-सूची",
+   "hinglish": "bill bhugtaan jaanch-soochi"
+  },
+  "pos": "noun",
+  "example": "A simple bill payment checklist can make everyday life easier."
+ },
+ {
+  "name": "online banking safety",
+  "trans": [
+   "n. ऑनलाइन बैंकिंग सुरक्षा; online banking suraksha"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "being safe in relation to online banking",
+  "hindi": {
+   "devanagari": "ऑनलाइन बैंकिंग सुरक्षा",
+   "hinglish": "online banking suraksha"
+  },
+  "pos": "noun",
+  "example": "She followed her online banking safety every week."
+ },
+ {
+  "name": "mobile banking habits",
+  "trans": [
+   "n. मोबाइल बैंकिंग आदतें; mobile banking aadatein"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "regular practices relating to mobile banking",
+  "hindi": {
+   "devanagari": "मोबाइल बैंकिंग आदतें",
+   "hinglish": "mobile banking aadatein"
+  },
+  "pos": "noun",
+  "example": "Families often discuss their mobile banking habits at home."
+ },
+ {
+  "name": "digital payment budget",
+  "trans": [
+   "n. डिजिटल भुगतान बजट; digital bhugtaan budget"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a plan for spending money on digital payment",
+  "hindi": {
+   "devanagari": "डिजिटल भुगतान बजट",
+   "hinglish": "digital bhugtaan budget"
+  },
+  "pos": "noun",
+  "example": "He learned about digital payment budget from a helpful guide."
+ },
+ {
+  "name": "password safety routine",
+  "trans": [
+   "n. पासवर्ड सुरक्षा दिनचर्या; password suraksha dincharya"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a regular way of dealing with password safety",
+  "hindi": {
+   "devanagari": "पासवर्ड सुरक्षा दिनचर्या",
+   "hinglish": "password suraksha dincharya"
+  },
+  "pos": "noun",
+  "example": "Attention to password safety routine saves time and reduces stress."
+ },
+ {
+  "name": "online shopping planning",
+  "trans": [
+   "n. ऑनलाइन खरीदारी योजना; online khareedaari yojana"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "the process of making plans for online shopping",
+  "hindi": {
+   "devanagari": "ऑनलाइन खरीदारी योजना",
+   "hinglish": "online khareedaari yojana"
+  },
+  "pos": "noun",
+  "example": "The article gave practical advice on online shopping planning."
+ },
+ {
+  "name": "travel planning management",
+  "trans": [
+   "n. यात्रा योजना प्रबंधन; yaatra yojana prabandhan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "the organisation and control of travel planning",
+  "hindi": {
+   "devanagari": "यात्रा योजना प्रबंधन",
+   "hinglish": "yaatra yojana prabandhan"
+  },
+  "pos": "noun",
+  "example": "A simple travel planning management can make everyday life easier."
+ },
+ {
+  "name": "holiday planning skills",
+  "trans": [
+   "n. छुट्टी योजना कौशल; chhutti yojana kaushal"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "abilities needed for holiday planning",
+  "hindi": {
+   "devanagari": "छुट्टी योजना कौशल",
+   "hinglish": "chhutti yojana kaushal"
+  },
+  "pos": "noun",
+  "example": "She followed her holiday planning skills every week."
+ },
+ {
+  "name": "packing checklist awareness",
+  "trans": [
+   "n. सामान बाँधने की सूची जागरूकता; saamaan baandhne ki soochi jaagrookta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "knowledge and understanding of packing checklist",
+  "hindi": {
+   "devanagari": "सामान बाँधने की सूची जागरूकता",
+   "hinglish": "saamaan baandhne ki soochi jaagrookta"
+  },
+  "pos": "noun",
+  "example": "Families often discuss their packing checklist awareness at home."
+ },
+ {
+  "name": "commuting routine support",
+  "trans": [
+   "n. आने-जाने की दिनचर्या सहायता; aane-jaane ki dincharya sahaayta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help given in relation to commuting routine",
+  "hindi": {
+   "devanagari": "आने-जाने की दिनचर्या सहायता",
+   "hinglish": "aane-jaane ki dincharya sahaayta"
+  },
+  "pos": "noun",
+  "example": "He learned about commuting routine support from a helpful guide."
+ },
+ {
+  "name": "driving safety services",
+  "trans": [
+   "n. वाहन चलाने की सुरक्षा सेवाएं; vaahan chalaane ki suraksha sevaayein"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "organised help or work relating to driving safety",
+  "hindi": {
+   "devanagari": "वाहन चलाने की सुरक्षा सेवाएं",
+   "hinglish": "vaahan chalaane ki suraksha sevaayein"
+  },
+  "pos": "noun",
+  "example": "Attention to driving safety services saves time and reduces stress."
+ },
+ {
+  "name": "cycling safety programme",
+  "trans": [
+   "n. साइकिल सुरक्षा कार्यक्रम; cycle suraksha kaaryakram"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "an organised plan of activities dealing with cycling safety",
+  "hindi": {
+   "devanagari": "साइकिल सुरक्षा कार्यक्रम",
+   "hinglish": "cycle suraksha kaaryakram"
+  },
+  "pos": "noun",
+  "example": "The article gave practical advice on cycling safety programme."
+ },
+ {
+  "name": "pedestrian safety checklist",
+  "trans": [
+   "n. पैदल यात्री सुरक्षा जाँच-सूची; paidal yaatri suraksha jaanch-soochi"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a list of things to check relating to pedestrian safety",
+  "hindi": {
+   "devanagari": "पैदल यात्री सुरक्षा जाँच-सूची",
+   "hinglish": "paidal yaatri suraksha jaanch-soochi"
+  },
+  "pos": "noun",
+  "example": "A simple pedestrian safety checklist can make everyday life easier."
+ },
+ {
+  "name": "public transport etiquette safety",
+  "trans": [
+   "n. सार्वजनिक परिवहन शिष्टाचार सुरक्षा; saarvajanik parivahan shishtaachaar suraksha"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "being safe in relation to public transport etiquette",
+  "hindi": {
+   "devanagari": "सार्वजनिक परिवहन शिष्टाचार सुरक्षा",
+   "hinglish": "saarvajanik parivahan shishtaachaar suraksha"
+  },
+  "pos": "noun",
+  "example": "She followed her public transport etiquette safety every week."
+ },
+ {
+  "name": "workplace etiquette habits",
+  "trans": [
+   "n. कार्यस्थल शिष्टाचार आदतें; kaaryasthal shishtaachaar aadatein"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "regular practices relating to workplace etiquette",
+  "hindi": {
+   "devanagari": "कार्यस्थल शिष्टाचार आदतें",
+   "hinglish": "kaaryasthal shishtaachaar aadatein"
+  },
+  "pos": "noun",
+  "example": "Families often discuss their workplace etiquette habits at home."
+ },
+ {
+  "name": "dining etiquette budget",
+  "trans": [
+   "n. भोजन शिष्टाचार बजट; bhojan shishtaachaar budget"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a plan for spending money on dining etiquette",
+  "hindi": {
+   "devanagari": "भोजन शिष्टाचार बजट",
+   "hinglish": "bhojan shishtaachaar budget"
+  },
+  "pos": "noun",
+  "example": "He learned about dining etiquette budget from a helpful guide."
+ },
+ {
+  "name": "phone etiquette routine",
+  "trans": [
+   "n. फोन शिष्टाचार दिनचर्या; phone shishtaachaar dincharya"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a regular way of dealing with phone etiquette",
+  "hindi": {
+   "devanagari": "फोन शिष्टाचार दिनचर्या",
+   "hinglish": "phone shishtaachaar dincharya"
+  },
+  "pos": "noun",
+  "example": "Attention to phone etiquette routine saves time and reduces stress."
+ },
+ {
+  "name": "email etiquette planning",
+  "trans": [
+   "n. ईमेल शिष्टाचार योजना; email shishtaachaar yojana"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "the process of making plans for email etiquette",
+  "hindi": {
+   "devanagari": "ईमेल शिष्टाचार योजना",
+   "hinglish": "email shishtaachaar yojana"
+  },
+  "pos": "noun",
+  "example": "The article gave practical advice on email etiquette planning."
+ },
+ {
+  "name": "social etiquette management",
+  "trans": [
+   "n. सामाजिक शिष्टाचार प्रबंधन; saamaajik shishtaachaar prabandhan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "the organisation and control of social etiquette",
+  "hindi": {
+   "devanagari": "सामाजिक शिष्टाचार प्रबंधन",
+   "hinglish": "saamaajik shishtaachaar prabandhan"
+  },
+  "pos": "noun",
+  "example": "A simple social etiquette management can make everyday life easier."
+ },
+ {
+  "name": "neighbour relations skills",
+  "trans": [
+   "n. पड़ोसी संबंध कौशल; padosi sambandh kaushal"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "abilities needed for neighbour relations",
+  "hindi": {
+   "devanagari": "पड़ोसी संबंध कौशल",
+   "hinglish": "padosi sambandh kaushal"
+  },
+  "pos": "noun",
+  "example": "She followed her neighbour relations skills every week."
+ },
+ {
+  "name": "family communication awareness",
+  "trans": [
+   "n. पारिवारिक संवाद जागरूकता; paarivaarik samvaad jaagrookta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "knowledge and understanding of family communication",
+  "hindi": {
+   "devanagari": "पारिवारिक संवाद जागरूकता",
+   "hinglish": "paarivaarik samvaad jaagrookta"
+  },
+  "pos": "noun",
+  "example": "Families often discuss their family communication awareness at home."
+ },
+ {
+  "name": "parenting skills support",
+  "trans": [
+   "n. पालन-पोषण कौशल सहायता; paalan-poshan kaushal sahaayta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help given in relation to parenting skills",
+  "hindi": {
+   "devanagari": "पालन-पोषण कौशल सहायता",
+   "hinglish": "paalan-poshan kaushal sahaayta"
+  },
+  "pos": "noun",
+  "example": "He learned about parenting skills support from a helpful guide."
+ },
+ {
+  "name": "child discipline services",
+  "trans": [
+   "n. बाल अनुशासन सेवाएं; baal anushaasan sevaayein"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "organised help or work relating to child discipline",
+  "hindi": {
+   "devanagari": "बाल अनुशासन सेवाएं",
+   "hinglish": "baal anushaasan sevaayein"
+  },
+  "pos": "noun",
+  "example": "Attention to child discipline services saves time and reduces stress."
+ },
+ {
+  "name": "homework routine programme",
+  "trans": [
+   "n. गृहकार्य दिनचर्या कार्यक्रम; grihkaarya dincharya kaaryakram"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "an organised plan of activities dealing with homework routine",
+  "hindi": {
+   "devanagari": "गृहकार्य दिनचर्या कार्यक्रम",
+   "hinglish": "grihkaarya dincharya kaaryakram"
+  },
+  "pos": "noun",
+  "example": "The article gave practical advice on homework routine programme."
+ },
+ {
+  "name": "screen time checklist",
+  "trans": [
+   "n. स्क्रीन समय जाँच-सूची; screen samay jaanch-soochi"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a list of things to check relating to screen time",
+  "hindi": {
+   "devanagari": "स्क्रीन समय जाँच-सूची",
+   "hinglish": "screen samay jaanch-soochi"
+  },
+  "pos": "noun",
+  "example": "A simple screen time checklist can make everyday life easier."
+ },
+ {
+  "name": "social media use safety",
+  "trans": [
+   "n. सोशल मीडिया उपयोग सुरक्षा; social media upayog suraksha"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "being safe in relation to social media use",
+  "hindi": {
+   "devanagari": "सोशल मीडिया उपयोग सुरक्षा",
+   "hinglish": "social media upayog suraksha"
+  },
+  "pos": "noun",
+  "example": "She followed her social media use safety every week."
+ },
+ {
+  "name": "internet safety habits",
+  "trans": [
+   "n. इंटरनेट सुरक्षा आदतें; internet suraksha aadatein"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "regular practices relating to internet safety",
+  "hindi": {
+   "devanagari": "इंटरनेट सुरक्षा आदतें",
+   "hinglish": "internet suraksha aadatein"
+  },
+  "pos": "noun",
+  "example": "Families often discuss their internet safety habits at home."
+ },
+ {
+  "name": "smartphone use budget",
+  "trans": [
+   "n. स्मार्टफोन उपयोग बजट; smartphone upayog budget"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a plan for spending money on smartphone use",
+  "hindi": {
+   "devanagari": "स्मार्टफोन उपयोग बजट",
+   "hinglish": "smartphone upayog budget"
+  },
+  "pos": "noun",
+  "example": "He learned about smartphone use budget from a helpful guide."
+ },
+ {
+  "name": "television viewing routine",
+  "trans": [
+   "n. टेलीविजन देखना दिनचर्या; television dekhna dincharya"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a regular way of dealing with television viewing",
+  "hindi": {
+   "devanagari": "टेलीविजन देखना दिनचर्या",
+   "hinglish": "television dekhna dincharya"
+  },
+  "pos": "noun",
+  "example": "Attention to television viewing routine saves time and reduces stress."
+ },
+ {
+  "name": "reading habit planning",
+  "trans": [
+   "n. पढ़ने की आदत योजना; padhne ki aadat yojana"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "the process of making plans for reading habit",
+  "hindi": {
+   "devanagari": "पढ़ने की आदत योजना",
+   "hinglish": "padhne ki aadat yojana"
+  },
+  "pos": "noun",
+  "example": "The article gave practical advice on reading habit planning."
+ },
+ {
+  "name": "journal writing management",
+  "trans": [
+   "n. दैनिकी लेखन प्रबंधन; dainiki lekhan prabandhan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "the organisation and control of journal writing",
+  "hindi": {
+   "devanagari": "दैनिकी लेखन प्रबंधन",
+   "hinglish": "dainiki lekhan prabandhan"
+  },
+  "pos": "noun",
+  "example": "A simple journal writing management can make everyday life easier."
+ },
+ {
+  "name": "goal setting skills",
+  "trans": [
+   "n. लक्ष्य निर्धारण कौशल; lakshya nirdhaaran kaushal"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "abilities needed for goal setting",
+  "hindi": {
+   "devanagari": "लक्ष्य निर्धारण कौशल",
+   "hinglish": "lakshya nirdhaaran kaushal"
+  },
+  "pos": "noun",
+  "example": "She followed her goal setting skills every week."
+ },
+ {
+  "name": "decision making awareness",
+  "trans": [
+   "n. निर्णय लेना जागरूकता; nirnay lena jaagrookta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "knowledge and understanding of decision making",
+  "hindi": {
+   "devanagari": "निर्णय लेना जागरूकता",
+   "hinglish": "nirnay lena jaagrookta"
+  },
+  "pos": "noun",
+  "example": "Families often discuss their decision making awareness at home."
+ },
+ {
+  "name": "conflict resolution support",
+  "trans": [
+   "n. विवाद समाधान सहायता; vivaad samaadhaan sahaayta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help given in relation to conflict resolution",
+  "hindi": {
+   "devanagari": "विवाद समाधान सहायता",
+   "hinglish": "vivaad samaadhaan sahaayta"
+  },
+  "pos": "noun",
+  "example": "He learned about conflict resolution support from a helpful guide."
+ },
+ {
+  "name": "negotiation skills services",
+  "trans": [
+   "n. बातचीत कौशल सेवाएं; baatcheet kaushal sevaayein"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "organised help or work relating to negotiation skills",
+  "hindi": {
+   "devanagari": "बातचीत कौशल सेवाएं",
+   "hinglish": "baatcheet kaushal sevaayein"
+  },
+  "pos": "noun",
+  "example": "Attention to negotiation skills services saves time and reduces stress."
+ },
+ {
+  "name": "presentation skills programme",
+  "trans": [
+   "n. प्रस्तुति कौशल कार्यक्रम; prastuti kaushal kaaryakram"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "an organised plan of activities dealing with presentation skills",
+  "hindi": {
+   "devanagari": "प्रस्तुति कौशल कार्यक्रम",
+   "hinglish": "prastuti kaushal kaaryakram"
+  },
+  "pos": "noun",
+  "example": "The article gave practical advice on presentation skills programme."
+ },
+ {
+  "name": "interview preparation checklist",
+  "trans": [
+   "n. साक्षात्कार तैयारी जाँच-सूची; saakshaatkaar taiyaari jaanch-soochi"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a list of things to check relating to interview preparation",
+  "hindi": {
+   "devanagari": "साक्षात्कार तैयारी जाँच-सूची",
+   "hinglish": "saakshaatkaar taiyaari jaanch-soochi"
+  },
+  "pos": "noun",
+  "example": "A simple interview preparation checklist can make everyday life easier."
+ },
+ {
+  "name": "resume writing safety",
+  "trans": [
+   "n. रिज़्यूमे लेखन सुरक्षा; resume lekhan suraksha"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "being safe in relation to resume writing",
+  "hindi": {
+   "devanagari": "रिज़्यूमे लेखन सुरक्षा",
+   "hinglish": "resume lekhan suraksha"
+  },
+  "pos": "noun",
+  "example": "She followed her resume writing safety every week."
+ },
+ {
+  "name": "job searching habits",
+  "trans": [
+   "n. नौकरी खोज आदतें; naukri khoj aadatein"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "regular practices relating to job searching",
+  "hindi": {
+   "devanagari": "नौकरी खोज आदतें",
+   "hinglish": "naukri khoj aadatein"
+  },
+  "pos": "noun",
+  "example": "Families often discuss their job searching habits at home."
+ },
+ {
+  "name": "networking skills budget",
+  "trans": [
+   "n. संपर्क बनाने का कौशल बजट; sampark banaane ka kaushal budget"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a plan for spending money on networking skills",
+  "hindi": {
+   "devanagari": "संपर्क बनाने का कौशल बजट",
+   "hinglish": "sampark banaane ka kaushal budget"
+  },
+  "pos": "noun",
+  "example": "He learned about networking skills budget from a helpful guide."
+ },
+ {
+  "name": "public speaking routine",
+  "trans": [
+   "n. सार्वजनिक भाषण दिनचर्या; saarvajanik bhaashan dincharya"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a regular way of dealing with public speaking",
+  "hindi": {
+   "devanagari": "सार्वजनिक भाषण दिनचर्या",
+   "hinglish": "saarvajanik bhaashan dincharya"
+  },
+  "pos": "noun",
+  "example": "Attention to public speaking routine saves time and reduces stress."
+ },
+ {
+  "name": "household budgeting planning",
+  "trans": [
+   "n. घरेलू बजट बनाना योजना; gharelu budget banaana yojana"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "the process of making plans for household budgeting",
+  "hindi": {
+   "devanagari": "घरेलू बजट बनाना योजना",
+   "hinglish": "gharelu budget banaana yojana"
+  },
+  "pos": "noun",
+  "example": "The article gave practical advice on household budgeting planning."
+ },
+ {
+  "name": "grocery shopping management",
+  "trans": [
+   "n. किराना खरीदारी प्रबंधन; kiraana khareedaari prabandhan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "the organisation and control of grocery shopping",
+  "hindi": {
+   "devanagari": "किराना खरीदारी प्रबंधन",
+   "hinglish": "kiraana khareedaari prabandhan"
+  },
+  "pos": "noun",
+  "example": "A simple grocery shopping management can make everyday life easier."
+ },
+ {
+  "name": "meal planning skills",
+  "trans": [
+   "n. भोजन योजना कौशल; bhojan yojana kaushal"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "abilities needed for meal planning",
+  "hindi": {
+   "devanagari": "भोजन योजना कौशल",
+   "hinglish": "bhojan yojana kaushal"
+  },
+  "pos": "noun",
+  "example": "She followed her meal planning skills every week."
+ },
+ {
+  "name": "healthy eating awareness",
+  "trans": [
+   "n. स्वस्थ खान-पान जागरूकता; svasth khaan-paan jaagrookta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "knowledge and understanding of healthy eating",
+  "hindi": {
+   "devanagari": "स्वस्थ खान-पान जागरूकता",
+   "hinglish": "svasth khaan-paan jaagrookta"
+  },
+  "pos": "noun",
+  "example": "Families often discuss their healthy eating awareness at home."
+ },
+ {
+  "name": "balanced diet support",
+  "trans": [
+   "n. संतुलित आहार सहायता; santulit aahaar sahaayta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help given in relation to balanced diet",
+  "hindi": {
+   "devanagari": "संतुलित आहार सहायता",
+   "hinglish": "santulit aahaar sahaayta"
+  },
+  "pos": "noun",
+  "example": "He learned about balanced diet support from a helpful guide."
+ },
+ {
+  "name": "food storage services",
+  "trans": [
+   "n. खाद्य भंडारण सेवाएं; khaadya bhandaaran sevaayein"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "organised help or work relating to food storage",
+  "hindi": {
+   "devanagari": "खाद्य भंडारण सेवाएं",
+   "hinglish": "khaadya bhandaaran sevaayein"
+  },
+  "pos": "noun",
+  "example": "Attention to food storage services saves time and reduces stress."
+ },
+ {
+  "name": "kitchen hygiene programme",
+  "trans": [
+   "n. रसोई स्वच्छता कार्यक्रम; rasoi svachchhta kaaryakram"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "an organised plan of activities dealing with kitchen hygiene",
+  "hindi": {
+   "devanagari": "रसोई स्वच्छता कार्यक्रम",
+   "hinglish": "rasoi svachchhta kaaryakram"
+  },
+  "pos": "noun",
+  "example": "The article gave practical advice on kitchen hygiene programme."
+ },
+ {
+  "name": "home cleaning checklist",
+  "trans": [
+   "n. घर की सफाई जाँच-सूची; ghar ki safaai jaanch-soochi"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a list of things to check relating to home cleaning",
+  "hindi": {
+   "devanagari": "घर की सफाई जाँच-सूची",
+   "hinglish": "ghar ki safaai jaanch-soochi"
+  },
+  "pos": "noun",
+  "example": "A simple home cleaning checklist can make everyday life easier."
+ },
+ {
+  "name": "laundry routine safety",
+  "trans": [
+   "n. कपड़े धोने की दिनचर्या सुरक्षा; kapde dhone ki dincharya suraksha"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "being safe in relation to laundry routine",
+  "hindi": {
+   "devanagari": "कपड़े धोने की दिनचर्या सुरक्षा",
+   "hinglish": "kapde dhone ki dincharya suraksha"
+  },
+  "pos": "noun",
+  "example": "She followed her laundry routine safety every week."
+ },
+ {
+  "name": "wardrobe organisation habits",
+  "trans": [
+   "n. अलमारी व्यवस्था आदतें; almaari vyavastha aadatein"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "regular practices relating to wardrobe organisation",
+  "hindi": {
+   "devanagari": "अलमारी व्यवस्था आदतें",
+   "hinglish": "almaari vyavastha aadatein"
+  },
+  "pos": "noun",
+  "example": "Families often discuss their wardrobe organisation habits at home."
+ },
+ {
+  "name": "home maintenance budget",
+  "trans": [
+   "n. घर का रखरखाव बजट; ghar ka rakh-rakhaav budget"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a plan for spending money on home maintenance",
+  "hindi": {
+   "devanagari": "घर का रखरखाव बजट",
+   "hinglish": "ghar ka rakh-rakhaav budget"
+  },
+  "pos": "noun",
+  "example": "He learned about home maintenance budget from a helpful guide."
+ },
+ {
+  "name": "plumbing repair routine",
+  "trans": [
+   "n. नल मरम्मत दिनचर्या; nal marammat dincharya"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a regular way of dealing with plumbing repair",
+  "hindi": {
+   "devanagari": "नल मरम्मत दिनचर्या",
+   "hinglish": "nal marammat dincharya"
+  },
+  "pos": "noun",
+  "example": "Attention to plumbing repair routine saves time and reduces stress."
+ },
+ {
+  "name": "electrical safety planning",
+  "trans": [
+   "n. बिजली सुरक्षा योजना; bijli suraksha yojana"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "the process of making plans for electrical safety",
+  "hindi": {
+   "devanagari": "बिजली सुरक्षा योजना",
+   "hinglish": "bijli suraksha yojana"
+  },
+  "pos": "noun",
+  "example": "The article gave practical advice on electrical safety planning."
+ },
+ {
+  "name": "child safety at home management",
+  "trans": [
+   "n. घर में बाल सुरक्षा प्रबंधन; ghar mein baal suraksha prabandhan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "the organisation and control of child safety at home",
+  "hindi": {
+   "devanagari": "घर में बाल सुरक्षा प्रबंधन",
+   "hinglish": "ghar mein baal suraksha prabandhan"
+  },
+  "pos": "noun",
+  "example": "A simple child safety at home management can make everyday life easier."
+ },
+ {
+  "name": "personal hygiene skills",
+  "trans": [
+   "n. व्यक्तिगत स्वच्छता कौशल; vyaktigat svachchhta kaushal"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "abilities needed for personal hygiene",
+  "hindi": {
+   "devanagari": "व्यक्तिगत स्वच्छता कौशल",
+   "hinglish": "vyaktigat svachchhta kaushal"
+  },
+  "pos": "noun",
+  "example": "She followed her personal hygiene skills every week."
+ },
+ {
+  "name": "dental hygiene awareness",
+  "trans": [
+   "n. दंत स्वच्छता जागरूकता; dant svachchhta jaagrookta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "knowledge and understanding of dental hygiene",
+  "hindi": {
+   "devanagari": "दंत स्वच्छता जागरूकता",
+   "hinglish": "dant svachchhta jaagrookta"
+  },
+  "pos": "noun",
+  "example": "Families often discuss their dental hygiene awareness at home."
+ },
+ {
+  "name": "skin care support",
+  "trans": [
+   "n. त्वचा देखभाल सहायता; tvacha dekhbhaal sahaayta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help given in relation to skin care",
+  "hindi": {
+   "devanagari": "त्वचा देखभाल सहायता",
+   "hinglish": "tvacha dekhbhaal sahaayta"
+  },
+  "pos": "noun",
+  "example": "He learned about skin care support from a helpful guide."
+ },
+ {
+  "name": "hair care services",
+  "trans": [
+   "n. बाल देखभाल सेवाएं; baal dekhbhaal sevaayein"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "organised help or work relating to hair care",
+  "hindi": {
+   "devanagari": "बाल देखभाल सेवाएं",
+   "hinglish": "baal dekhbhaal sevaayein"
+  },
+  "pos": "noun",
+  "example": "Attention to hair care services saves time and reduces stress."
+ },
+ {
+  "name": "sleep hygiene programme",
+  "trans": [
+   "n. नींद स्वच्छता कार्यक्रम; neend svachchhta kaaryakram"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "an organised plan of activities dealing with sleep hygiene",
+  "hindi": {
+   "devanagari": "नींद स्वच्छता कार्यक्रम",
+   "hinglish": "neend svachchhta kaaryakram"
+  },
+  "pos": "noun",
+  "example": "The article gave practical advice on sleep hygiene programme."
+ },
+ {
+  "name": "morning routine checklist",
+  "trans": [
+   "n. सुबह की दिनचर्या जाँच-सूची; subah ki dincharya jaanch-soochi"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a list of things to check relating to morning routine",
+  "hindi": {
+   "devanagari": "सुबह की दिनचर्या जाँच-सूची",
+   "hinglish": "subah ki dincharya jaanch-soochi"
+  },
+  "pos": "noun",
+  "example": "A simple morning routine checklist can make everyday life easier."
+ },
+ {
+  "name": "evening routine safety",
+  "trans": [
+   "n. शाम की दिनचर्या सुरक्षा; shaam ki dincharya suraksha"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "being safe in relation to evening routine",
+  "hindi": {
+   "devanagari": "शाम की दिनचर्या सुरक्षा",
+   "hinglish": "shaam ki dincharya suraksha"
+  },
+  "pos": "noun",
+  "example": "She followed her evening routine safety every week."
+ },
+ {
+  "name": "exercise routine habits",
+  "trans": [
+   "n. व्यायाम दिनचर्या आदतें; vyaayaam dincharya aadatein"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "regular practices relating to exercise routine",
+  "hindi": {
+   "devanagari": "व्यायाम दिनचर्या आदतें",
+   "hinglish": "vyaayaam dincharya aadatein"
+  },
+  "pos": "noun",
+  "example": "Families often discuss their exercise routine habits at home."
+ },
+ {
+  "name": "walking routine budget",
+  "trans": [
+   "n. टहलने की दिनचर्या बजट; tahalne ki dincharya budget"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a plan for spending money on walking routine",
+  "hindi": {
+   "devanagari": "टहलने की दिनचर्या बजट",
+   "hinglish": "tahalne ki dincharya budget"
+  },
+  "pos": "noun",
+  "example": "He learned about walking routine budget from a helpful guide."
+ },
+ {
+  "name": "yoga practice routine",
+  "trans": [
+   "n. योग अभ्यास दिनचर्या; yog abhyaas dincharya"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a regular way of dealing with yoga practice",
+  "hindi": {
+   "devanagari": "योग अभ्यास दिनचर्या",
+   "hinglish": "yog abhyaas dincharya"
+  },
+  "pos": "noun",
+  "example": "Attention to yoga practice routine saves time and reduces stress."
+ },
+ {
+  "name": "meditation practice planning",
+  "trans": [
+   "n. ध्यान अभ्यास योजना; dhyaan abhyaas yojana"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "the process of making plans for meditation practice",
+  "hindi": {
+   "devanagari": "ध्यान अभ्यास योजना",
+   "hinglish": "dhyaan abhyaas yojana"
+  },
+  "pos": "noun",
+  "example": "The article gave practical advice on meditation practice planning."
+ },
+ {
+  "name": "anger management skills",
+  "trans": [
+   "n. क्रोध प्रबंधन कौशल; krodh prabandhan kaushal"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "abilities needed for anger management",
+  "hindi": {
+   "devanagari": "क्रोध प्रबंधन कौशल",
+   "hinglish": "krodh prabandhan kaushal"
+  },
+  "pos": "noun",
+  "example": "A simple anger management skills can make everyday life easier."
+ },
+ {
+  "name": "time management awareness",
+  "trans": [
+   "n. समय प्रबंधन जागरूकता; samay prabandhan jaagrookta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "knowledge and understanding of time management",
+  "hindi": {
+   "devanagari": "समय प्रबंधन जागरूकता",
+   "hinglish": "samay prabandhan jaagrookta"
+  },
+  "pos": "noun",
+  "example": "She followed her time management awareness every week."
+ },
+ {
+  "name": "money management support",
+  "trans": [
+   "n. धन प्रबंधन सहायता; dhan prabandhan sahaayta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help given in relation to money management",
+  "hindi": {
+   "devanagari": "धन प्रबंधन सहायता",
+   "hinglish": "dhan prabandhan sahaayta"
+  },
+  "pos": "noun",
+  "example": "Families often discuss their money management support at home."
+ },
+ {
+  "name": "saving habits services",
+  "trans": [
+   "n. बचत आदतें सेवाएं; bachat aadatein sevaayein"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "organised help or work relating to saving habits",
+  "hindi": {
+   "devanagari": "बचत आदतें सेवाएं",
+   "hinglish": "bachat aadatein sevaayein"
+  },
+  "pos": "noun",
+  "example": "He learned about saving habits services from a helpful guide."
+ },
+ {
+  "name": "spending habits programme",
+  "trans": [
+   "n. खर्च आदतें कार्यक्रम; kharch aadatein kaaryakram"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "an organised plan of activities dealing with spending habits",
+  "hindi": {
+   "devanagari": "खर्च आदतें कार्यक्रम",
+   "hinglish": "kharch aadatein kaaryakram"
+  },
+  "pos": "noun",
+  "example": "Attention to spending habits programme saves time and reduces stress."
+ },
+ {
+  "name": "debt management checklist",
+  "trans": [
+   "n. ऋण प्रबंधन जाँच-सूची; rin prabandhan jaanch-soochi"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a list of things to check relating to debt management",
+  "hindi": {
+   "devanagari": "ऋण प्रबंधन जाँच-सूची",
+   "hinglish": "rin prabandhan jaanch-soochi"
+  },
+  "pos": "noun",
+  "example": "The article gave practical advice on debt management checklist."
+ },
+ {
+  "name": "bill payment safety",
+  "trans": [
+   "n. बिल भुगतान सुरक्षा; bill bhugtaan suraksha"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "being safe in relation to bill payment",
+  "hindi": {
+   "devanagari": "बिल भुगतान सुरक्षा",
+   "hinglish": "bill bhugtaan suraksha"
+  },
+  "pos": "noun",
+  "example": "A simple bill payment safety can make everyday life easier."
+ },
+ {
+  "name": "online banking habits",
+  "trans": [
+   "n. ऑनलाइन बैंकिंग आदतें; online banking aadatein"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "regular practices relating to online banking",
+  "hindi": {
+   "devanagari": "ऑनलाइन बैंकिंग आदतें",
+   "hinglish": "online banking aadatein"
+  },
+  "pos": "noun",
+  "example": "She followed her online banking habits every week."
+ },
+ {
+  "name": "mobile banking budget",
+  "trans": [
+   "n. मोबाइल बैंकिंग बजट; mobile banking budget"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a plan for spending money on mobile banking",
+  "hindi": {
+   "devanagari": "मोबाइल बैंकिंग बजट",
+   "hinglish": "mobile banking budget"
+  },
+  "pos": "noun",
+  "example": "Families often discuss their mobile banking budget at home."
+ },
+ {
+  "name": "digital payment routine",
+  "trans": [
+   "n. डिजिटल भुगतान दिनचर्या; digital bhugtaan dincharya"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a regular way of dealing with digital payment",
+  "hindi": {
+   "devanagari": "डिजिटल भुगतान दिनचर्या",
+   "hinglish": "digital bhugtaan dincharya"
+  },
+  "pos": "noun",
+  "example": "He learned about digital payment routine from a helpful guide."
+ },
+ {
+  "name": "password safety planning",
+  "trans": [
+   "n. पासवर्ड सुरक्षा योजना; password suraksha yojana"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "the process of making plans for password safety",
+  "hindi": {
+   "devanagari": "पासवर्ड सुरक्षा योजना",
+   "hinglish": "password suraksha yojana"
+  },
+  "pos": "noun",
+  "example": "Attention to password safety planning saves time and reduces stress."
+ },
+ {
+  "name": "online shopping management",
+  "trans": [
+   "n. ऑनलाइन खरीदारी प्रबंधन; online khareedaari prabandhan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "the organisation and control of online shopping",
+  "hindi": {
+   "devanagari": "ऑनलाइन खरीदारी प्रबंधन",
+   "hinglish": "online khareedaari prabandhan"
+  },
+  "pos": "noun",
+  "example": "The article gave practical advice on online shopping management."
+ },
+ {
+  "name": "travel planning skills",
+  "trans": [
+   "n. यात्रा योजना कौशल; yaatra yojana kaushal"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "abilities needed for travel planning",
+  "hindi": {
+   "devanagari": "यात्रा योजना कौशल",
+   "hinglish": "yaatra yojana kaushal"
+  },
+  "pos": "noun",
+  "example": "A simple travel planning skills can make everyday life easier."
+ },
+ {
+  "name": "holiday planning awareness",
+  "trans": [
+   "n. छुट्टी योजना जागरूकता; chhutti yojana jaagrookta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "knowledge and understanding of holiday planning",
+  "hindi": {
+   "devanagari": "छुट्टी योजना जागरूकता",
+   "hinglish": "chhutti yojana jaagrookta"
+  },
+  "pos": "noun",
+  "example": "She followed her holiday planning awareness every week."
+ },
+ {
+  "name": "packing checklist support",
+  "trans": [
+   "n. सामान बाँधने की सूची सहायता; saamaan baandhne ki soochi sahaayta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help given in relation to packing checklist",
+  "hindi": {
+   "devanagari": "सामान बाँधने की सूची सहायता",
+   "hinglish": "saamaan baandhne ki soochi sahaayta"
+  },
+  "pos": "noun",
+  "example": "Families often discuss their packing checklist support at home."
+ },
+ {
+  "name": "commuting routine services",
+  "trans": [
+   "n. आने-जाने की दिनचर्या सेवाएं; aane-jaane ki dincharya sevaayein"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "organised help or work relating to commuting routine",
+  "hindi": {
+   "devanagari": "आने-जाने की दिनचर्या सेवाएं",
+   "hinglish": "aane-jaane ki dincharya sevaayein"
+  },
+  "pos": "noun",
+  "example": "He learned about commuting routine services from a helpful guide."
+ },
+ {
+  "name": "driving safety programme",
+  "trans": [
+   "n. वाहन चलाने की सुरक्षा कार्यक्रम; vaahan chalaane ki suraksha kaaryakram"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "an organised plan of activities dealing with driving safety",
+  "hindi": {
+   "devanagari": "वाहन चलाने की सुरक्षा कार्यक्रम",
+   "hinglish": "vaahan chalaane ki suraksha kaaryakram"
+  },
+  "pos": "noun",
+  "example": "Attention to driving safety programme saves time and reduces stress."
+ },
+ {
+  "name": "cycling safety checklist",
+  "trans": [
+   "n. साइकिल सुरक्षा जाँच-सूची; cycle suraksha jaanch-soochi"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a list of things to check relating to cycling safety",
+  "hindi": {
+   "devanagari": "साइकिल सुरक्षा जाँच-सूची",
+   "hinglish": "cycle suraksha jaanch-soochi"
+  },
+  "pos": "noun",
+  "example": "The article gave practical advice on cycling safety checklist."
+ },
+ {
+  "name": "public transport etiquette habits",
+  "trans": [
+   "n. सार्वजनिक परिवहन शिष्टाचार आदतें; saarvajanik parivahan shishtaachaar aadatein"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "regular practices relating to public transport etiquette",
+  "hindi": {
+   "devanagari": "सार्वजनिक परिवहन शिष्टाचार आदतें",
+   "hinglish": "saarvajanik parivahan shishtaachaar aadatein"
+  },
+  "pos": "noun",
+  "example": "A simple public transport etiquette habits can make everyday life easier."
+ },
+ {
+  "name": "workplace etiquette budget",
+  "trans": [
+   "n. कार्यस्थल शिष्टाचार बजट; kaaryasthal shishtaachaar budget"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a plan for spending money on workplace etiquette",
+  "hindi": {
+   "devanagari": "कार्यस्थल शिष्टाचार बजट",
+   "hinglish": "kaaryasthal shishtaachaar budget"
+  },
+  "pos": "noun",
+  "example": "She followed her workplace etiquette budget every week."
+ },
+ {
+  "name": "dining etiquette routine",
+  "trans": [
+   "n. भोजन शिष्टाचार दिनचर्या; bhojan shishtaachaar dincharya"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a regular way of dealing with dining etiquette",
+  "hindi": {
+   "devanagari": "भोजन शिष्टाचार दिनचर्या",
+   "hinglish": "bhojan shishtaachaar dincharya"
+  },
+  "pos": "noun",
+  "example": "Families often discuss their dining etiquette routine at home."
+ },
+ {
+  "name": "phone etiquette planning",
+  "trans": [
+   "n. फोन शिष्टाचार योजना; phone shishtaachaar yojana"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "the process of making plans for phone etiquette",
+  "hindi": {
+   "devanagari": "फोन शिष्टाचार योजना",
+   "hinglish": "phone shishtaachaar yojana"
+  },
+  "pos": "noun",
+  "example": "He learned about phone etiquette planning from a helpful guide."
+ },
+ {
+  "name": "email etiquette management",
+  "trans": [
+   "n. ईमेल शिष्टाचार प्रबंधन; email shishtaachaar prabandhan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "the organisation and control of email etiquette",
+  "hindi": {
+   "devanagari": "ईमेल शिष्टाचार प्रबंधन",
+   "hinglish": "email shishtaachaar prabandhan"
+  },
+  "pos": "noun",
+  "example": "Attention to email etiquette management saves time and reduces stress."
+ },
+ {
+  "name": "social etiquette skills",
+  "trans": [
+   "n. सामाजिक शिष्टाचार कौशल; saamaajik shishtaachaar kaushal"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "abilities needed for social etiquette",
+  "hindi": {
+   "devanagari": "सामाजिक शिष्टाचार कौशल",
+   "hinglish": "saamaajik shishtaachaar kaushal"
+  },
+  "pos": "noun",
+  "example": "The article gave practical advice on social etiquette skills."
+ },
+ {
+  "name": "neighbour relations awareness",
+  "trans": [
+   "n. पड़ोसी संबंध जागरूकता; padosi sambandh jaagrookta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "knowledge and understanding of neighbour relations",
+  "hindi": {
+   "devanagari": "पड़ोसी संबंध जागरूकता",
+   "hinglish": "padosi sambandh jaagrookta"
+  },
+  "pos": "noun",
+  "example": "A simple neighbour relations awareness can make everyday life easier."
+ },
+ {
+  "name": "family communication support",
+  "trans": [
+   "n. पारिवारिक संवाद सहायता; paarivaarik samvaad sahaayta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help given in relation to family communication",
+  "hindi": {
+   "devanagari": "पारिवारिक संवाद सहायता",
+   "hinglish": "paarivaarik samvaad sahaayta"
+  },
+  "pos": "noun",
+  "example": "She followed her family communication support every week."
+ },
+ {
+  "name": "parenting skills services",
+  "trans": [
+   "n. पालन-पोषण कौशल सेवाएं; paalan-poshan kaushal sevaayein"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "organised help or work relating to parenting skills",
+  "hindi": {
+   "devanagari": "पालन-पोषण कौशल सेवाएं",
+   "hinglish": "paalan-poshan kaushal sevaayein"
+  },
+  "pos": "noun",
+  "example": "Families often discuss their parenting skills services at home."
+ },
+ {
+  "name": "child discipline programme",
+  "trans": [
+   "n. बाल अनुशासन कार्यक्रम; baal anushaasan kaaryakram"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "an organised plan of activities dealing with child discipline",
+  "hindi": {
+   "devanagari": "बाल अनुशासन कार्यक्रम",
+   "hinglish": "baal anushaasan kaaryakram"
+  },
+  "pos": "noun",
+  "example": "He learned about child discipline programme from a helpful guide."
+ },
+ {
+  "name": "homework routine checklist",
+  "trans": [
+   "n. गृहकार्य दिनचर्या जाँच-सूची; grihkaarya dincharya jaanch-soochi"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a list of things to check relating to homework routine",
+  "hindi": {
+   "devanagari": "गृहकार्य दिनचर्या जाँच-सूची",
+   "hinglish": "grihkaarya dincharya jaanch-soochi"
+  },
+  "pos": "noun",
+  "example": "Attention to homework routine checklist saves time and reduces stress."
+ },
+ {
+  "name": "screen time safety",
+  "trans": [
+   "n. स्क्रीन समय सुरक्षा; screen samay suraksha"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "being safe in relation to screen time",
+  "hindi": {
+   "devanagari": "स्क्रीन समय सुरक्षा",
+   "hinglish": "screen samay suraksha"
+  },
+  "pos": "noun",
+  "example": "The article gave practical advice on screen time safety."
+ },
+ {
+  "name": "social media use habits",
+  "trans": [
+   "n. सोशल मीडिया उपयोग आदतें; social media upayog aadatein"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "regular practices relating to social media use",
+  "hindi": {
+   "devanagari": "सोशल मीडिया उपयोग आदतें",
+   "hinglish": "social media upayog aadatein"
+  },
+  "pos": "noun",
+  "example": "A simple social media use habits can make everyday life easier."
+ },
+ {
+  "name": "internet safety budget",
+  "trans": [
+   "n. इंटरनेट सुरक्षा बजट; internet suraksha budget"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a plan for spending money on internet safety",
+  "hindi": {
+   "devanagari": "इंटरनेट सुरक्षा बजट",
+   "hinglish": "internet suraksha budget"
+  },
+  "pos": "noun",
+  "example": "She followed her internet safety budget every week."
+ },
+ {
+  "name": "smartphone use routine",
+  "trans": [
+   "n. स्मार्टफोन उपयोग दिनचर्या; smartphone upayog dincharya"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a regular way of dealing with smartphone use",
+  "hindi": {
+   "devanagari": "स्मार्टफोन उपयोग दिनचर्या",
+   "hinglish": "smartphone upayog dincharya"
+  },
+  "pos": "noun",
+  "example": "Families often discuss their smartphone use routine at home."
+ },
+ {
+  "name": "television viewing planning",
+  "trans": [
+   "n. टेलीविजन देखना योजना; television dekhna yojana"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "the process of making plans for television viewing",
+  "hindi": {
+   "devanagari": "टेलीविजन देखना योजना",
+   "hinglish": "television dekhna yojana"
+  },
+  "pos": "noun",
+  "example": "He learned about television viewing planning from a helpful guide."
+ },
+ {
+  "name": "reading habit management",
+  "trans": [
+   "n. पढ़ने की आदत प्रबंधन; padhne ki aadat prabandhan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "the organisation and control of reading habit",
+  "hindi": {
+   "devanagari": "पढ़ने की आदत प्रबंधन",
+   "hinglish": "padhne ki aadat prabandhan"
+  },
+  "pos": "noun",
+  "example": "Attention to reading habit management saves time and reduces stress."
+ },
+ {
+  "name": "journal writing skills",
+  "trans": [
+   "n. दैनिकी लेखन कौशल; dainiki lekhan kaushal"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "abilities needed for journal writing",
+  "hindi": {
+   "devanagari": "दैनिकी लेखन कौशल",
+   "hinglish": "dainiki lekhan kaushal"
+  },
+  "pos": "noun",
+  "example": "The article gave practical advice on journal writing skills."
+ },
+ {
+  "name": "goal setting awareness",
+  "trans": [
+   "n. लक्ष्य निर्धारण जागरूकता; lakshya nirdhaaran jaagrookta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "knowledge and understanding of goal setting",
+  "hindi": {
+   "devanagari": "लक्ष्य निर्धारण जागरूकता",
+   "hinglish": "lakshya nirdhaaran jaagrookta"
+  },
+  "pos": "noun",
+  "example": "A simple goal setting awareness can make everyday life easier."
+ },
+ {
+  "name": "decision making support",
+  "trans": [
+   "n. निर्णय लेना सहायता; nirnay lena sahaayta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help given in relation to decision making",
+  "hindi": {
+   "devanagari": "निर्णय लेना सहायता",
+   "hinglish": "nirnay lena sahaayta"
+  },
+  "pos": "noun",
+  "example": "She followed her decision making support every week."
+ },
+ {
+  "name": "conflict resolution services",
+  "trans": [
+   "n. विवाद समाधान सेवाएं; vivaad samaadhaan sevaayein"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "organised help or work relating to conflict resolution",
+  "hindi": {
+   "devanagari": "विवाद समाधान सेवाएं",
+   "hinglish": "vivaad samaadhaan sevaayein"
+  },
+  "pos": "noun",
+  "example": "Families often discuss their conflict resolution services at home."
+ },
+ {
+  "name": "negotiation skills programme",
+  "trans": [
+   "n. बातचीत कौशल कार्यक्रम; baatcheet kaushal kaaryakram"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "an organised plan of activities dealing with negotiation skills",
+  "hindi": {
+   "devanagari": "बातचीत कौशल कार्यक्रम",
+   "hinglish": "baatcheet kaushal kaaryakram"
+  },
+  "pos": "noun",
+  "example": "He learned about negotiation skills programme from a helpful guide."
+ },
+ {
+  "name": "presentation skills checklist",
+  "trans": [
+   "n. प्रस्तुति कौशल जाँच-सूची; prastuti kaushal jaanch-soochi"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a list of things to check relating to presentation skills",
+  "hindi": {
+   "devanagari": "प्रस्तुति कौशल जाँच-सूची",
+   "hinglish": "prastuti kaushal jaanch-soochi"
+  },
+  "pos": "noun",
+  "example": "Attention to presentation skills checklist saves time and reduces stress."
+ },
+ {
+  "name": "interview preparation safety",
+  "trans": [
+   "n. साक्षात्कार तैयारी सुरक्षा; saakshaatkaar taiyaari suraksha"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "being safe in relation to interview preparation",
+  "hindi": {
+   "devanagari": "साक्षात्कार तैयारी सुरक्षा",
+   "hinglish": "saakshaatkaar taiyaari suraksha"
+  },
+  "pos": "noun",
+  "example": "The article gave practical advice on interview preparation safety."
+ },
+ {
+  "name": "resume writing habits",
+  "trans": [
+   "n. रिज़्यूमे लेखन आदतें; resume lekhan aadatein"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "regular practices relating to resume writing",
+  "hindi": {
+   "devanagari": "रिज़्यूमे लेखन आदतें",
+   "hinglish": "resume lekhan aadatein"
+  },
+  "pos": "noun",
+  "example": "A simple resume writing habits can make everyday life easier."
+ },
+ {
+  "name": "job searching budget",
+  "trans": [
+   "n. नौकरी खोज बजट; naukri khoj budget"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a plan for spending money on job searching",
+  "hindi": {
+   "devanagari": "नौकरी खोज बजट",
+   "hinglish": "naukri khoj budget"
+  },
+  "pos": "noun",
+  "example": "She followed her job searching budget every week."
+ },
+ {
+  "name": "networking skills routine",
+  "trans": [
+   "n. संपर्क बनाने का कौशल दिनचर्या; sampark banaane ka kaushal dincharya"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a regular way of dealing with networking skills",
+  "hindi": {
+   "devanagari": "संपर्क बनाने का कौशल दिनचर्या",
+   "hinglish": "sampark banaane ka kaushal dincharya"
+  },
+  "pos": "noun",
+  "example": "Families often discuss their networking skills routine at home."
+ },
+ {
+  "name": "public speaking planning",
+  "trans": [
+   "n. सार्वजनिक भाषण योजना; saarvajanik bhaashan yojana"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "the process of making plans for public speaking",
+  "hindi": {
+   "devanagari": "सार्वजनिक भाषण योजना",
+   "hinglish": "saarvajanik bhaashan yojana"
+  },
+  "pos": "noun",
+  "example": "He learned about public speaking planning from a helpful guide."
+ },
+ {
+  "name": "household budgeting management",
+  "trans": [
+   "n. घरेलू बजट बनाना प्रबंधन; gharelu budget banaana prabandhan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "the organisation and control of household budgeting",
+  "hindi": {
+   "devanagari": "घरेलू बजट बनाना प्रबंधन",
+   "hinglish": "gharelu budget banaana prabandhan"
+  },
+  "pos": "noun",
+  "example": "Attention to household budgeting management saves time and reduces stress."
+ },
+ {
+  "name": "grocery shopping skills",
+  "trans": [
+   "n. किराना खरीदारी कौशल; kiraana khareedaari kaushal"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "abilities needed for grocery shopping",
+  "hindi": {
+   "devanagari": "किराना खरीदारी कौशल",
+   "hinglish": "kiraana khareedaari kaushal"
+  },
+  "pos": "noun",
+  "example": "The article gave practical advice on grocery shopping skills."
+ },
+ {
+  "name": "meal planning awareness",
+  "trans": [
+   "n. भोजन योजना जागरूकता; bhojan yojana jaagrookta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "knowledge and understanding of meal planning",
+  "hindi": {
+   "devanagari": "भोजन योजना जागरूकता",
+   "hinglish": "bhojan yojana jaagrookta"
+  },
+  "pos": "noun",
+  "example": "A simple meal planning awareness can make everyday life easier."
+ },
+ {
+  "name": "healthy eating support",
+  "trans": [
+   "n. स्वस्थ खान-पान सहायता; svasth khaan-paan sahaayta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help given in relation to healthy eating",
+  "hindi": {
+   "devanagari": "स्वस्थ खान-पान सहायता",
+   "hinglish": "svasth khaan-paan sahaayta"
+  },
+  "pos": "noun",
+  "example": "She followed her healthy eating support every week."
+ },
+ {
+  "name": "balanced diet services",
+  "trans": [
+   "n. संतुलित आहार सेवाएं; santulit aahaar sevaayein"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "organised help or work relating to balanced diet",
+  "hindi": {
+   "devanagari": "संतुलित आहार सेवाएं",
+   "hinglish": "santulit aahaar sevaayein"
+  },
+  "pos": "noun",
+  "example": "Families often discuss their balanced diet services at home."
+ },
+ {
+  "name": "food storage programme",
+  "trans": [
+   "n. खाद्य भंडारण कार्यक्रम; khaadya bhandaaran kaaryakram"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "an organised plan of activities dealing with food storage",
+  "hindi": {
+   "devanagari": "खाद्य भंडारण कार्यक्रम",
+   "hinglish": "khaadya bhandaaran kaaryakram"
+  },
+  "pos": "noun",
+  "example": "He learned about food storage programme from a helpful guide."
+ },
+ {
+  "name": "kitchen hygiene checklist",
+  "trans": [
+   "n. रसोई स्वच्छता जाँच-सूची; rasoi svachchhta jaanch-soochi"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a list of things to check relating to kitchen hygiene",
+  "hindi": {
+   "devanagari": "रसोई स्वच्छता जाँच-सूची",
+   "hinglish": "rasoi svachchhta jaanch-soochi"
+  },
+  "pos": "noun",
+  "example": "Attention to kitchen hygiene checklist saves time and reduces stress."
+ },
+ {
+  "name": "home cleaning safety",
+  "trans": [
+   "n. घर की सफाई सुरक्षा; ghar ki safaai suraksha"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "being safe in relation to home cleaning",
+  "hindi": {
+   "devanagari": "घर की सफाई सुरक्षा",
+   "hinglish": "ghar ki safaai suraksha"
+  },
+  "pos": "noun",
+  "example": "The article gave practical advice on home cleaning safety."
+ },
+ {
+  "name": "laundry routine habits",
+  "trans": [
+   "n. कपड़े धोने की दिनचर्या आदतें; kapde dhone ki dincharya aadatein"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "regular practices relating to laundry routine",
+  "hindi": {
+   "devanagari": "कपड़े धोने की दिनचर्या आदतें",
+   "hinglish": "kapde dhone ki dincharya aadatein"
+  },
+  "pos": "noun",
+  "example": "A simple laundry routine habits can make everyday life easier."
+ },
+ {
+  "name": "wardrobe organisation budget",
+  "trans": [
+   "n. अलमारी व्यवस्था बजट; almaari vyavastha budget"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a plan for spending money on wardrobe organisation",
+  "hindi": {
+   "devanagari": "अलमारी व्यवस्था बजट",
+   "hinglish": "almaari vyavastha budget"
+  },
+  "pos": "noun",
+  "example": "She followed her wardrobe organisation budget every week."
+ },
+ {
+  "name": "home maintenance routine",
+  "trans": [
+   "n. घर का रखरखाव दिनचर्या; ghar ka rakh-rakhaav dincharya"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a regular way of dealing with home maintenance",
+  "hindi": {
+   "devanagari": "घर का रखरखाव दिनचर्या",
+   "hinglish": "ghar ka rakh-rakhaav dincharya"
+  },
+  "pos": "noun",
+  "example": "Families often discuss their home maintenance routine at home."
+ },
+ {
+  "name": "plumbing repair planning",
+  "trans": [
+   "n. नल मरम्मत योजना; nal marammat yojana"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "the process of making plans for plumbing repair",
+  "hindi": {
+   "devanagari": "नल मरम्मत योजना",
+   "hinglish": "nal marammat yojana"
+  },
+  "pos": "noun",
+  "example": "He learned about plumbing repair planning from a helpful guide."
+ },
+ {
+  "name": "electrical safety management",
+  "trans": [
+   "n. बिजली सुरक्षा प्रबंधन; bijli suraksha prabandhan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "the organisation and control of electrical safety",
+  "hindi": {
+   "devanagari": "बिजली सुरक्षा प्रबंधन",
+   "hinglish": "bijli suraksha prabandhan"
+  },
+  "pos": "noun",
+  "example": "Attention to electrical safety management saves time and reduces stress."
+ },
+ {
+  "name": "child safety at home skills",
+  "trans": [
+   "n. घर में बाल सुरक्षा कौशल; ghar mein baal suraksha kaushal"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "abilities needed for child safety at home",
+  "hindi": {
+   "devanagari": "घर में बाल सुरक्षा कौशल",
+   "hinglish": "ghar mein baal suraksha kaushal"
+  },
+  "pos": "noun",
+  "example": "The article gave practical advice on child safety at home skills."
+ },
+ {
+  "name": "personal hygiene awareness",
+  "trans": [
+   "n. व्यक्तिगत स्वच्छता जागरूकता; vyaktigat svachchhta jaagrookta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "knowledge and understanding of personal hygiene",
+  "hindi": {
+   "devanagari": "व्यक्तिगत स्वच्छता जागरूकता",
+   "hinglish": "vyaktigat svachchhta jaagrookta"
+  },
+  "pos": "noun",
+  "example": "A simple personal hygiene awareness can make everyday life easier."
+ },
+ {
+  "name": "dental hygiene support",
+  "trans": [
+   "n. दंत स्वच्छता सहायता; dant svachchhta sahaayta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help given in relation to dental hygiene",
+  "hindi": {
+   "devanagari": "दंत स्वच्छता सहायता",
+   "hinglish": "dant svachchhta sahaayta"
+  },
+  "pos": "noun",
+  "example": "She followed her dental hygiene support every week."
+ },
+ {
+  "name": "skin care services",
+  "trans": [
+   "n. त्वचा देखभाल सेवाएं; tvacha dekhbhaal sevaayein"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "organised help or work relating to skin care",
+  "hindi": {
+   "devanagari": "त्वचा देखभाल सेवाएं",
+   "hinglish": "tvacha dekhbhaal sevaayein"
+  },
+  "pos": "noun",
+  "example": "Families often discuss their skin care services at home."
+ },
+ {
+  "name": "hair care programme",
+  "trans": [
+   "n. बाल देखभाल कार्यक्रम; baal dekhbhaal kaaryakram"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "an organised plan of activities dealing with hair care",
+  "hindi": {
+   "devanagari": "बाल देखभाल कार्यक्रम",
+   "hinglish": "baal dekhbhaal kaaryakram"
+  },
+  "pos": "noun",
+  "example": "He learned about hair care programme from a helpful guide."
+ },
+ {
+  "name": "sleep hygiene checklist",
+  "trans": [
+   "n. नींद स्वच्छता जाँच-सूची; neend svachchhta jaanch-soochi"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a list of things to check relating to sleep hygiene",
+  "hindi": {
+   "devanagari": "नींद स्वच्छता जाँच-सूची",
+   "hinglish": "neend svachchhta jaanch-soochi"
+  },
+  "pos": "noun",
+  "example": "Attention to sleep hygiene checklist saves time and reduces stress."
+ },
+ {
+  "name": "morning routine safety",
+  "trans": [
+   "n. सुबह की दिनचर्या सुरक्षा; subah ki dincharya suraksha"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "being safe in relation to morning routine",
+  "hindi": {
+   "devanagari": "सुबह की दिनचर्या सुरक्षा",
+   "hinglish": "subah ki dincharya suraksha"
+  },
+  "pos": "noun",
+  "example": "The article gave practical advice on morning routine safety."
+ },
+ {
+  "name": "evening routine habits",
+  "trans": [
+   "n. शाम की दिनचर्या आदतें; shaam ki dincharya aadatein"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "regular practices relating to evening routine",
+  "hindi": {
+   "devanagari": "शाम की दिनचर्या आदतें",
+   "hinglish": "shaam ki dincharya aadatein"
+  },
+  "pos": "noun",
+  "example": "A simple evening routine habits can make everyday life easier."
+ },
+ {
+  "name": "exercise routine budget",
+  "trans": [
+   "n. व्यायाम दिनचर्या बजट; vyaayaam dincharya budget"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a plan for spending money on exercise routine",
+  "hindi": {
+   "devanagari": "व्यायाम दिनचर्या बजट",
+   "hinglish": "vyaayaam dincharya budget"
+  },
+  "pos": "noun",
+  "example": "She followed her exercise routine budget every week."
+ },
+ {
+  "name": "yoga practice planning",
+  "trans": [
+   "n. योग अभ्यास योजना; yog abhyaas yojana"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "the process of making plans for yoga practice",
+  "hindi": {
+   "devanagari": "योग अभ्यास योजना",
+   "hinglish": "yog abhyaas yojana"
+  },
+  "pos": "noun",
+  "example": "Families often discuss their yoga practice planning at home."
+ },
+ {
+  "name": "meditation practice management",
+  "trans": [
+   "n. ध्यान अभ्यास प्रबंधन; dhyaan abhyaas prabandhan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "the organisation and control of meditation practice",
+  "hindi": {
+   "devanagari": "ध्यान अभ्यास प्रबंधन",
+   "hinglish": "dhyaan abhyaas prabandhan"
+  },
+  "pos": "noun",
+  "example": "He learned about meditation practice management from a helpful guide."
+ },
+ {
+  "name": "stress management skills",
+  "trans": [
+   "n. तनाव प्रबंधन कौशल; tanaav prabandhan kaushal"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "abilities needed for stress management",
+  "hindi": {
+   "devanagari": "तनाव प्रबंधन कौशल",
+   "hinglish": "tanaav prabandhan kaushal"
+  },
+  "pos": "noun",
+  "example": "Attention to stress management skills saves time and reduces stress."
+ },
+ {
+  "name": "anger management awareness",
+  "trans": [
+   "n. क्रोध प्रबंधन जागरूकता; krodh prabandhan jaagrookta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "knowledge and understanding of anger management",
+  "hindi": {
+   "devanagari": "क्रोध प्रबंधन जागरूकता",
+   "hinglish": "krodh prabandhan jaagrookta"
+  },
+  "pos": "noun",
+  "example": "The article gave practical advice on anger management awareness."
+ },
+ {
+  "name": "time management support",
+  "trans": [
+   "n. समय प्रबंधन सहायता; samay prabandhan sahaayta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "help given in relation to time management",
+  "hindi": {
+   "devanagari": "समय प्रबंधन सहायता",
+   "hinglish": "samay prabandhan sahaayta"
+  },
+  "pos": "noun",
+  "example": "A simple time management support can make everyday life easier."
+ },
+ {
+  "name": "money management services",
+  "trans": [
+   "n. धन प्रबंधन सेवाएं; dhan prabandhan sevaayein"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "organised help or work relating to money management",
+  "hindi": {
+   "devanagari": "धन प्रबंधन सेवाएं",
+   "hinglish": "dhan prabandhan sevaayein"
+  },
+  "pos": "noun",
+  "example": "She followed her money management services every week."
+ },
+ {
+  "name": "saving habits programme",
+  "trans": [
+   "n. बचत आदतें कार्यक्रम; bachat aadatein kaaryakram"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "an organised plan of activities dealing with saving habits",
+  "hindi": {
+   "devanagari": "बचत आदतें कार्यक्रम",
+   "hinglish": "bachat aadatein kaaryakram"
+  },
+  "pos": "noun",
+  "example": "Families often discuss their saving habits programme at home."
+ },
+ {
+  "name": "spending habits checklist",
+  "trans": [
+   "n. खर्च आदतें जाँच-सूची; kharch aadatein jaanch-soochi"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a list of things to check relating to spending habits",
+  "hindi": {
+   "devanagari": "खर्च आदतें जाँच-सूची",
+   "hinglish": "kharch aadatein jaanch-soochi"
+  },
+  "pos": "noun",
+  "example": "He learned about spending habits checklist from a helpful guide."
+ },
+ {
+  "name": "debt management safety",
+  "trans": [
+   "n. ऋण प्रबंधन सुरक्षा; rin prabandhan suraksha"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "being safe in relation to debt management",
+  "hindi": {
+   "devanagari": "ऋण प्रबंधन सुरक्षा",
+   "hinglish": "rin prabandhan suraksha"
+  },
+  "pos": "noun",
+  "example": "Attention to debt management safety saves time and reduces stress."
+ },
+ {
+  "name": "bill payment habits",
+  "trans": [
+   "n. बिल भुगतान आदतें; bill bhugtaan aadatein"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "regular practices relating to bill payment",
+  "hindi": {
+   "devanagari": "बिल भुगतान आदतें",
+   "hinglish": "bill bhugtaan aadatein"
+  },
+  "pos": "noun",
+  "example": "The article gave practical advice on bill payment habits."
+ },
+ {
+  "name": "online banking budget",
+  "trans": [
+   "n. ऑनलाइन बैंकिंग बजट; online banking budget"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a plan for spending money on online banking",
+  "hindi": {
+   "devanagari": "ऑनलाइन बैंकिंग बजट",
+   "hinglish": "online banking budget"
+  },
+  "pos": "noun",
+  "example": "A simple online banking budget can make everyday life easier."
+ },
+ {
+  "name": "mobile banking routine",
+  "trans": [
+   "n. मोबाइल बैंकिंग दिनचर्या; mobile banking dincharya"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "a regular way of dealing with mobile banking",
+  "hindi": {
+   "devanagari": "मोबाइल बैंकिंग दिनचर्या",
+   "hinglish": "mobile banking dincharya"
+  },
+  "pos": "noun",
+  "example": "She followed her mobile banking routine every week."
+ },
+ {
+  "name": "digital payment planning",
+  "trans": [
+   "n. डिजिटल भुगतान योजना; digital bhugtaan yojana"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "the process of making plans for digital payment",
+  "hindi": {
+   "devanagari": "डिजिटल भुगतान योजना",
+   "hinglish": "digital bhugtaan yojana"
+  },
+  "pos": "noun",
+  "example": "Families often discuss their digital payment planning at home."
+ },
+ {
+  "name": "password safety management",
+  "trans": [
+   "n. पासवर्ड सुरक्षा प्रबंधन; password suraksha prabandhan"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "the organisation and control of password safety",
+  "hindi": {
+   "devanagari": "पासवर्ड सुरक्षा प्रबंधन",
+   "hinglish": "password suraksha prabandhan"
+  },
+  "pos": "noun",
+  "example": "He learned about password safety management from a helpful guide."
+ },
+ {
+  "name": "online shopping skills",
+  "trans": [
+   "n. ऑनलाइन खरीदारी कौशल; online khareedaari kaushal"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "abilities needed for online shopping",
+  "hindi": {
+   "devanagari": "ऑनलाइन खरीदारी कौशल",
+   "hinglish": "online khareedaari kaushal"
+  },
+  "pos": "noun",
+  "example": "Attention to online shopping skills saves time and reduces stress."
+ },
+ {
+  "name": "travel planning awareness",
+  "trans": [
+   "n. यात्रा योजना जागरूकता; yaatra yojana jaagrookta"
+  ],
+  "usphone": "",
+  "ukphone": "",
+  "english": "knowledge and understanding of travel planning",
+  "hindi": {
+   "devanagari": "यात्रा योजना जागरूकता",
+   "hinglish": "yaatra yojana jaagrookta"
+  },
+  "pos": "noun",
+  "example": "The article gave practical advice on travel planning awareness."
+ }
+]
