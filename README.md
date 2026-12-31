@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/words-57%2C213-2563eb" alt="60,812 words">
+  <img src="https://img.shields.io/badge/words-67%2C212-2563eb" alt="67,212 words">
   <img src="https://img.shields.io/badge/levels-A0_to_C2-16a34a" alt="Levels A0 to C2">
   <img src="https://img.shields.io/badge/then-IELTS-d97706" alt="Then IELTS">
   <img src="https://img.shields.io/badge/Hindi_%2B_Hinglish-meanings-7c3aed" alt="Hindi and Hinglish meanings">
@@ -75,9 +75,9 @@ The complete course design is available in [`course/COURSE.md`](course/COURSE.md
 
 ## Features
 
-### A 60,812-word dictionary with Hindi and Hinglish support
+### A 67,212-word dictionary with Hindi and Hinglish support
 
-- **60,812 words**, each with a Hindi (Devanagari) meaning, a Hinglish meaning, a simple-English definition, part of speech, US/UK pronunciation, and an example sentence.
+- **67,212 words**, each with a Hindi (Devanagari) meaning, a Hinglish meaning, a simple-English definition, part of speech, US/UK pronunciation, and an example sentence.
 - Dictionary data is stored in nine JSON files (`data/angrezikeys-ielts-part1.json` to `part9.json`). No database and no server are required.
 
 ### Practice modes
@@ -87,7 +87,7 @@ The complete course design is available in [`course/COURSE.md`](course/COURSE.md
 | **Learn** | See a word, understand its meaning, and type it. Feedback is instant, and mistakes are saved to the Word Book automatically. |
 | **Flashcards** | Recall the meaning, flip the card to check, and mark whether you knew it. |
 | **Dictation** | Listen to a word and type it without seeing it — training listening and spelling together. |
-| **Dictionary** | Search any of the 60,812 words instantly. |
+| **Dictionary** | Search any of the 67,212 words instantly. |
 | **Course** | The complete A0-to-IELTS roadmap and daily study plan, built into the app. |
 | **Word Book** | Saved words and past mistakes in one place, ready for review. |
 
@@ -170,7 +170,7 @@ angrezikeys-ielts/
 └── README.md
 ```
 
-Total dictionary size: 44,421 (parts 1-23) + 12,792 (parts 24-31: medical, law/business, science/tech, environment, society, daily life, arts/sports, derivatives) = **60,812 words**.
+Total dictionary size: 60,812 (parts 1-34) + 6,400 (parts 35-38: academic collocations, education/society/environment, science/tech/health/business/law/finance, daily life/travel/food/arts/sports/media, phrasal verbs and idioms) = **67,212 words**.
 
 ## Technology
 
@@ -178,11 +178,11 @@ Total dictionary size: 44,421 (parts 1-23) + 12,792 (parts 24-31: medical, law/b
 - **HTML5, CSS3, and vanilla JavaScript** — no framework and no build step for the interface.
 - **Web Speech API** — pronunciation and dictation audio.
 - **Local storage** — progress, streaks, and the Word Book, kept entirely on the device.
-- **JSON data files** — fast, offline-friendly access to all 60,812 words.
+- **JSON data files** — fast, offline-friendly access to all 67,212 words.
 
 ## Quality
 
-Before every release, the checklist in [`docs/QUALITY-CHECK.md`](docs/QUALITY-CHECK.md) is run, covering data integrity (60,812 words, complete fields, no duplicates), all practice modes, layout, accessibility, privacy, and content accuracy. The automated smoke test (`npm test`) verifies the dictionary and lesson data.
+Before every release, the checklist in [`docs/QUALITY-CHECK.md`](docs/QUALITY-CHECK.md) is run, covering data integrity (67,212 words, complete fields, no duplicates), all practice modes, layout, accessibility, privacy, and content accuracy. The automated smoke test (`npm test`) verifies the dictionary and lesson data.
 
 Found an incorrect meaning or example? Please open an issue with the word, the error, and the correct version.
 
