@@ -2,6 +2,11 @@ name: Build Android APK
 
 on:
   workflow_dispatch:
+    inputs:
+      release_tag:
+        description: "Existing release tag to attach the APK to (for example v1.1.0)"
+        required: false
+        type: string
   push:
     tags:
       - "v*"
@@ -33,29 +38,26 @@ jobs:
         run: |
           if [ ! -f favicon.svg ] && [ -f logo.svg ]; then cp logo.svg favicon.svg; fi
           if [ ! -f 404.html ] && [ -f index.html ]; then cp index.html 404.html; fi
-          if [ ! -f site.webmanifest ]; then echo '{"name":"AngreziKeys","short_name":"AngreziKeys","start_url":".","display":"standalone"}' > site.webmanifest; fi
-          if { [ ! -f logo.png ] || [ ! -f favicon.png ]; } && [ -f logo.svg ]; then
-            sudo apt-get update
-            sudo apt-get install -y librsvg2-bin
-            if [ ! -f logo.png ]; then rsvg-convert -w 512 -h 512 logo.svg -o logo.png; fi
-            if [ ! -f favicon.png ]; then rsvg-convert -w 192 -h 192 logo.svg -o favicon.png; fi
-          fi
+          if [ ! -f site.webmanifest ]; then echo '{"name":"AngreziKeys","short_name":"AngreziKeys","start_url":".","display":"standalone","background_color":"#ffffff","theme_color":"#6d28d9","icons":[{"src":"logo.svg","sizes":"any","type":"image/svg+xml"}]}' > site.webmanifest; fi
+          ls -la
 
-      - name: Prepare web assets for Android
-        run: npm run android:prepare
+      - name: Prepare Capacitor web folder
+        run: |
+          rm -rf www
+          mkdir www
+          rsync -a --exclude=node_modules --exclude=.git --exclude=.github --exclude=android --exclude=dist --exclude=www ./ www/
+          ls -la www | head -50
 
       - name: Add Android platform
         run: |
-          if [ ! -d android ]; then
-            npx cap add android
-          fi
-
-      - name: Sync Capacitor
-        run: npx cap sync android
+          npx cap add android
+          npx cap sync android
 
       - name: Build debug APK
         working-directory: android
-        run: ./gradlew assembleDebug
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug
 
       - name: Rename APK
         run: cp android/app/build/outputs/apk/debug/app-debug.apk AngreziKeys.apk
@@ -63,6 +65,13 @@ jobs:
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: AngreziKeys.apk
+          name: AngreziKeys-APK
           path: AngreziKeys.apk
-          if-no-files-found: error
+
+      - name: Attach APK to GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v') || inputs.release_tag != ''
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ inputs.release_tag || github.ref_name }}
+          files: AngreziKeys.apk
+          fail_on_unmatched_files: true
