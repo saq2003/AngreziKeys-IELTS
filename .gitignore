@@ -1,6 +1,8 @@
 node_modules/
 dist/
+dist-web/
 build/icon.png
 www/
 android/
 *.apk
+.superpowers/

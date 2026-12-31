@@ -1,4 +1,12 @@
 {
+  "buildCommand": "npm run build:web:vercel",
+  "outputDirectory": "dist-web",
+  "rewrites": [
+    {
+      "source": "/((?!data/|assets/|sounds/|favicon\\.svg|logo\\.svg|manifest\\.json).*)",
+      "destination": "/index.html"
+    }
+  ],
   "headers": [
     {
       "source": "/data/(.*)",
@@ -10,16 +18,7 @@
       ]
     },
     {
-      "source": "/(css|js)/(.*)",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=31536000, immutable"
-        }
-      ]
-    },
-    {
-      "source": "/logo.svg",
+      "source": "/assets/(.*)",
       "headers": [
         {
           "key": "Cache-Control",

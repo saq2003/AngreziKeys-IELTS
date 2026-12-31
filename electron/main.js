@@ -1,29 +1,56 @@
-// AngreziKeys — Author: Tuppers. MIT License.
-const { app, BrowserWindow, protocol, net, shell } = require('electron');
-const path = require('path');
-const { pathToFileURL } = require('url');
-const { setupSilentAutoUpdate } = require('./updater');
+// AngreziKeys — Author: Tuppers / saq2003. License: GNU GPLv3 (UI based on RealKai42/qwerty-learner).
+const { app, BrowserWindow, protocol, net, shell } = require('electron')
+const fs = require('fs')
+const path = require('path')
+const { pathToFileURL } = require('url')
+const { setupSilentAutoUpdate } = require('./updater')
 
-// Serve the bundled static app over app:// so fetch() of the JSON
-// dictionary/course files works (file:// fetch is blocked by CORS).
+// Serve bundled Vite output (dist-web/) and data/ over app:// so fetch() and
+// IndexedDB work cleanly without CORS issues.
 protocol.registerSchemesAsPrivileged([
   { scheme: 'app', privileges: { standard: true, secure: true, supportFetchAPI: true } },
-]);
+])
 
-const APP_ROOT = path.join(__dirname, '..');
+const APP_ROOT = path.join(__dirname, '..')
+const WEB_ROOT = path.join(APP_ROOT, 'dist-web')
+const DATA_ROOT = path.join(APP_ROOT, 'data')
+
+function resolveSafe(rootDir, relPath) {
+  const target = path.normalize(path.join(rootDir, relPath))
+  if (!target.startsWith(rootDir + path.sep) && target !== rootDir) return null
+  return target
+}
 
 function registerAppProtocol() {
   protocol.handle('app', (request) => {
-    const url = new URL(request.url);
-    let rel = decodeURIComponent(url.pathname);
-    if (rel === '/' || rel === '') rel = '/index.html';
-    const filePath = path.normalize(path.join(APP_ROOT, rel));
-    // Never serve anything outside the app folder.
-    if (!filePath.startsWith(APP_ROOT)) {
-      return new Response('Forbidden', { status: 403 });
+    const url = new URL(request.url)
+    let rel = decodeURIComponent(url.pathname)
+    if (rel === '/' || rel === '') rel = '/index.html'
+
+    // Lazy dictionary & course JSON files stay in APP_ROOT/data (no duplication into dist-web/).
+    if (rel.startsWith('/data/')) {
+      const dataTarget = resolveSafe(DATA_ROOT, rel.slice('/data/'.length))
+      if (!dataTarget || !fs.existsSync(dataTarget) || fs.statSync(dataTarget).isDirectory()) {
+        return new Response('Not found', { status: 404 })
+      }
+      return net.fetch(pathToFileURL(dataTarget).toString())
     }
-    return net.fetch(pathToFileURL(filePath).toString());
-  });
+
+    const webTarget = resolveSafe(WEB_ROOT, rel)
+    if (!webTarget) {
+      return new Response('Forbidden', { status: 403 })
+    }
+    if (fs.existsSync(webTarget) && !fs.statSync(webTarget).isDirectory()) {
+      return net.fetch(pathToFileURL(webTarget).toString())
+    }
+
+    // SPA fallback for client routes.
+    const indexTarget = path.join(WEB_ROOT, 'index.html')
+    if (!path.extname(rel) && fs.existsSync(indexTarget)) {
+      return net.fetch(pathToFileURL(indexTarget).toString())
+    }
+    return new Response('Not found', { status: 404 })
+  })
 }
 
 function createWindow() {
@@ -36,7 +63,7 @@ function createWindow() {
     icon: path.join(APP_ROOT, 'build', 'icon.png'),
     autoHideMenuBar: true,
     show: false,
-    backgroundColor: '#f6f7fc',
+    backgroundColor: '#191919',
     webPreferences: {
       nodeIntegration: false,
       contextIsolation: true,
@@ -44,25 +71,24 @@ function createWindow() {
       spellcheck: false,
       backgroundThrottling: false,
     },
-  });
-  win.once('ready-to-show', () => win.show());
-  win.loadURL('app://angrezikeys/index.html');
-  // External links open in the user's browser, never inside the app.
+  })
+  win.once('ready-to-show', () => win.show())
+  win.loadURL('app://angrezikeys/index.html')
   win.webContents.setWindowOpenHandler(({ url }) => {
-    if (url.startsWith('https://')) shell.openExternal(url);
-    return { action: 'deny' };
-  });
+    if (url.startsWith('https://')) shell.openExternal(url)
+    return { action: 'deny' }
+  })
 }
 
 app.whenReady().then(() => {
-  registerAppProtocol();
-  createWindow();
-  setupSilentAutoUpdate(app);
+  registerAppProtocol()
+  createWindow()
+  setupSilentAutoUpdate(app)
   app.on('activate', () => {
-    if (BrowserWindow.getAllWindows().length === 0) createWindow();
-  });
-});
+    if (BrowserWindow.getAllWindows().length === 0) createWindow()
+  })
+})
 
 app.on('window-all-closed', () => {
-  if (process.platform !== 'darwin') app.quit();
-});
+  if (process.platform !== 'darwin') app.quit()
+})

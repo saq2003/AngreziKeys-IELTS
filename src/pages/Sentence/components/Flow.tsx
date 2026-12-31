@@ -1,0 +1,141 @@
+import type { SentenceTyper } from '../SentenceTyper'
+import type { Session, SessionItem, SessionPart } from '../session'
+import type { Sentence } from '../useSentences'
+import { getTargets } from '../useSentences'
+import styles from './Flow.module.css'
+import SentenceSource from './SentenceSource'
+import TypedSentence from './TypedSentence'
+import { Kbd } from '@/components/ui/kbd'
+import classNames from 'classnames'
+import { useLayoutEffect, useMemo, useRef, useState } from 'react'
+import { useTranslation } from 'react-i18next'
+
+/** The current sentence is a little above the middle, where the eyes rest. */
+export const HEIGHT_OF_CURRENT = 0.44
+
+type FlowProps = {
+  typer: SentenceTyper
+  items: SessionItem[]
+  sentences: Sentence[]
+  parts: SessionPart[]
+  current: number
+  /** The sentences whose last letter is typed. */
+  typed: ReadonlySet<number>
+  results: Session['results']
+  isPaused: boolean
+  onChoose: (line: number) => void
+}
+
+export default function Flow({ typer, items, sentences, parts, current, typed, results, isPaused, onChoose }: FlowProps) {
+  const portRef = useRef<HTMLDivElement>(null)
+  const flowRef = useRef<HTMLDivElement>(null)
+  const [isStill, setIsStill] = useState(true)
+  const lines = useMemo(() => items.map((_, line) => typer.words.filter((word) => word.line === line)), [items, typer])
+
+  useLayoutEffect(() => {
+    const place = () => {
+      const line = flowRef.current?.children[current] as HTMLElement | undefined
+      if (!portRef.current || !flowRef.current || !line) return
+      const top = portRef.current.clientHeight * HEIGHT_OF_CURRENT - line.offsetTop - line.offsetHeight / 2
+      flowRef.current.style.transform = `translateY(${Math.round(top)}px)`
+    }
+    place()
+    const observer = new ResizeObserver(place)
+    if (portRef.current) observer.observe(portRef.current)
+    if (flowRef.current) observer.observe(flowRef.current)
+    return () => observer.disconnect()
+  }, [current])
+
+  // The first sentence is in its place at once.
+  useLayoutEffect(() => {
+    const frame = window.requestAnimationFrame(() => window.requestAnimationFrame(() => setIsStill(false)))
+    return () => window.cancelAnimationFrame(frame)
+  }, [])
+
+  return (
+    <div ref={portRef} className={styles.port}>
+      <div ref={flowRef} className={classNames(styles.flow, { [styles.still]: isStill })}>
+        {items.map((item, line) => {
+          const distance = Math.abs(line - current)
+          return (
+            <Line
+              key={line}
+              typer={typer}
+              words={lines[line]}
+              item={item}
+              sentence={sentences[line]}
+              part={item.indexInPart === 0 ? parts[item.part] : undefined}
+              isCurrent={line === current}
+              isTyped={typed.has(line)}
+              isLast={line === items.length - 1}
+              isPaused={isPaused}
+              className={classNames({
+                [styles.past]: !!results[item.key],
+                [styles.far]: distance > 1,
+                // The answers of the last part must not stay on show for this one.
+                [styles.gone]: distance > 3 || item.part < items[current].part,
+              })}
+              onChoose={() => onChoose(line)}
+            />
+          )
+        })}
+      </div>
+    </div>
+  )
+}
+
+type LineProps = Pick<FlowProps, 'typer' | 'isPaused'> & {
+  words: SentenceTyper['words']
+  item: SessionItem
+  sentence: Sentence
+  /** Set for the first sentence of a part. */
+  part?: SessionPart
+  isCurrent: boolean
+  isTyped: boolean
+  isLast: boolean
+  className: string
+  onChoose: () => void
+}
+
+function Line({ typer, words, item, sentence, part, isCurrent, isTyped, isLast, isPaused, className, onChoose }: LineProps) {
+  const { t } = useTranslation()
+  const targets = getTargets(sentence)
+  const { mode } = item
+
+  return (
+    <div
+      data-testid="sentence"
+      data-mode={mode}
+      aria-current={isCurrent || undefined}
+      className={classNames(styles.line, isCurrent ? styles.now : className)}
+      onClick={isCurrent ? undefined : onChoose}
+    >
+      {part && (
+        <p className={styles.part}>{t(part.name === 'single' ? `sentence.parts.single.${part.mode}` : `sentence.parts.${part.name}`)}</p>
+      )}
+      <TypedSentence typer={typer} words={words} targets={targets} isCurrent={isCurrent} isPaused={isPaused} />
+      <p
+        data-testid="translation"
+        className={classNames(styles.translation, {
+          [styles.leading]: mode === 'translation',
+          [styles.secret]: mode === 'dictation' && !isTyped,
+        })}
+      >
+        {sentence.zh}
+      </p>
+      <div data-testid="note" className={classNames(styles.note, { [styles.noteShown]: isTyped })}>
+        <span className="truncate">
+          <strong translate="no" className="mr-2 font-mono text-[15px] font-semibold text-brand">
+            {sentence.word.name}
+          </strong>
+          {sentence.word.trans.join('；')}
+        </span>
+        <SentenceSource tatoeba={sentence.tatoeba} />
+        <span className="flex items-center gap-1.5">
+          <Kbd>{t('sentence.space')}</Kbd>
+          <span>{t(isLast ? 'sentence.showResult' : 'sentence.nextLine')}</span>
+        </span>
+      </div>
+    </div>
+  )
+}

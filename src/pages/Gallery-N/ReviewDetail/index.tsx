@@ -1,0 +1,71 @@
+import type { TErrorWordData } from '../hooks/useErrorWords'
+import { PHONE_BUTTON, PHONE_PRIMARY_BUTTON } from '@/components/phone/styles'
+import { buttonVariants } from '@/components/ui/button'
+import { Progress } from '@/components/ui/progress'
+import { useIsPhone } from '@/hooks/useIsPhone'
+import { currentChapterAtom, currentDictIdAtom, reviewModeInfoAtom } from '@/store'
+import { currentPlaceAtom } from '@/store/dictPlaceAtom'
+import type { Dictionary } from '@/typings'
+import { timeStamp2String } from '@/utils'
+import type { ReviewRecord } from '@/utils/db/record'
+import { REVIEW_LENGTH, generateNewWordReviewRecord, useGetLatestReviewRecord } from '@/utils/db/review-record'
+import { useAtom, useAtomValue, useSetAtom } from 'jotai'
+import { useTranslation } from 'react-i18next'
+import { useNavigate } from 'react-router-dom'
+
+export function ReviewDetail({ errorData, dict }: { errorData: TErrorWordData[]; dict: Dictionary }) {
+  const { t } = useTranslation()
+  const latestReviewRecord = useGetLatestReviewRecord(dict.id)
+  const setReviewModeInfo = useSetAtom(reviewModeInfoAtom)
+  const [currentDictId, setCurrentDictId] = useAtom(currentDictIdAtom)
+  const [currentChapter, setCurrentChapter] = useAtom(currentChapterAtom)
+  const place = useAtomValue(currentPlaceAtom)
+  // After a finished chapter, the next one is the place to go back to.
+  const chapterAfter = place?.dictId === currentDictId ? place.chapter : currentChapter
+  const navigate = useNavigate()
+
+  const openReview = (reviewRecord: ReviewRecord | undefined) => {
+    setReviewModeInfo((old) => ({
+      isReviewMode: true,
+      reviewRecord,
+      // The chapter is -1 during a review, which is not a place to go back to.
+      returnTo: old.isReviewMode || currentChapter < 0 ? old.returnTo : { dictId: currentDictId, chapter: chapterAfter },
+    }))
+    setCurrentDictId(dict.id)
+    setCurrentChapter(-1)
+    navigate('/')
+  }
+
+  const startReview = async () => openReview(await generateNewWordReviewRecord(dict.id, errorData))
+  const continueReview = () => openReview(latestReviewRecord)
+
+  const isPhone = useIsPhone()
+  const primary = isPhone ? PHONE_PRIMARY_BUTTON : buttonVariants()
+  const secondary = isPhone ? PHONE_BUTTON : buttonVariants({ variant: 'outline' })
+
+  return (
+    <div className="mx-auto flex h-full max-w-md flex-col items-center justify-center gap-5 pb-10 text-center phone:h-auto phone:pt-6 phone:pb-2">
+      <p className="text-lg font-medium text-foreground">{t('gallery.reviewMistakeCount', { total: errorData.length })}</p>
+      <p className="text-sm leading-relaxed text-muted-foreground">{t('gallery.reviewDescription', { total: REVIEW_LENGTH })}</p>
+      {latestReviewRecord && (
+        <div className="flex w-full flex-col items-center gap-2 text-[13px] text-muted-foreground tabular-nums">
+          <div className="flex w-full items-center gap-3">
+            <Progress value={latestReviewRecord.index + 1} max={latestReviewRecord.words.length} />
+            {latestReviewRecord.index + 1} / {latestReviewRecord.words.length}
+          </div>
+          {t('gallery.reviewCreatedAt', { time: timeStamp2String(latestReviewRecord.createTime) })}
+        </div>
+      )}
+      <div className="mt-2 flex gap-2 phone:w-full">
+        <button type="button" className={latestReviewRecord ? secondary : primary} onClick={startReview}>
+          {t(latestReviewRecord ? 'gallery.startNewReview' : 'gallery.startReview')}
+        </button>
+        {latestReviewRecord && (
+          <button type="button" className={primary} onClick={continueReview}>
+            {t('gallery.continueReview')}
+          </button>
+        )}
+      </div>
+    </div>
+  )
+}

@@ -1,0 +1,166 @@
+import AiPrompt from './AiPrompt'
+import type { FileProblem } from './readFile'
+import { readFile } from './readFile'
+import type { ReadingNotes } from './sheetsToText'
+import { Button } from '@/components/ui/button'
+import { FIELD } from '@/components/ui/styles'
+import { useStableCallback } from '@/hooks/useStableCallback'
+import { cn } from '@/utils/ui'
+import type { ChangeEvent } from 'react'
+import { useEffect, useRef, useState } from 'react'
+import { useTranslation } from 'react-i18next'
+import IconFileText from '~icons/tabler/file-text'
+
+type InputStepProps = {
+  text: string
+  /** What was not taken from the file that the text is from. */
+  notes: ReadingNotes | undefined
+  onNotes: (notes: ReadingNotes | undefined) => void
+  /** The name of the file, without its ending, becomes the name of the dictionary. */
+  onChange: (text: string, name?: string) => void
+  onNext: () => void
+}
+
+const MAX_NAMES = 5
+
+export default function InputStep({ text, notes, onNotes, onChange, onNext }: InputStepProps) {
+  const { t } = useTranslation()
+  const [problem, setProblem] = useState<FileProblem>()
+  const [isReading, setIsReading] = useState(false)
+  const [isOver, setIsOver] = useState(false)
+  const textRef = useRef<HTMLTextAreaElement>(null)
+  const fileRef = useRef<HTMLInputElement>(null)
+  const hasText = text.trim().length > 0
+  const lineCount = hasText ? text.split('\n').filter((line) => line.trim()).length : 0
+
+  // What the file has beside the words that were taken from it.
+  const toNames = (names: string[]) => {
+    const shown = names.slice(0, MAX_NAMES).map((name) => (name.length > 24 ? `${name.slice(0, 24)}…` : name))
+    const list = shown.join(t('importDict.input.nameSeparator'))
+    return names.length > MAX_NAMES ? t('importDict.input.andMore', { names: list, count: names.length }) : list
+  }
+  const remarks = notes
+    ? [
+        ...(['sheets', 'columns', 'rows'] as const)
+          .filter((kind) => notes[kind].length > 0)
+          .map((kind) => t(`importDict.input.leftOut.${kind}`, { names: toNames(notes[kind]) })),
+        ...(notes.errors > 0 ? [t('importDict.input.leftOut.errors', { count: notes.errors })] : []),
+      ]
+    : []
+
+  useEffect(() => textRef.current?.focus(), [])
+
+  // The last file counts when the user chooses another one while the first is being read.
+  const latestRef = useRef<File>()
+  const openFile = async (file: File | undefined) => {
+    if (!file) return
+    latestRef.current = file
+    setProblem(undefined)
+    onNotes(undefined)
+    setIsReading(true)
+    const result = await readFile(file)
+    if (latestRef.current !== file) return
+    setIsReading(false)
+    if ('problem' in result) {
+      setProblem(result.problem)
+      return
+    }
+    onNotes(result.notes)
+    onChange(result.text, file.name.replace(/\.[^.]+$/, ''))
+    textRef.current?.focus()
+  }
+
+  const onChoose = (event: ChangeEvent<HTMLInputElement>) => {
+    void openFile(event.target.files?.[0])
+    // The same file can be chosen again.
+    event.target.value = ''
+  }
+
+  // Anywhere in the window. Beside the text, the browser would open the file in place of the page or in a new tab.
+  const onDrop = useStableCallback((event: DragEvent) => {
+    setIsOver(false)
+    const file = event.dataTransfer?.files[0]
+    if (!file) return
+    event.preventDefault()
+    void openFile(file)
+  })
+  useEffect(() => {
+    const onDragOver = (event: DragEvent) => {
+      if (!event.dataTransfer?.types.includes('Files')) return
+      event.preventDefault()
+      setIsOver(true)
+    }
+    // Without a related target, the file has left the window.
+    const onDragLeave = (event: DragEvent) => !event.relatedTarget && setIsOver(false)
+    window.addEventListener('dragover', onDragOver)
+    window.addEventListener('dragleave', onDragLeave)
+    window.addEventListener('drop', onDrop)
+    return () => {
+      window.removeEventListener('dragover', onDragOver)
+      window.removeEventListener('dragleave', onDragLeave)
+      window.removeEventListener('drop', onDrop)
+    }
+  }, [onDrop])
+
+  return (
+    <div className="customized-scrollbar -mx-3 mt-3 flex min-h-0 flex-1 flex-col overflow-y-auto px-3 pb-4">
+      <p className="text-sm leading-6 text-secondary-foreground">{t('importDict.input.lead')}</p>
+      <textarea
+        ref={textRef}
+        value={text}
+        aria-label={t('importDict.input.label')}
+        placeholder={t('importDict.input.placeholder')}
+        spellCheck={false}
+        onChange={(event) => {
+          // What is typed now must not be replaced by a file that is still being read.
+          latestRef.current = undefined
+          setIsReading(false)
+          setProblem(undefined)
+          onNotes(undefined)
+          onChange(event.target.value)
+        }}
+        onKeyDown={(event) => {
+          if (event.key === 'Enter' && (event.metaKey || event.ctrlKey) && hasText) onNext()
+        }}
+        className={cn(
+          FIELD,
+          'mt-3 min-h-48 w-full flex-1 resize-none rounded-lg px-4 py-3 font-mono text-sm leading-6',
+          isOver && 'border-ring bg-brand-soft ring-3 ring-ring/25',
+        )}
+      />
+      {problem && (
+        <p role="alert" className="mt-2 text-sm text-destructive">
+          {t(`importDict.input.problem.${problem}`)}
+        </p>
+      )}
+      {remarks.length > 0 && (
+        <ul role="status" className="mt-2 text-sm leading-6 text-secondary-foreground">
+          {remarks.map((remark) => (
+            <li key={remark}>{remark}</li>
+          ))}
+        </ul>
+      )}
+      <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2">
+        <input
+          ref={fileRef}
+          type="file"
+          accept=".xlsx,.xls,.csv,.tsv,.txt,.md,text/plain,text/csv,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/vnd.ms-excel"
+          className="hidden"
+          onChange={onChoose}
+        />
+        <Button type="button" variant="outline" onClick={() => fileRef.current?.click()}>
+          <IconFileText className="mr-1.5 -ml-0.5 h-4 w-4" aria-hidden />
+          {t('importDict.input.chooseFile')}
+        </Button>
+        <span className="text-[13px] text-muted-foreground">{t(isReading ? 'importDict.input.reading' : 'importDict.input.fileHint')}</span>
+        <span className="ml-auto text-[13px] text-muted-foreground tabular-nums">
+          {lineCount > 0 && t('importDict.input.lines', { count: lineCount })}
+        </span>
+        <Button type="button" disabled={!hasText} onClick={onNext}>
+          {t('importDict.input.next')}
+        </Button>
+      </div>
+      <AiPrompt />
+    </div>
+  )
+}

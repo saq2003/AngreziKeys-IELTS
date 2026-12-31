@@ -1,0 +1,36 @@
+import CopyLink from '@/components/CopyLink'
+import { Button } from '@/components/ui/button'
+import { isLargeScreen } from '@/hooks/useIsPhone'
+import { hasStartedOnPhoneAtom } from '@/store/phoneAtom'
+import { useSetAtom } from 'jotai'
+import { useTranslation } from 'react-i18next'
+import IconKeyboard from '~icons/tabler/keyboard'
+
+/** Takes the place of the word on a phone or tablet until a key is pressed. */
+export default function KeyboardNotice({ onBrowse }: { onBrowse?: () => void }) {
+  const { t } = useTranslation()
+  const setHasStartedOnPhone = useSetAtom(hasStartedOnPhoneAtom)
+  // A phone gets here when it asks for the page of a computer.
+  const canTypeOnScreen = isLargeScreen()
+  return (
+    <div className="flex max-w-lg flex-col items-center px-6 text-center">
+      <IconKeyboard className="h-9 w-9 text-indigo-500 dark:text-indigo-400" aria-hidden />
+      <h2 className="mt-2 text-xl font-semibold text-foreground">{t('keyboard.title')}</h2>
+      <p className="mt-1.5 mb-5 text-balance text-secondary-foreground">
+        {t(canTypeOnScreen ? 'keyboard.detailWithScreen' : 'keyboard.detail')}
+      </p>
+      {canTypeOnScreen && (
+        <Button type="button" className="mb-2.5 h-11 min-w-60 rounded-lg px-5 text-base" onClick={() => setHasStartedOnPhone(true)}>
+          {t('keyboard.onScreen')}
+        </Button>
+      )}
+      <CopyLink>
+        {onBrowse && (
+          <Button type="button" variant="secondary" className="h-11 rounded-lg px-5 text-base" onClick={onBrowse}>
+            {t('keyboard.browse')}
+          </Button>
+        )}
+      </CopyLink>
+    </div>
+  )
+}
