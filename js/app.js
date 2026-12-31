@@ -431,8 +431,165 @@ function show(v) {
   if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 
+/* ============================== Dictionary: lazy loading + indexes ==============================
+   The dictionary can grow very large, so it is never loaded or scanned all at once:
+   - File list comes from data/dictionary-manifest.json when present, else the
+     built-in part1–part9 fallback below.
+   - The first part loads immediately so Learn/Flashcards/Dictation work at once;
+     the remaining parts load one by one in idle/background slices, and each part
+     is indexed in small chunks, so the UI never blocks on the whole dictionary.
+   - A missing/broken part is skipped (recorded in `failed`), never a crash.
+   - Search uses a prefix index instead of scanning every word per keystroke, and
+     the Word Book uses a Map keyed by word name instead of Array.find per entry. */
+/* perf-core:start — pure code, no DOM access; tests/perf.test.mjs extracts and runs this block. */
+const SEARCH_LIMIT = 30;                 // max dictionary results rendered per search
+const DICT_MANIFEST_URL = 'data/dictionary-manifest.json';
+const DICT_FALLBACK_FILES = [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  .map(p => `data/angrezikeys-ielts-part${p}.json`);
+const INDEX_CHUNK = 1500;                // words pushed + indexed per idle slice
+
+/* Accept the common manifest shapes:
+   ["part1.json", …] · { parts|files|chunks|shards: [ "…", { file|path|url|src, count }, … ],
+   total|totalWords|wordCount }. Returns { files, total } or null if unusable. */
+function normaliseManifest(data) {
+  if (!data || typeof data !== 'object') return null;
+  const rawList = Array.isArray(data) ? data
+    : (data.parts || data.files || data.chunks || data.shards || data.dictionary);
+  if (!Array.isArray(rawList) || !rawList.length) return null;
+  const files = [];
+  let counted = 0, allCounted = true;
+  for (const entry of rawList) {
+    let name = '';
+    if (typeof entry === 'string') name = entry;
+    else if (entry && typeof entry === 'object') {
+      name = entry.file || entry.path || entry.url || entry.src || '';
+      // A bare `name` is only trusted when it actually looks like a data file,
+      // so a display label like "Part 1" is never fetched by mistake.
+      if (!name && typeof entry.name === 'string' && /\.json($|\?)/.test(entry.name)) name = entry.name;
+    }
+    if (typeof name !== 'string' || !name.trim()) { allCounted = false; continue; }
+    const clean = name.trim();
+    const resolved = /^(https?:)?\/\//.test(clean) || clean.startsWith('/') ||
+      clean.startsWith('./') || clean.startsWith('../') || clean.includes('/')
+      ? clean : 'data/' + clean;
+    if (!files.includes(resolved)) files.push(resolved);
+    const c = entry && typeof entry === 'object' ? Number(entry.count ?? entry.words ?? entry.total) : NaN;
+    if (Number.isFinite(c) && c > 0) counted += c; else allCounted = false;
+  }
+  if (!files.length) return null;
+  const totalRaw = Array.isArray(data) ? NaN
+    : Number(data.total ?? data.totalWords ?? data.wordCount ?? data.count);
+  const total = Number.isFinite(totalRaw) && totalRaw > 0 ? totalRaw
+    : (allCounted && counted > 0 ? counted : null);
+  return { files, total };
+}
+
+/* Index shape:
+   - byName: Map<exact name, word> for O(1) Word Book lookups (first entry wins,
+     matching the old words.find(...) behaviour).
+   - grams: Map<2-char prefix, word[]> — every word is filed under the 2-character
+     prefix of each of its suffixes ("cancel" → ca, an, nc, ce, el). A search only
+     inspects the bucket for the query's first two characters and verifies the
+     substring, so prefix and substring queries both keep the old result order and
+     meaning without scanning the whole dictionary on every keystroke. */
+function createDictIndex() {
+  return { byName: new Map(), grams: new Map() };
+}
+function addWordsToIndex(index, list) {
+  for (const w of list) {
+    if (!w || !w.name) continue;
+    if (!index.byName.has(w.name)) index.byName.set(w.name, w);
+    const name = String(w.name).toLowerCase();
+    const seen = new Set(); // one bucket entry per word per gram, even if it repeats
+    for (let i = 0; i + 2 <= name.length; i++) {
+      const gram = name.slice(i, i + 2);
+      if (seen.has(gram)) continue;
+      seen.add(gram);
+      let bucket = index.grams.get(gram);
+      if (!bucket) index.grams.set(gram, bucket = []);
+      bucket.push(w);
+    }
+  }
+}
+function searchDict(index, query, limit = SEARCH_LIMIT) {
+  const q = String(query ?? '').trim().toLowerCase();
+  if (q.length < 2) return [];
+  const bucket = index.grams.get(q.slice(0, 2));
+  if (!bucket) return [];
+  const out = [];
+  for (const w of bucket) {
+    if (String(w.name).toLowerCase().includes(q)) {
+      out.push(w);
+      if (out.length >= limit) break; // cap: never render an unbounded result list
+    }
+  }
+  return out;
+}
+
+/* Load the dictionary progressively. Dependencies are injected so this is testable:
+   fetchFn(url) → Response-like { ok, status, json() }; idle() → Promise that resolves
+   when the browser is free; onProgress(state) after every indexed chunk/part.
+   The first non-empty part is fetched and indexed immediately; everything after
+   that waits for idle() between parts and between index chunks. A part that is
+   missing, unreachable or malformed is recorded in `failed` and skipped. */
+async function loadDictionaryParts(opts = {}) {
+  const fetchFn = opts.fetchFn || (url => fetch(url));
+  const idle = opts.idle || (() => new Promise(r => setTimeout(r, 0)));
+  const onProgress = typeof opts.onProgress === 'function' ? opts.onProgress : null;
+  let files = opts.fallbackFiles || DICT_FALLBACK_FILES;
+  let expectedTotal = null, usedManifest = false;
+  try {
+    const r = await fetchFn(opts.manifestUrl || DICT_MANIFEST_URL);
+    if (r && r.ok) {
+      const manifest = normaliseManifest(await r.json());
+      if (manifest) { files = manifest.files; expectedTotal = manifest.total; usedManifest = true; }
+    }
+  } catch { /* no manifest (or unreadable): fall back to part1–part9 */ }
+
+  const words = [], index = createDictIndex(), failed = [];
+  let started = false; // true once the first words are usable in the UI
+  const notify = done => {
+    if (!onProgress) return;
+    try {
+      onProgress({ words, index, failed, expectedTotal, usedManifest,
+        totalFiles: files.length, done });
+    } catch { /* a UI callback error must never stop the dictionary loading */ }
+  };
+
+  for (const file of files) {
+    if (started) await idle(); // background parts yield to the UI before fetching
+    let list = null;
+    try {
+      const r = await fetchFn(file);
+      if (!r || !r.ok) throw new Error('HTTP ' + (r ? r.status : 'no response'));
+      const data = await r.json();
+      list = Array.isArray(data) ? data
+        : (data && Array.isArray(data.words) ? data.words : null);
+      if (!list) throw new Error('unexpected dictionary file shape');
+    } catch (err) {
+      failed.push({ file, error: String((err && err.message) || err) });
+      notify(false);
+      continue; // missing/broken part: skip it, keep loading the rest
+    }
+    const valid = list.filter(w => w && w.name);
+    for (let s = 0; s < valid.length; s += INDEX_CHUNK) {
+      if (started && s > 0) await idle(); // index huge parts in slices, not one block
+      const slice = valid.slice(s, s + INDEX_CHUNK);
+      words.push(...slice);
+      addWordsToIndex(index, slice);
+      started = true;
+      notify(false);
+    }
+    if (!valid.length) notify(false);
+  }
+  notify(true);
+  return { words, index, failed, expectedTotal, usedManifest, files };
+}
+/* perf-core:end */
+
 /* ============================== Word practice (dictionary data) ============================== */
 let words = [], idx = 0, flashIdx = 0, dictWord = null;
+let dictIndex = createDictIndex(), dictLoading = true, dictExpectedTotal = null;
 let correct = 0, attempts = 0, countedThisWord = false;
 
 function meaning(w) {
@@ -440,9 +597,46 @@ function meaning(w) {
   const hi = [h.devanagari, h.hinglish].filter(Boolean).join(' · ');
   return `${esc(hi)}${w.english ? `<br><small>${esc(w.english)}</small>` : ''}`;
 }
+function scheduleIdle() {
+  return new Promise(resolve => {
+    if ('requestIdleCallback' in window) requestIdleCallback(() => resolve(), { timeout: 500 });
+    else setTimeout(resolve, 0);
+  });
+}
+function updateWordCounts(done) {
+  // Show the manifest total while parts stream in; once loading finishes (or a part
+  // was missing) always show the real loaded count. Without a manifest total the
+  // placeholder already in the page stays until the exact count is known.
+  if (done || dictExpectedTotal) {
+    const total = !done && dictExpectedTotal > words.length ? dictExpectedTotal : words.length;
+    $('totalWords').textContent = total.toLocaleString('en-IN');
+  }
+  if (words[idx]) $('counter').textContent = `Word ${idx + 1} of ${words.length}`;
+}
 async function loadWords() {
-  const parts=await Promise.all([1,2,3,4,5,6,7,8,9].map(async p=>{try{const r=await fetch(`data/angrezikeys-ielts-part${p}.json`);return r.ok?await r.json():[]}catch{return[]}})); parts.forEach(a=>words.push(...a));
-  words = words.filter(w => w && w.name);
+  let initialised = false;
+  const state = await loadDictionaryParts({
+    fetchFn: url => fetch(url),
+    idle: scheduleIdle,
+    onProgress(s) {
+      words = s.words; dictIndex = s.index; dictExpectedTotal = s.expectedTotal;
+      if (words.length && !initialised) {
+        // First part is in: start practising immediately, rest loads in background.
+        initialised = true;
+        idx = store.get('idx', 0) % words.length;
+        render(); flashRender(); nextDict(); updateStats();
+      }
+      if (s.done) dictLoading = false;
+      updateWordCounts(s.done);
+      // Results already on screen fill in as more parts arrive.
+      if (initialised && $('search').value.trim().length >= 2) runSearch();
+      if (s.done && document.querySelector('#view-book.on')) renderBook();
+    }
+  });
+  dictLoading = false;
+  if (state.failed.length) {
+    console.warn('[AngreziKeys] Some dictionary parts could not be loaded and were skipped:', state.failed);
+  }
   if (!words.length) {
     $('word').textContent = 'Word list unavailable';
     $('meaning').innerHTML = 'Please open this app through a local server or hosting so the word files can load.' +
@@ -450,9 +644,8 @@ async function loadWords() {
     $('totalWords').textContent = '—';
     return;
   }
-  $('totalWords').textContent = words.length.toLocaleString('en-IN');
-  idx = store.get('idx', 0) % words.length;
-  render(); flashRender(); nextDict(); updateStats();
+  updateWordCounts(true);
+  updateStats();
 }
 function render() {
   const w = words[idx]; if (!w) return;
@@ -523,21 +716,30 @@ function checkDict() {
     `<b>${esc(dictWord.name)}</b> — ${meaning(dictWord)}`;
 }
 
-/* Dictionary search */
-let searchTimer; $('search').addEventListener('input', e => { clearTimeout(searchTimer); searchTimer=setTimeout(()=>{
-  const q = e.target.value.trim().toLowerCase();
+/* Dictionary search: debounced, prefix-indexed (no full scan per keystroke), capped. */
+function runSearch() {
+  const q = $('search').value.trim().toLowerCase();
   if (q.length < 2) { $('results').innerHTML = ''; return; }
-  $('results').innerHTML = words.filter(w => w.name.toLowerCase().includes(q)).slice(0, 30)
+  const hits = searchDict(dictIndex, q, SEARCH_LIMIT);
+  const loadingNote = dictLoading
+    ? '<div><small>Loading more words in the background — results will update automatically.</small></div>' : '';
+  $('results').innerHTML = (hits
     .map(w => `<div><b>${esc(w.name)}</b> <small>/${esc(w.usphone || '')}/ ${esc(w.pos || '')}</small>
       <br>${meaning(w)}${w.example ? `<br><i>${esc(w.example)}</i>` : ''}</div>`).join('')
-    || '<div>No word found. Try a shorter spelling.</div>'; },120); });
+    || '<div>No word found. Try a shorter spelling.</div>') + loadingNote;
+}
+let searchTimer;
+$('search').addEventListener('input', () => {
+  clearTimeout(searchTimer);
+  searchTimer = setTimeout(runSearch, 120);
+});
 
-/* Word Book */
+/* Word Book: O(1) Map lookup by name, no scanning the dictionary per saved word. */
 function renderBook() {
   const book = store.get('book', []);
   $('book').innerHTML = book.length
     ? book.slice(-100).reverse().map(n => {
-        const w = words.find(x => x.name === n);
+        const w = dictIndex.byName.get(n);
         return `<div><b>${esc(n)}</b>${w ? ' — ' + meaning(w) : ''}</div>`;
       }).join('')
     : '<div>Nothing saved yet. In Learn Words, tap “★ Save to Word Book” on any word you want to review.</div>';
@@ -582,7 +784,11 @@ document.addEventListener('click', e => {
   const item = e.target.closest('[data-lesson]');
   if (item) openLesson(item.dataset.lesson);
 });
-$('lessonSearch').addEventListener('input', renderLessonList);
+let lessonSearchTimer;
+$('lessonSearch').addEventListener('input', () => {
+  clearTimeout(lessonSearchTimer);
+  lessonSearchTimer = setTimeout(renderLessonList, 120);
+});
 
 /* ============================== Boot ============================== */
 renderPath();
