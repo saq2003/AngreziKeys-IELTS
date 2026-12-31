@@ -6,8 +6,7 @@
 
 <p align="center">
   <strong>English First. IELTS Next.</strong><br>
-  A0 se C2 tak English seekho — phir IELTS ki taiyaari karo.<br>
-  <em>Zero se shuru karo, band score tak jao. Koi shortcut ka jhooth nahi.</em>
+  Learn English from absolute zero (A0 to C2), then prepare for IELTS with confidence.
 </p>
 
 <p align="center">
@@ -15,207 +14,191 @@
   <img src="https://img.shields.io/badge/levels-A0_to_C2-16a34a" alt="Levels A0 to C2">
   <img src="https://img.shields.io/badge/then-IELTS-d97706" alt="Then IELTS">
   <img src="https://img.shields.io/badge/Hindi_%2B_Hinglish-meanings-7c3aed" alt="Hindi and Hinglish meanings">
-  <img src="https://img.shields.io/badge/no_build-vanilla_JS-f59e0b" alt="No build step, vanilla JavaScript">
+  <img src="https://img.shields.io/badge/platform-Windows-0ea5e9" alt="Windows">
   <img src="https://img.shields.io/badge/license-MIT-black" alt="MIT License">
 </p>
 
 <p align="center">
-  Learn English from absolute zero (A0 to C2), then prepare for IELTS — 19,700 words with Hindi + Hinglish meanings, free Windows app.<br><strong>By Tuppers</strong> · Scratch-built, original software · MIT License
+  <strong>By Tuppers</strong> · Original, scratch-built software · MIT License
 </p>
 
 <p align="center">
+  <a href="#overview">Overview</a> ·
   <a href="#why-english-first">Why English First</a> ·
-  <a href="#the-path-a0--c2--ielts">The Path</a> ·
+  <a href="#learning-path">Learning Path</a> ·
   <a href="#features">Features</a> ·
-  <a href="#download--windows-software">Quick Start</a> ·
-  <a href="#daily-plan">Daily Plan</a> ·
-  <a href="#project-structure">Structure</a> ·
+  <a href="#download-for-windows">Download</a> ·
+  <a href="#daily-study-plan">Daily Study Plan</a> ·
+  <a href="#project-structure">Project Structure</a> ·
   <a href="#license">License</a>
 </p>
 
 ---
 
+## Overview
+
+**AngreziKeys** is a free Windows application designed for Hindi-speaking learners who want to learn English from the very beginning and, in time, prepare for the IELTS examination.
+
+Most IELTS resources assume that the learner already understands English. AngreziKeys takes a different approach: it builds strong English foundations first, from **A0 (absolute beginner) to C2 (mastery)**, and only then moves to IELTS-specific preparation for Listening, Reading, Writing, and Speaking.
+
+The interface is in English, so learners become comfortable with the language of the exam. Every word, however, is explained with a **Hindi (Devanagari) meaning, a Hinglish meaning, a simple-English definition, pronunciation, and an example sentence** — for example, `cancel = रद्द करना · radd karna · to stop something that was planned`.
+
 ## Why English First?
 
-Zyadaatar IELTS apps seedha exam se shuru karte hain. Lekin jise English
-bilkul nahi aata, uske liye exam-first approach kaam nahi karta — pehle
-**English** aana chahiye, phir **IELTS**.
+An exam-first approach rarely works for a complete beginner. Without basic vocabulary, grammar, and listening ability, IELTS practice becomes memorisation without understanding.
 
-AngreziKeys isi order mein chalta hai:
+AngreziKeys therefore follows two clear phases:
 
-1. **Phase 1 — English First (A0 → C2):** Alphabet aur pehle shabdon se
-   lekar advanced, natural, academic English tak. Har level ek saaf
-   milestone hai — pata chalta hai tum kahan ho aur aage kya hai.
-2. **Phase 2 — IELTS:** Jab English mazboot ho jaye, tab exam ki
-   taiyaari — Listening, Reading, Writing aur Speaking, band score ke
-   hisaab se, exam format aur timing ke saath.
+1. **Phase 1 — English First (A0 → C2).** From the alphabet and survival words to advanced academic and professional English. Each level has a clear milestone, so learners always know where they stand and what comes next.
+2. **Phase 2 — IELTS Preparation.** Once the English foundation is strong, learners move to exam formats, timing, question types, and band-score strategy across all four modules.
 
-Interface **English** mein hai taaki exam wali bhasha ki aadat bane, lekin
-har word ka meaning **Hindi (Devanagari) + Hinglish** mein milta hai — jaise
-`cancel = रद्द करना · radd karna`. Samajh apni bhasha mein, practice English mein.
+## Learning Path
 
-## The Path: A0 → C2 → IELTS
+| Level | Focus | Milestone |
+|---|---|---|
+| **A0** | Alphabet, sounds, numbers, self-introduction, 300 survival words | The fear of English is gone |
+| **A1** | Daily routines, shopping, directions, family, simple tenses | Express everyday needs in simple English |
+| **A2** | Storytelling, reasons, plans, opinions | Write short, connected paragraphs |
+| **B1** | Academic vocabulary, linking words, longer conversations | Speak for two minutes without stopping |
+| **B2** | Collocations, phrasal verbs, debate, formal writing | A solid foundation for exam-level English |
+| **C1** | Precise vocabulary, complex grammar, academic register | Natural, accurate, advanced English |
+| **C2** | Nuance, idiom, subtle meaning, native-like control | Full command of the language |
+| **IELTS** | Listening · Reading · Writing · Speaking — format, timing, strategy | Target Band 6.0–7.5 |
 
-| Level | Naam | Kya seekhoge | Milestone |
-|---|---|---|---|
-| **A0** | Pehla Kadam | Alphabet, sounds, numbers, apna introduction, 300 survival words | English ka dar khatm |
-| **A1** | Roz Ki English | Daily routine, shopping, directions, family, simple present/past | Apni baat simple English mein |
-| **A2** | Apni Baat Rakho | Kahani sunana, wajah batana, plans, opinions with reasons | Chhote paragraphs likhna |
-| **B1** | Independent User | Academic words ki shuruaat, linking words, lambi baat-cheet | Bina ruke 2 minute bolna |
-| **B2** | Confident English | Collocations, phrasal verbs, debate, formal writing | Exam-level English ki neev |
-| **C1** | Advanced | Precise vocabulary, complex grammar, academic register | Natural aur accurate English |
-| **C2** | Mastery | Nuance, idiom, subtle meaning, native-like control | English par poori pakad |
-| **IELTS** | Exam Phase | Listening · Reading · Writing · Speaking — format, timing, band strategy | Band 6.0–7.5 target range |
+> **An honest timeline:** Studying two hours a day, a learner starting from zero can realistically reach Band 6.0–6.5 in **9 to 12 months**. There are no shortcuts and no false promises — only a clear path and consistent daily practice.
 
-> **Sach (honest timeline):** Roz 2 ghante padhne par zero se Band 6.0–6.5
-> tak **9–12 mahine** lagte hain. 30 din mein fluent wala jhooth yahan nahi hai.
-> *Roz thoda, roz pakka.*
-
-Full course design: [`course/COURSE.md`](course/COURSE.md)
+The complete course design is available in [`course/COURSE.md`](course/COURSE.md).
 
 ## Features
 
-### 19,700 words, Hindi + Hinglish ke saath
+### A 19,700-word dictionary with Hindi and Hinglish support
 
-- **19,700 words** — har word ke saath Hindi (Devanagari) meaning, Hinglish
-  meaning, simple-English definition, part of speech, US/UK pronunciation
-  (phonetics) aur ek example sentence
-- Data 5 JSON parts mein hai (`data/angrezikeys-ielts-part1.json` …
-  `part5.json`) — koi database nahi, koi server nahi
+- **19,700 words**, each with a Hindi (Devanagari) meaning, a Hinglish meaning, a simple-English definition, part of speech, US/UK pronunciation, and an example sentence.
+- Dictionary data is stored in five JSON files (`data/angrezikeys-ielts-part1.json` to `part5.json`). No database and no server are required.
 
 ### Practice modes
 
-| Mode | Kya hota hai |
+| Mode | Description |
 |---|---|
-| **Learn** | Word dekho, meaning samjho, word type karo — sahi/galat turant pata chalta hai. Galti wala word apne aap Word Book mein chala jata hai |
-| **Flashcards** | Word dekho, meaning yaad karo, flip karke check karo — "Yaad hai" ya "Nahi aaya" |
-| **Dictation** | Word suno, bina dekhe likho — Listening aur spelling dono ki practice |
-| **Dictionary** | 19,700 words mein koi bhi word turant search karo |
-| **Course** | A0 se IELTS tak ka roadmap aur roz ka 2-ghante ka plan, app ke andar |
-| **Word Book** | Saved aur galti wale words ek jagah — review ke liye ready |
+| **Learn** | See a word, understand its meaning, and type it. Feedback is instant, and mistakes are saved to the Word Book automatically. |
+| **Flashcards** | Recall the meaning, flip the card to check, and mark whether you knew it. |
+| **Dictation** | Listen to a word and type it without seeing it — training listening and spelling together. |
+| **Dictionary** | Search any of the 19,700 words instantly. |
+| **Course** | The complete A0-to-IELTS roadmap and daily study plan, built into the app. |
+| **Word Book** | Saved words and past mistakes in one place, ready for review. |
 
-### Progress, bina account ke
+### Progress without an account
 
-- **Words learned, day streak aur typing accuracy** — sab browser ke
-  `localStorage` mein save hota hai
-- **Koi account nahi, koi tracking nahi, koi analytics nahi** — tumhara
-  data tumhare browser se bahar nahi jata
-- **Listen button** — browser ki built-in speech (Web Speech API) se har
-  word ki pronunciation suno
+- Words learned, day streak, and typing accuracy are stored locally on the user's device.
+- **No account, no tracking, and no analytics.** Learning data never leaves the device.
+- Built-in pronunciation uses the Web Speech API, so every word can be heard aloud.
 
-### Zero setup
+## Download for Windows
 
-- **No build step, no dependencies** — plain HTML, CSS aur vanilla JavaScript
-- Kisi bhi static host (GitHub Pages, Netlify, apna server) par daal do
+AngreziKeys is a proper Windows application — no browser, no local server, and no setup commands.
 
-## Download — Windows Software
+1. Open the [**Releases page**](https://github.com/saq2003/AngreziKeys-IELTS/releases).
+2. Download **AngreziKeys-Setup-1.0.0.exe**.
+3. Double-click the file to install. A desktop shortcut will be created automatically.
 
-AngreziKeys ab proper **Windows software** hai. Koi localhost, koi server nahi:
+To run the app without installing, download **AngreziKeys-Portable-1.0.0.exe** instead.
 
-1. [**Releases page**](https://github.com/saq2003/AngreziKeys-IELTS/releases) kholo
-2. **AngreziKeys-Setup-1.0.0.exe** download karo
-3. Double-click karke install karo — Desktop par AngreziKeys icon ban jayega
+> The installer is not code-signed, so Windows SmartScreen may show a warning on first launch. Select **More info → Run anyway** to continue. This is expected for independent open-source software.
 
-Bina install chalana hai toh **AngreziKeys-Portable-1.0.0.exe** chalao.
-
-> Installer code-signed nahi hai, isliye Windows SmartScreen pehle
-> "More info → Run anyway" maang sakta hai. Ye normal hai.
-
-### Developers ke liye
+### For developers
 
 ```bash
 npm install
-npm start          # Electron app local chalao
-npm run dist:win   # Windows .exe installer banao (dist/ folder mein)
+npm start          # Run the Electron app locally
+npm run dist:win   # Build the Windows installer into dist/
+npm test           # Run the smoke test suite
 ```
 
-Har `v*` tag push par GitHub Actions
-([`build-windows.yml`](.github/workflows/build-windows.yml)) Windows
-installer khud banakar Release mein publish kar deta hai.
+Every `v*` tag triggers the GitHub Actions workflow in [`.github/workflows/build-windows.yml`](.github/workflows/build-windows.yml), which builds the Windows installer and publishes it to Releases automatically.
 
-## Daily Plan
+## Daily Study Plan
 
-Roz **2 ghante**, chaar hisso mein:
+Two hours a day, in four focused blocks:
 
-| Block | Time | Kaam |
+| Block | Time | Activity |
 |---|---|---|
-| Naye words | 30 min | Learn mode — naye words type karke seekho |
-| Listening | 30 min | Dictation — suno aur bina dekhe likho |
-| Reading / Dictionary | 30 min | Example sentences padho, naye words search karo |
-| Review | 30 min | Flashcards + Word Book ke galti wale words |
+| New words | 30 min | Learn mode — type and memorise new vocabulary |
+| Listening | 30 min | Dictation — listen and write without looking |
+| Reading | 30 min | Example sentences and dictionary exploration |
+| Review | 30 min | Flashcards and Word Book mistakes |
 
-Ek din miss ho gaya? Koi guilt nahi. Agle din wahi se continue karo jahan
-chhoda tha — streak se zyada important hai wapas aana.
+Missed a day? Simply continue from where you stopped. Returning matters more than maintaining a perfect streak.
 
 ## Project Structure
 
 ```text
-angrezikeys-ielts-scratch/
-├── index.html                  # App shell — saare views
+angrezikeys-ielts/
+├── index.html                  # Application shell and views
 ├── logo.svg                    # AngreziKeys logo
 ├── css/
 │   └── style.css               # Styling
 ├── js/
-│   └── app.js                  # App logic (vanilla JS, no framework)
+│   └── app.js                  # Application logic (vanilla JavaScript)
+├── electron/
+│   └── main.js                 # Windows desktop application entry point
 ├── data/
 │   ├── angrezikeys-ielts-part1.json   # 4,000 words
 │   ├── angrezikeys-ielts-part2.json   # 4,000 words
 │   ├── angrezikeys-ielts-part3.json   # 4,000 words
 │   ├── angrezikeys-ielts-part4.json   # 3,575 words
-│   └── angrezikeys-ielts-part5.json   # 4,125 words
+│   ├── angrezikeys-ielts-part5.json   # 4,125 words
+│   └── course-lessons.json            # Structured lesson content
 ├── course/
-│   └── COURSE.md               # Full course design (A0 se IELTS tak)
+│   ├── COURSE.md               # Complete course design (A0 to IELTS)
+│   ├── ENGLISH-FROM-ZERO.md    # Beginner English curriculum
+│   ├── GRAMMAR-ROADMAP.md      # Grammar progression
+│   ├── SPEAKING-LISTENING.md   # Speaking and listening guide
+│   └── READING-WRITING.md      # Reading and writing guide
 ├── docs/
-│   └── QUALITY-CHECK.md        # Release se pehle ki quality checklist
+│   ├── QUALITY-CHECK.md        # Pre-release quality checklist
+│   ├── REPOSITORY-PROFILE.md   # Repository description and topics
+│   └── RELEASE-NOTES-v1.0.0.md # Release notes
 ├── LICENSE                     # MIT License
 └── README.md
 ```
 
-Total: 4,000 + 4,000 + 4,000 + 3,575 + 4,125 = **19,700 words**.
+Total dictionary size: 4,000 + 4,000 + 4,000 + 3,575 + 4,125 = **19,700 words**.
 
-## Tech Stack
+## Technology
 
-- **HTML5 + CSS3 + Vanilla JavaScript** — koi framework nahi, koi build nahi
-- **Web Speech API** — pronunciation aur dictation ke liye browser ki awaaz
-- **`localStorage`** — progress, streak aur Word Book, sirf tumhare browser mein
-- **JSON data files** — 19,700 words, static hosting par bhi tez load
+- **Electron** — native Windows desktop application with installer and portable builds.
+- **HTML5, CSS3, and vanilla JavaScript** — no framework and no build step for the interface.
+- **Web Speech API** — pronunciation and dictation audio.
+- **Local storage** — progress, streaks, and the Word Book, kept entirely on the device.
+- **JSON data files** — fast, offline-friendly access to all 19,700 words.
 
 ## Quality
 
-Har release se pehle [`docs/QUALITY-CHECK.md`](docs/QUALITY-CHECK.md) ki
-checklist chalti hai — data integrity (19,700 count, har word ke fields),
-saare practice modes, mobile layout, accessibility, privacy aur content
-accuracy. Kuch galat mile toh issue kholo: word, galti aur sahi meaning
-likhna kaafi hai.
+Before every release, the checklist in [`docs/QUALITY-CHECK.md`](docs/QUALITY-CHECK.md) is run, covering data integrity (19,700 words, complete fields, no duplicates), all practice modes, layout, accessibility, privacy, and content accuracy. The automated smoke test (`npm test`) verifies the dictionary and lesson data.
+
+Found an incorrect meaning or example? Please open an issue with the word, the error, and the correct version.
 
 ## Contributing
 
-- **Word correction:** Kisi word ka Hindi/Hinglish meaning ya example galat
-  lage toh issue mein word + sahi version bhejo
-- **Code:** Chhota, saaf, dependency-free rakho — ye project jaan-boojh kar
-  vanilla hai
-- **Content rule:** Sab kuch original. Kisi exam, book ya website se copied
-  material nahi chalega
+Contributions are welcome:
+
+- **Vocabulary corrections** — report any inaccurate Hindi/Hinglish meaning or example sentence.
+- **Code improvements** — keep changes small, clean, and dependency-free; the project is intentionally vanilla.
+- **Original content only** — material copied from examinations, books, or websites will not be accepted.
 
 ## Disclaimer
 
-AngreziKeys ek independent learning project hai. Ye IELTS, IDP, British
-Council ya Cambridge University Press & Assessment se affiliated nahi hai.
-IELTS naam sirf exam ke public format ki taraf ishara karne ke liye use
-hota hai. Band score ki koi guarantee nahi — sirf sahi raasta aur roz ki
-mehnat kaam karti hai.
+AngreziKeys is an independent learning project. It is not affiliated with IELTS, IDP, the British Council, or Cambridge University Press & Assessment. The name IELTS is used only to refer to the public format of the examination. No band score is guaranteed; results depend on consistent study and practice.
 
 ## License
 
-[MIT](LICENSE) — Copyright (c) 2026 **Tuppers**.
+Released under the [MIT License](LICENSE) — Copyright (c) 2026 **Tuppers**.
 
-Ye software scratch se banaya gaya hai; iska code aur dictionary data is
-project ke apne hain. Use karo, seekho, aage badhao — bas license notice
-saath rakho.
+AngreziKeys was built from scratch, and its code and dictionary data are original to this project. You are free to use, study, and build upon it, provided the license notice is retained.
 
 ---
 
 <p align="center">
   <strong>AngreziKeys</strong> · English First (A0 → C2), IELTS Next · By Tuppers<br>
-  <em>Roz thoda, roz pakka.</em>
+  <em>A little every day, every day without fail.</em>
 </p>
