@@ -1,3 +1,4 @@
+// AngreziKeys — Author: Shadab Shaikh. MIT License.
 const { app, BrowserWindow, protocol, net, shell } = require('electron');
 const path = require('path');
 const { pathToFileURL } = require('url');
