@@ -5,7 +5,7 @@ fail ho use pehle fix karo, phir hi deploy karo. *Jaldi se zyada, sahi
 important hai.*
 
 **Project:** AngreziKeys — English First (A0 → C2), then IELTS
-**By:** Shadab Shaikh · **License:** MIT
+**By:** Tuppers · **License:** MIT
 **Data:** 19,700 words (5 JSON parts)
 
 ---
@@ -187,13 +187,13 @@ PY
 ## 9. Docs aur release
 
 - [ ] `README.md` updated hai: English First A0–C2 → IELTS, 19,700 words,
-      features, **By Shadab Shaikh**, MIT
+      features, **By Tuppers**, MIT
 - [ ] README ke saare links kaam karte hain (`course/COURSE.md`,
       `docs/QUALITY-CHECK.md`, `LICENSE`, logo)
 - [ ] README ka project-structure tree asal files se match karta hai
 - [ ] `LICENSE` file maujood hai aur MIT text sahi hai
-      (Copyright (c) 2026 Shadab Shaikh)
-- [ ] `index.html` ke title/footer mein Shadab Shaikh ka naam sahi hai
+      (Copyright (c) 2026 Tuppers)
+- [ ] `index.html` ke title/footer mein Tuppers ka naam sahi hai
 - [ ] Deploy ke baad live URL par smoke test: page khula, 19,700 words
       load hue, ek Learn word type karke dekha, ek Dictation suna
 
@@ -210,5 +210,5 @@ PY
 
 ---
 
-*AngreziKeys Quality Check · By Shadab Shaikh · MIT License ·
+*AngreziKeys Quality Check · By Tuppers · MIT License ·
 Roz thoda, roz pakka.*

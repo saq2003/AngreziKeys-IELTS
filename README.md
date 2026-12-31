@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <strong>By Shadab Shaikh</strong> · Scratch-built, original software · MIT License
+  <strong>By Tuppers</strong> · Scratch-built, original software · MIT License
 </p>
 
 <p align="center">
@@ -207,7 +207,7 @@ mehnat kaam karti hai.
 
 ## License
 
-[MIT](LICENSE) — Copyright (c) 2026 **Shadab Shaikh**.
+[MIT](LICENSE) — Copyright (c) 2026 **Tuppers**.
 
 Ye software scratch se banaya gaya hai; iska code aur dictionary data is
 project ke apne hain. Use karo, seekho, aage badhao — bas license notice
@@ -216,6 +216,6 @@ saath rakho.
 ---
 
 <p align="center">
-  <strong>AngreziKeys</strong> · English First (A0 → C2), IELTS Next · By Shadab Shaikh<br>
+  <strong>AngreziKeys</strong> · English First (A0 → C2), IELTS Next · By Tuppers<br>
   <em>Roz thoda, roz pakka.</em>
 </p>

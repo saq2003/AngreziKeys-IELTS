@@ -1,4 +1,4 @@
-// AngreziKeys — English First, Then IELTS. Original scratch-built app by Shadab Shaikh. MIT License.
+// AngreziKeys — English First, Then IELTS. Original scratch-built app by Tuppers. MIT License.
 // Interface language: English. Meanings and explanations: Hindi / Hinglish.
 'use strict';
 
