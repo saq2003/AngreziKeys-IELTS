@@ -20,14 +20,14 @@
 </p>
 
 <p align="center">
-  <strong>By Tuppers</strong> · Scratch-built, original software · MIT License
+  Learn English from absolute zero (A0 to C2), then prepare for IELTS — 19,700 words with Hindi + Hinglish meanings, free Windows app.<br><strong>By Tuppers</strong> · Scratch-built, original software · MIT License
 </p>
 
 <p align="center">
   <a href="#why-english-first">Why English First</a> ·
   <a href="#the-path-a0--c2--ielts">The Path</a> ·
   <a href="#features">Features</a> ·
-  <a href="#quick-start">Quick Start</a> ·
+  <a href="#download--windows-software">Quick Start</a> ·
   <a href="#daily-plan">Daily Plan</a> ·
   <a href="#project-structure">Structure</a> ·
   <a href="#license">License</a>
