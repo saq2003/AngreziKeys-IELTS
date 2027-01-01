@@ -2,6 +2,7 @@ node_modules/
 dist/
 dist-web/
 build/icon.png
+build/icon.ico
 www/
 android/
 *.apk

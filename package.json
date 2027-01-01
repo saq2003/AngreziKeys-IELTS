@@ -116,15 +116,19 @@
       "data/*.json",
       "package.json"
     ],
+    "afterPack": "scripts/embed-win-icon.cjs",
     "nsis": {
       "artifactName": "AngreziKeys-Setup-${version}.exe",
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
+      "installerHeaderIcon": "build/icon.ico",
+      "installerIcon": "build/icon.ico",
       "license": "build/terms.txt",
       "oneClick": false,
       "perMachine": false,
-      "shortcutName": "AngreziKeys"
+      "shortcutName": "AngreziKeys",
+      "uninstallerIcon": "build/icon.ico"
     },
     "portable": {
       "artifactName": "AngreziKeys-Portable-${version}.exe"
@@ -137,7 +141,7 @@
       }
     ],
     "win": {
-      "icon": "build/icon.png",
+      "icon": "build/icon.ico",
       "target": [
         {
           "arch": [
